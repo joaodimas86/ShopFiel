@@ -19,11 +19,11 @@
       "seller_product_id": "22793859764",
       "seller_shop_id": "698219490",
       "price_snapshot": {
-        "pix_brl": 170.92,
-        "other_payment_methods_brl": 179.91,
-        "observed_on": "2026-10-15",
-        "source": "captura de tela enviada pelo responsável",
-        "live_price": false
+        "amount_brl": 180.42,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
+        "live_price": false,
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "sizes_observed": [
         "P",
@@ -51,7 +51,9 @@
         "./assets/produtos/SHP-001/06-selo.webp"
       ],
       "image_source_note": "Fotografias do anúncio compartilhadas pelo responsável para uso na Shop Fiel; confirmar direito de uso.",
-      "photo_added_on": "2026-10-15"
+      "photo_added_on": "2026-10-15",
+      "availability": "available",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-002",
@@ -68,11 +70,11 @@
       "seller_product_id": "17393815418",
       "seller_shop_id": "698219490",
       "price_snapshot": {
-        "pix_brl": 188.02,
-        "other_payment_methods_brl": 197.91,
-        "observed_on": "2026-10-15",
-        "source": "captura de tela enviada pelo responsável",
-        "live_price": false
+        "amount_brl": 230.06,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
+        "live_price": false,
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 5,
@@ -87,7 +89,7 @@
         "GG",
         "EGG"
       ],
-      "availability": "not_verified",
+      "availability": "available",
       "listing_title_verified_at": "2026-10-15",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
@@ -106,7 +108,8 @@
         "./assets/produtos/SHP-002/05-look.webp"
       ],
       "image_source_note": "Fotografias do anúncio compartilhadas pelo responsável para uso na Shop Fiel; confirmar direito de uso.",
-      "photo_added_on": "2026-10-15"
+      "photo_added_on": "2026-10-15",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-003",
@@ -136,7 +139,7 @@
         "observed_on": "2026-10-15"
       },
       "color_observed": "Preto",
-      "availability": "pending_new_link",
+      "availability": "out_of_stock",
       "availability_verified_at": null,
       "listing_title_verified_at": "2026-10-15",
       "affiliate_link_mapping_status": "confirmed_by_owner",
@@ -160,7 +163,8 @@
         "./assets/produtos/SHP-003/07-detalhe.webp"
       ],
       "image_source_note": "Fotografias do anúncio compartilhadas pelo responsável para uso na Shop Fiel; confirmar direito de uso.",
-      "photo_added_on": "2026-10-15"
+      "photo_added_on": "2026-10-15",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-004",
@@ -180,16 +184,14 @@
       "category_id": "casuais",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 27.18,
-        "type": "com cupom",
-        "other_amount_brl": 30.89,
-        "other_type": "sem cupom",
-        "observed_on": "2026-10-15",
+        "amount_brl": 30.58,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": null,
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -210,7 +212,8 @@
         "./assets/produtos/SHP-004/07-branca-costas.webp"
       ],
       "photo_added_on": "2026-10-15",
-      "image_source_note": "Sete fotos da camiseta com lettering nas costas fornecidas pelo responsável."
+      "image_source_note": "Sete fotos da camiseta com lettering nas costas fornecidas pelo responsável.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-005",
@@ -275,15 +278,13 @@
       "price_brl": null,
       "verified_at": null,
       "price_snapshot": {
-        "amount_brl": 142.5,
-        "type": "no Pix, na captura",
-        "other_amount_brl": null,
-        "other_type": null,
-        "observed_on": "2026-10-15",
+        "amount_brl": 139.65,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "captura antiga do anúncio na Shopee enviada pelo responsável; preço histórico, ainda não reconfirmado para a variante preta Total 90"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "listing_title_verified_at": "2026-10-15",
       "notes": "Título e fotos de capa atualizados em 15/10/2026 pelo responsável para o visual preto/laranja Total 90. O título histórico do anúncio consultado citava 'azul'; conferir a variante disponibilizada no destino Shopee antes de concluir a compra. Não afirmar que é uniforme oficial/licenciado sem verificação independente. Manter o link de afiliado encurtado e alternativo sem alterações.",
       "alternate_affiliate_links": [
@@ -325,7 +326,8 @@
           "availability": "not_verified",
           "mapping_confirmed_by_owner_on": "2026-10-16"
         }
-      ]
+      ],
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-007",
@@ -345,11 +347,11 @@
       "category_id": "historicas",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 175.66,
+        "amount_brl": 166.88,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável em conversa em 16/10/2026; condições de pagamento não especificadas."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 4.9,
@@ -357,7 +359,7 @@
         "sales_count_at_least": 265,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -391,7 +393,8 @@
         "observed_on": "2026-10-15",
         "live_price": false,
         "source": "print do anúncio enviado pelo responsável"
-      }
+      },
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-008",
@@ -423,7 +426,7 @@
         "sales_count_at_least": 15,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "out_of_stock",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -448,7 +451,8 @@
         "./assets/produtos/SHP-008/10-gola-detalhe.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Dez fotos fornecidas pelo responsável, convertidas para WebP. Publicação com dez imagens autorizada pelo responsável; capa com vista frontal em ângulo e galeria com costas, modelo e detalhes."
+      "image_source_note": "Dez fotos fornecidas pelo responsável, convertidas para WebP. Publicação com dez imagens autorizada pelo responsável; capa com vista frontal em ângulo e galeria com costas, modelo e detalhes.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-009",
@@ -466,13 +470,11 @@
       "seller_shop_id": "646806886",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 183.67,
-        "type": "Pix com cupom",
-        "other_amount_brl": 233.93,
-        "other_type": "outros métodos sem cupom",
-        "observed_on": "2026-10-15",
+        "amount_brl": 232.5,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 5,
@@ -480,7 +482,7 @@
         "sales_count_at_least": 603,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -504,7 +506,8 @@
         "./assets/produtos/SHP-009/07-embalagens.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Sete fotos fornecidas pelo responsável em 16/10/2026, otimizadas em WebP. Capa mostra tábua, faca, garfo e chaira; nomes e frases nas imagens são exemplos."
+      "image_source_note": "Sete fotos fornecidas pelo responsável em 16/10/2026, otimizadas em WebP. Capa mostra tábua, faca, garfo e chaira; nomes e frases nas imagens são exemplos.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-010",
@@ -523,12 +526,10 @@
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
         "amount_brl": 79.95,
-        "type": "preço anunciado",
-        "other_amount_brl": null,
-        "other_type": null,
-        "observed_on": "2026-10-15",
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 5,
@@ -536,7 +537,7 @@
         "sales_count_at_least": 35,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -556,7 +557,8 @@
         "./assets/produtos/SHP-010/03-faca-em-uso.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Três imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP. Capa com faca e estojo; imagem ambientada não comprova inclusão dos acessórios. Alegações promocionais presentes nas imagens não constituem verificação independente."
+      "image_source_note": "Três imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP. Capa com faca e estojo; imagem ambientada não comprova inclusão dos acessórios. Alegações promocionais presentes nas imagens não constituem verificação independente.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-011",
@@ -574,13 +576,11 @@
       "seller_shop_id": "469067380",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 63.51,
-        "type": "com cupom",
-        "other_amount_brl": 73,
-        "other_type": "sem cupom",
-        "observed_on": "2026-10-15",
+        "amount_brl": 66,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 4.8,
@@ -588,7 +588,7 @@
         "sales_count_at_least": 181,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -616,7 +616,8 @@
         "./assets/produtos/SHP-011/07-estampa-bege.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Sete imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP, preservando as dimensões de origem. Capa com costas do moletom preto e mensagem Democracia Corinthiana; detalhes da estampa têm resolução original menor."
+      "image_source_note": "Sete imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP, preservando as dimensões de origem. Capa com costas do moletom preto e mensagem Democracia Corinthiana; detalhes da estampa têm resolução original menor.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-012",
@@ -634,13 +635,11 @@
       "seller_shop_id": "401562820",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 52.99,
-        "type": "preço anunciado",
-        "other_amount_brl": null,
-        "other_type": null,
-        "observed_on": "2026-10-15",
+        "amount_brl": 56.99,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 4.9,
@@ -648,7 +647,7 @@
         "sales_count_at_least": 108,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -673,7 +672,8 @@
         "./assets/produtos/SHP-012/06-edicao-especial.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Seis imagens fornecidas pelo responsável em 16/10/2026, otimizadas em WebP sem ampliar a resolução original. Capa com taça e embalagem em fundo branco. A oferta contém uma taça individual."
+      "image_source_note": "Seis imagens fornecidas pelo responsável em 16/10/2026, otimizadas em WebP sem ampliar a resolução original. Capa com taça e embalagem em fundo branco. A oferta contém uma taça individual.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-013",
@@ -691,13 +691,11 @@
       "seller_shop_id": "1848758302",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 17.2,
-        "type": "com cupom",
-        "other_amount_brl": 18.2,
-        "other_type": "sem cupom",
-        "observed_on": "2026-10-15",
+        "amount_brl": 18.04,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 4.9,
@@ -705,7 +703,7 @@
         "sales_count_at_least": 69,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -728,7 +726,8 @@
         "./assets/produtos/SHP-013/05-estampa-detalhe.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Cinco fotos fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP, preservando a resolução original de 450 × 450 pixels. Capa com escudo branco. Imagens ilustram estampas; compatibilidade, recortes e quantidade devem ser conferidos na variante do anúncio."
+      "image_source_note": "Cinco fotos fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP, preservando a resolução original de 450 × 450 pixels. Capa com escudo branco. Imagens ilustram estampas; compatibilidade, recortes e quantidade devem ser conferidos na variante do anúncio.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-014",
@@ -747,12 +746,10 @@
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
         "amount_brl": 45,
-        "type": "menor preço da faixa",
-        "other_amount_brl": 85,
-        "other_type": "maior preço da faixa",
-        "observed_on": "2026-10-15",
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 4.9,
@@ -760,7 +757,7 @@
         "sales_count_at_least": 107,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "variation_note": "Faixa de preços por tamanho/variação (R$45–85), não é preço fixo.",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
@@ -779,7 +776,8 @@
         "./assets/produtos/SHP-014/01-bandeira-grande.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Uma foto fornecida pelo responsável em 16/10/2026 e otimizada em WebP, preservando a resolução original de 800 × 800 pixels. Imagem usada como capa e na página do produto."
+      "image_source_note": "Uma foto fornecida pelo responsável em 16/10/2026 e otimizada em WebP, preservando a resolução original de 800 × 800 pixels. Imagem usada como capa e na página do produto.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-015",
@@ -797,13 +795,11 @@
       "seller_shop_id": "587072692",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 741.52,
-        "type": "Pix com cupom",
-        "other_amount_brl": 817.99,
-        "other_type": "outros métodos sem cupom",
-        "observed_on": "2026-10-15",
+        "amount_brl": 749.8,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 5,
@@ -811,7 +807,7 @@
         "sales_count_at_least": 4,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -860,7 +856,8 @@
           ],
           "provenance": "Nome, nota, comentário e fotos fornecidos pelo responsável da Shop Fiel como depoimento externo do mesmo produto."
         }
-      ]
+      ],
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-016",
@@ -878,13 +875,11 @@
       "seller_shop_id": "698219490",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 230.05,
-        "type": "Pix com cupom",
-        "other_amount_brl": 254.9,
-        "other_type": "outros métodos sem cupom",
-        "observed_on": "2026-10-15",
+        "amount_brl": 230.06,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 5,
@@ -892,7 +887,7 @@
         "sales_count_at_least": 71,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -916,7 +911,8 @@
         "./assets/produtos/SHP-016/06-editorial.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Seis fotos fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP na resolução original de 1024 × 1024 pixels. Capa frontal da camisa masculina; foto com duas pessoas é editorial e não comprova inclusão de outra peça."
+      "image_source_note": "Seis fotos fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP na resolução original de 1024 × 1024 pixels. Capa frontal da camisa masculina; foto com duas pessoas é editorial e não comprova inclusão de outra peça.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-017",
@@ -935,12 +931,10 @@
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
         "amount_brl": 29.57,
-        "type": "preço anunciado",
-        "other_amount_brl": null,
-        "other_type": null,
-        "observed_on": "2026-10-15",
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 4.6,
@@ -948,7 +942,7 @@
         "sales_count_at_least": 114,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -970,7 +964,8 @@
         "./assets/produtos/SHP-017/01-camiseta-branca-estampa.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Uma foto fornecida pelo responsável em 16/10/2026 e otimizada em WebP na resolução original de 930 × 930 pixels. Capa e imagem do produto com a camiseta branca dobrada e sua estampa tipográfica."
+      "image_source_note": "Uma foto fornecida pelo responsável em 16/10/2026 e otimizada em WebP na resolução original de 930 × 930 pixels. Capa e imagem do produto com a camiseta branca dobrada e sua estampa tipográfica.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-018",
@@ -988,13 +983,11 @@
       "seller_shop_id": "1685567889",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 38.98,
-        "type": "preço anunciado",
-        "other_amount_brl": null,
-        "other_type": null,
-        "observed_on": "2026-10-15",
+        "amount_brl": 61.6,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 5,
@@ -1002,7 +995,7 @@
         "sales_count_at_least": 28,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -1023,7 +1016,8 @@
         "./assets/produtos/SHP-018/02-preta-escudos.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Duas fotos fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP sem ampliar a resolução original. Capa com a camiseta branca e segunda imagem com a versão preta."
+      "image_source_note": "Duas fotos fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP sem ampliar a resolução original. Capa com a camiseta branca e segunda imagem com a versão preta.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-019",
@@ -1042,12 +1036,10 @@
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
         "amount_brl": 65.9,
-        "type": "preço anunciado",
-        "other_amount_brl": null,
-        "other_type": null,
-        "observed_on": "2026-10-15",
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 5,
@@ -1055,7 +1047,7 @@
         "sales_count_at_least": 102,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -1075,7 +1067,8 @@
         "./assets/produtos/SHP-019/03-caixa.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Três imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP na resolução original de 800 × 800 pixels. Capa com os seis copos e a embalagem; galeria com o conjunto e a caixa."
+      "image_source_note": "Três imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP na resolução original de 800 × 800 pixels. Capa com os seis copos e a embalagem; galeria com o conjunto e a caixa.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-020",
@@ -1093,13 +1086,11 @@
       "seller_shop_id": "393058924",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 32.25,
-        "type": "com cupom",
-        "other_amount_brl": 37.5,
-        "other_type": "sem cupom",
-        "observed_on": "2026-10-15",
+        "amount_brl": 37.5,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável"
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 5,
@@ -1107,7 +1098,7 @@
         "sales_count_at_least": 68,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -1133,7 +1124,8 @@
         "./assets/produtos/SHP-020/07-informacoes-termicas.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Sete imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP na resolução original de 1024 × 1024 pixels. Capa com copo branco personalizado; galeria com cores, medidas, uso e informações do vendedor. Nomes e objetos de cenário são ilustrativos."
+      "image_source_note": "Sete imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP na resolução original de 1024 × 1024 pixels. Capa com copo branco personalizado; galeria com cores, medidas, uso e informações do vendedor. Nomes e objetos de cenário são ilustrativos.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-021",
@@ -1151,14 +1143,11 @@
       "seller_shop_id": "310274254",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 75.48,
-        "type": "preço anunciado antes de início de oferta-relâmpago",
-        "other_amount_brl": null,
-        "other_type": null,
-        "observed_on": "2026-10-15",
+        "amount_brl": 75.49,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "print do anúncio enviado pelo responsável",
-        "note": "Print indica oferta-relâmpago programada para 16/10; não sugerir que a promoção está ativa."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": {
         "rating": 4.9,
@@ -1166,7 +1155,7 @@
         "sales_count_at_least": 2000,
         "observed_on": "2026-10-15"
       },
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -1192,7 +1181,8 @@
         "./assets/produtos/SHP-021/07-manta-poltrona.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Sete imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP na resolução original de 1024 × 1024 pixels. Capa com a manta na cama; galeria com sofá, textura, embalagem, informações e ambientes ilustrativos."
+      "image_source_note": "Sete imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP na resolução original de 1024 × 1024 pixels. Capa com a manta na cama; galeria com sofá, textura, embalagem, informações e ambientes ilustrativos.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-022",
@@ -1208,7 +1198,7 @@
       "category_id": "souvenirs",
       "seller_product_id": "22794802701",
       "seller_shop_id": "1618131099",
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-16",
       "affiliate_link_mapping_confirmation_source": "Responsável solicitou a troca completa do SHP-022 para o anúncio iPhone e forneceu novo link curto e URL do produto.",
@@ -1248,10 +1238,11 @@
       "price_snapshot": {
         "amount_brl": 19.63,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço atual informado pelo responsável em conversa em 16/10/2026; condições de pagamento e variação não especificadas."
-      }
+        "source": "Conferência manual do responsável em 11/12/2026"
+      },
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-023",
@@ -1271,12 +1262,12 @@
       "price_snapshot": {
         "amount_brl": 176.7,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável em conversa em 16/10/2026; condições de pagamento e variação não especificadas."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "rating_snapshot": null,
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -1303,7 +1294,8 @@
         "./assets/produtos/SHP-023/08-preto-lateral.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Oito imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP sem ampliar a resolução original. Capa com o par preto; galeria com versões creme e branca, escudo, solados e vista lateral."
+      "image_source_note": "Oito imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP sem ampliar a resolução original. Capa com o par preto; galeria com versões creme e branca, escudo, solados e vista lateral.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-024",
@@ -1319,7 +1311,7 @@
       "category_id": "casuais",
       "seller_shop_id": "1316691667",
       "seller_product_id": "23993549670",
-      "availability": "not_verified",
+      "availability": "available",
       "listing_title_verified_at": "2026-10-15",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
@@ -1344,12 +1336,13 @@
       "photo_added_on": "2026-10-16",
       "image_source_note": "Quatro imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP sem ampliar a resolução original. Capa com pai e filho juntos; galeria com vista das costas e apresentação das peças adulta e infantil.",
       "price_snapshot": {
-        "amount_brl": 122.47,
+        "amount_brl": 54.26,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável em conversa em 16/10/2026; condições de pagamento e variação não especificadas."
-      }
+        "source": "Conferência manual do responsável em 11/12/2026"
+      },
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "SHP-025",
@@ -1367,14 +1360,14 @@
       "seller_shop_id": "1021676691",
       "seller_product_id": "58259857899",
       "price_snapshot": {
-        "amount_brl": 125.68,
+        "amount_brl": 127.3,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável em conversa em 16/10/2026; condições de pagamento e variação não especificadas."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "listing_title_verified_at": "2026-10-15",
-      "availability": "not_verified",
+      "availability": "available",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -1394,7 +1387,8 @@
         "./assets/produtos/SHP-025/02-bordado-detalhes.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Duas imagens fornecidas pelo responsável em 16/10/2026, otimizadas em WebP sem ampliar a resolução original. Capa frontal de 544 × 544 pixels e detalhe do bordado de 1024 × 1024 pixels. Acessórios e outras peças do look não são apresentados como itens inclusos."
+      "image_source_note": "Duas imagens fornecidas pelo responsável em 16/10/2026, otimizadas em WebP sem ampliar a resolução original. Capa frontal de 544 × 544 pixels e detalhe do bordado de 1024 × 1024 pixels. Acessórios e outras peças do look não são apresentados como itens inclusos.",
+      "availability_checked_on": "2026-12-11"
     }
   ],
   "identified_count": 25,
