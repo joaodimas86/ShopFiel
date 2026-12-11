@@ -17,7 +17,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "souvenirs",
-      "availability": "not_verified",
+      "availability": "out_of_stock",
       "description": "O lugar de tantos encontros com a Fiel, agora no seu cantinho corinthiano. A Miniatura Neo Química Arena com LED em Impressão 3D PLA reproduz o estádio do Corinthians em uma peça decorativa para a mesa de trabalho, a estante ou a sala gamer. A iluminação destaca o campo e as arquibancadas, criando um ponto de atenção na decoração e uma ideia de presente para quem vive a torcida pelo Timão. Segundo a descrição fornecida, a miniatura é produzida artesanalmente em PLA, nas cores branca e preta, com fita de LED e botão de liga e desliga. A embalagem contém uma miniatura e uma fonte de energia. Confira no Mercado Livre as dimensões, a voltagem da fonte e as condições atuais da oferta antes da compra.",
       "highlights": [
         "Miniatura decorativa da Neo Química Arena, produzida em impressão 3D, conforme a descrição enviada.",
@@ -44,7 +44,8 @@
         "./assets/produtos/ML-001/04-apresentacao.webp",
         "./assets/produtos/ML-001/05-arena-angulo.webp"
       ],
-      "image_source_note": "Cinco imagens fornecidas pelo responsável em 16/10/2026 e convertidas para WebP sem ampliação. Fotos ambientadas são ilustrativas; capa com a miniatura iluminada."
+      "image_source_note": "Cinco imagens fornecidas pelo responsável em 16/10/2026 e convertidas para WebP sem ampliação. Fotos ambientadas são ilustrativas; capa com a miniatura iluminada.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-002",
@@ -57,7 +58,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "camisas-atuais",
-      "availability": "not_verified",
+      "availability": "out_of_stock",
       "description": "A paixão pelo Timão ganha uma nova cor para acompanhar a Fiel. A Camisa Corinthians III 2026/27 Azul com Gola Polo, identificada pelo responsável da Shop Fiel como o terceiro uniforme da temporada, combina o escudo no peito com grafismos em tons de azul, mangas curtas e detalhes escuros nos ombros. Uma opção para vestir a torcida nos dias de jogo e levar a identidade corinthiana para outros momentos da rotina. A descrição do vendedor apresenta a peça como leve, confortável e de bom caimento. Confira no Mercado Livre a composição, a tabela de medidas, a procedência e as variações disponíveis antes de escolher seu tamanho.",
       "highlights": [
         "Modelo identificado pelo responsável da Shop Fiel como o terceiro uniforme Corinthians 2026/27.",
@@ -83,7 +84,8 @@
         "./assets/produtos/ML-002/04-escudo-detalhe.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Quatro imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa com a camisa azul no modelo; galeria com vista frontal, costas e detalhe do escudo."
+      "image_source_note": "Quatro imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa com a camisa azul no modelo; galeria com vista frontal, costas e detalhe do escudo.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-003",
@@ -109,7 +111,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "historicas",
-      "availability": "not_verified",
+      "availability": "available",
       "description": "Há camisas que fazem a memória da torcida entrar em campo outra vez. A Camisa Polo Corinthians Retrô Listrada Japão 2012 Coimbra traz essa inspiração para o dia a dia, com fundo preto, listras brancas e detalhes que remetem à campanha comemorada pela Fiel. O escudo bordado ganha destaque no peito ao lado de um bordado em caracteres japoneses, em dourado, com detalhe vermelho. A gola polo com abertura em V e a etiqueta Linha Ouro completam o visual clássico mostrado nas fotos. Uma opção para vestir a paixão pelo Timão em encontros com amigos, dias de jogo ou para presentear um corinthiano que guarda as lembranças de 2012. A descrição do anúncio identifica a marca Coimbra e menciona algodão; confira a composição exata na etiqueta e a tabela de medidas no Mercado Livre antes de escolher seu tamanho.",
       "highlights": [
         "Polo masculina de manga curta, preta com listras verticais brancas, conforme as fotos.",
@@ -121,11 +123,11 @@
         "Consulte medidas, numeração, procedência, cuidados de lavagem e condições atuais da oferta no Mercado Livre."
       ],
       "price_snapshot": {
-        "amount_brl": 168.21,
+        "amount_brl": 187.9,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável em conversa em 16/10/2026; condições de pagamento não especificadas."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "description_source": "Texto editorial original baseado na descrição e nas imagens fornecidas pelo responsável em 16/10/2026. Nome comemorativo Japão 2012, marca Coimbra e referência a algodão são informações do anúncio. Composição percentual e licenciamento não foram verificados. Não se afirmam desempenho ou durabilidade superiores.",
       "images": [
@@ -138,7 +140,8 @@
         "./assets/produtos/ML-004/07-detalhes.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Oito anexos fornecidos pelo responsável, com uma foto repetida da manga. Sete imagens usadas na galeria e otimizadas em WebP sem ampliação; capa com o modelo vestindo a polo."
+      "image_source_note": "Oito anexos fornecidos pelo responsável, com uma foto repetida da manga. Sete imagens usadas na galeria e otimizadas em WebP sem ampliação; capa com o modelo vestindo a polo.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-005",
@@ -151,7 +154,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "historicas",
-      "availability": "not_verified",
+      "availability": "available",
       "description": "Há detalhes que fazem uma geração inteira voltar a torcer como naquele tempo. A Camisa Retrô Corinthians 1998 Masculina DDD Embratel Branca resgata a identidade alvinegra do fim dos anos 1990, com o patrocínio em destaque no peito e nas costas, escudo aplicado em patch e faixas pretas nos ombros e nas mangas. A gola polo com abertura em V completa o visual clássico de uma peça pensada para quem gosta de vestir as memórias do Timão. Para acompanhar o jogo, encontrar amigos ou presentear um colecionador de camisas retrô, o modelo leva essa inspiração ao look casual. Segundo a descrição do vendedor, a composição é 100% poliéster, com modelagem masculina e mangas curtas, e o produto é apresentado como oficial licenciado. Confira a tabela de medidas, a identificação de procedência e as condições atuais no Mercado Livre.",
       "highlights": [
         "Camisa retrô masculina inspirada no modelo Corinthians 1998, conforme a identificação do anúncio.",
@@ -174,12 +177,13 @@
       "photo_added_on": "2026-10-16",
       "image_source_note": "Cinco imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa frontal da camisa; galeria com modelo, costas, detalhes das mangas e look casual.",
       "price_snapshot": {
-        "amount_brl": 164.88,
+        "amount_brl": 141,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
-      }
+        "source": "Conferência manual do responsável em 11/12/2026"
+      },
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-006",
@@ -193,7 +197,7 @@
       "verified_at": null,
       "category_id": "casuais",
       "subcategory_id": "feminino",
-      "availability": "not_verified",
+      "availability": "out_of_stock",
       "description": "A torcida é a mesma; o jeito de vestir essa paixão é seu. O Cropped Feminino Corinthians Rosa e Branco com Gola Polo leva a identidade do Timão para um visual casual, com grafismos nas faixas claras e rosas e contraste preto na gola com abertura em V. O escudo no peito e a inscrição Corinthians nas costas completam a peça, conforme as fotos. Para acompanhar o jogo, encontrar as amigas ou combinar com jeans, shorts e saias, o corte cropped cria uma opção de look para torcedoras que gostam de colocar personalidade na produção. Segundo a descrição do vendedor, a composição é 100% algodão, com emblema bordado e tamanhos P, M, G e GG. O anúncio apresenta o produto como oficial e licenciado; confira a etiqueta, a tabela de medidas e a identificação de procedência no Mercado Livre.",
       "highlights": [
         "Cropped feminino em rosa e branco, com grafismos, gola polo preta com abertura em V e mangas curtas, conforme as fotos.",
@@ -221,7 +225,8 @@
         "./assets/produtos/ML-006/05-editorial-torcedoras.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Cinco imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa com mulher vestindo o cropped no estádio, escolhida pelo responsável; galeria com frente no cabide, costas, etiqueta e imagem de torcedoras."
+      "image_source_note": "Cinco imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa com mulher vestindo o cropped no estádio, escolhida pelo responsável; galeria com frente no cabide, costas, etiqueta e imagem de torcedoras.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-007",
@@ -234,7 +239,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "casuais",
-      "availability": "not_verified",
+      "availability": "available",
       "description": "Uma cor marcante para uma paixão que acompanha você em qualquer lugar. A Camisa Corinthians Friso Laranja Masculina 100% Poliéster combina o escudo aplicado no peito com detalhes pretos na gola, nos ombros, nas mangas e nas laterais, conforme as fotos. A faixa lateral com inscrições SCCP reforça a identidade do Timão em um visual para acompanhar o jogo, encontrar os amigos ou compor um look casual com jeans e bermuda. Segundo as especificações fornecidas, a peça é de origem nacional, tem mangas curtas, gola careca e composição 100% poliéster. Uma opção para torcedores que procuram uma camisa do Corinthians laranja com contraste preto e presença no dia a dia. Confira a tabela de medidas e escolha seu tamanho no Mercado Livre.",
       "highlights": [
         "Camisa masculina Corinthians Friso Laranja, com detalhes pretos e escudo aplicado no peito.",
@@ -246,11 +251,11 @@
         "Consulte medidas, numeração disponível, cuidados de conservação e condições atuais da oferta no Mercado Livre. As tonalidades podem variar conforme a tela."
       ],
       "price_snapshot": {
-        "amount_brl": 148.95,
+        "amount_brl": 138.95,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "description_source": "Texto editorial original baseado nas quatro imagens e nas especificações fornecidas pelo responsável em 16/10/2026. Composição, cor predominante laranja, origem nacional, escudo aplicado e modelagem masculina são informações enviadas. Não se afirma licenciamento oficial, associação a uniforme de jogo, tecnologia de tecido ou desempenho não comprovado.",
       "images": [
@@ -260,7 +265,8 @@
         "./assets/produtos/ML-007/04-costas.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Quatro imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa frontal no modelo; galeria com lateral, pose de torcida e costas."
+      "image_source_note": "Quatro imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa frontal no modelo; galeria com lateral, pose de torcida e costas.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-008",
@@ -273,7 +279,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "camisas-atuais",
-      "availability": "not_verified",
+      "availability": "out_of_stock",
       "description": "Preto e branco para vestir uma paixão que dispensa explicação. A Camisa Corinthians Branca e Preta com Escudo Central combina o corpo claro com mangas e laterais pretas, em um visual clássico que coloca o símbolo do Timão em destaque. A gola redonda e as mangas curtas completam a peça, enquanto a inscrição interna “Todo Poderoso Timão”, visível no material enviado, acrescenta um detalhe de identificação com a Fiel. Para acompanhar o jogo, reunir os amigos ou levar a torcida para o dia a dia, é uma opção de camisa alvinegra e de presente para corinthianos. O vendedor descreve o tecido como leve e respirável; confira a composição, a tabela de medidas e a procedência no Mercado Livre antes de escolher seu tamanho.",
       "highlights": [
         "Camisa Corinthians com corpo branco, mangas e laterais pretas e escudo central, conforme as imagens.",
@@ -299,7 +305,8 @@
         "./assets/produtos/ML-008/04-escudo-detalhe.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Quatro imagens acessíveis fornecidas pelo responsável foram otimizadas em WebP sem ampliação. Capa frontal da camisa. O arquivo adicional 05880951A3.jpg não estava acessível no caminho informado e não foi incluído na galeria."
+      "image_source_note": "Quatro imagens acessíveis fornecidas pelo responsável foram otimizadas em WebP sem ampliação. Capa frontal da camisa. O arquivo adicional 05880951A3.jpg não estava acessível no caminho informado e não foi incluído na galeria.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-009",
@@ -312,7 +319,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "historicas",
-      "availability": "not_verified",
+      "availability": "available",
       "description": "Uma camisa para vestir as lembranças e reconhecer a paixão nos detalhes. A Camisa Corinthians Retrô Pepsi-Cola Branca Masculina 90 Anos combina o corpo branco com a inscrição azul no peito e gola polo preta com amarração, em um visual que aproxima futebol e estilo vintage. O monograma CP com a referência 1910, o emblema de 90 anos na manga e a etiqueta comemorativa apresentados nas fotos dão personalidade à peça. Para acompanhar os jogos, encontrar os amigos ou presentear um colecionador de camisas do Corinthians, o modelo leva a identidade alvinegra para o dia a dia. A galeria também mostra o detalhe “Bi Campeão Brasileiro 98/99”. Confira a composição, a identificação da edição, a procedência e a tabela de medidas no Mercado Livre antes de escolher seu tamanho.",
       "highlights": [
         "Camisa retrô masculina branca, com inscrição Pepsi-Cola em azul e gola polo preta com amarração, conforme as fotos.",
@@ -324,11 +331,11 @@
         "Tonalidades podem variar conforme a iluminação e a tela. Confirme preço, estoque e condições atuais da oferta no Mercado Livre."
       ],
       "price_snapshot": {
-        "amount_brl": 189.9,
+        "amount_brl": 184.97,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "description_source": "Texto editorial original baseado nas cinco imagens e na descrição fornecidas pelo responsável em 16/10/2026. A referência a 1990 foi substituída no título editorial por 90 Anos devido às inscrições comemorativas e 98/99 visíveis nas fotos. Não se identifica um ano exato de fabricação, composição não informada, licenciamento ou autenticidade verificada.",
       "images": [
@@ -339,7 +346,8 @@
         "./assets/produtos/ML-009/05-detalhe-9899.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Cinco imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa frontal no modelo; galeria com amarração, etiqueta comemorativa e detalhes das mangas."
+      "image_source_note": "Cinco imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa frontal no modelo; galeria com amarração, etiqueta comemorativa e detalhes das mangas.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-010",
@@ -352,7 +360,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "historicas",
-      "availability": "not_verified",
+      "availability": "out_of_stock",
       "description": "Tem camisa que basta olhar para lembrar da torcida, dos jogos e das histórias contadas entre amigos. A Camisa Corinthians Retrô Preta Topper Pepsi Masculina traz essa memória para o guarda-roupa, com corpo preto, recortes brancos e escudo central em destaque. A marca Topper acima do escudo, a inscrição Pepsi no peito e nas costas e os detalhes nas mangas compõem o visual de inspiração nos anos 2000 apresentado no anúncio. Com mangas curtas, gola redonda e costas sem número nas fotos, a peça combina com jeans, bermuda e a vontade de vestir o Timão em qualquer dia da semana. Uma opção para acompanhar os jogos, presentear um corinthiano ou ampliar uma coleção de camisas retrô. Confira a composição, a tabela de medidas e a procedência no Mercado Livre antes de escolher seu tamanho.",
       "highlights": [
         "Camisa retrô masculina preta, com recortes brancos e gola redonda, conforme as imagens.",
@@ -381,7 +389,8 @@
         "./assets/produtos/ML-010/06-costas-completa.webp"
       ],
       "photo_added_on": "2026-10-16",
-      "image_source_note": "Sete anexos recebidos, sendo a última foto das costas repetida. Seis imagens usadas na galeria e otimizadas em WebP sem ampliação. Capa com vista frontal no modelo."
+      "image_source_note": "Sete anexos recebidos, sendo a última foto das costas repetida. Seis imagens usadas na galeria e otimizadas em WebP sem ampliação. Capa com vista frontal no modelo.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-011",
@@ -395,7 +404,16 @@
       "verified_at": null,
       "canonical_product_id": "SHP-006",
       "notes": "Responsável confirmou ser o mesmo produto do SHP-006 e solicitou apenas botão Mercado Livre na página existente. Não criar ficha duplicada. Link curto original preservado.",
-      "mapping_confirmed_by_owner_on": "2026-10-16"
+      "mapping_confirmed_by_owner_on": "2026-10-16",
+      "price_snapshot": {
+        "amount_brl": 230.9,
+        "type": "valor informado pelo responsável",
+        "observed_on": "2026-12-11",
+        "live_price": false,
+        "source": "Conferência manual do responsável em 11/12/2026"
+      },
+      "availability": "available",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-012",
@@ -408,7 +426,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "casuais",
-      "availability": "not_verified",
+      "availability": "out_of_stock",
       "description": "Vista a paixão pelo Timão com a Camisa Corinthians Baby Look Feminina Branca Dry com Recortes. O branco ganha contraste com o escudo preto estampado e as costuras escuras que destacam os recortes da peça. A modelagem feminina levemente acinturada combina com jeans, shorts e roupas esportivas, acompanhando os dias de jogo, os treinos e os momentos de lazer. Segundo as informações do vendedor, o tecido Dry 100% poliéster tem toque macio, é leve, respirável e de secagem rápida. As mangas curtas e a gola redonda completam um visual versátil para levar o Corinthians ao dia a dia. Confira a tabela de medidas e os tamanhos disponíveis no Mercado Livre antes de escolher a sua.",
       "highlights": [
         "Modelo baby look feminino, com caimento levemente acinturado.",
@@ -436,7 +454,8 @@
         "./assets/produtos/ML-012/02-frente.webp",
         "./assets/produtos/ML-012/03-escudo-etiqueta.webp",
         "./assets/produtos/ML-012/04-costas.webp"
-      ]
+      ],
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-013",
@@ -449,7 +468,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "camisas-atuais",
-      "availability": "not_verified",
+      "availability": "available",
       "description": "A Camisa Corinthians II 2026/27 Preta com Listras Brancas leva a identidade alvinegra para os dias de jogo e para o seu visual casual. O fundo preto, as listras verticais brancas e os acabamentos claros na gola e nas mangas criam um conjunto marcante, com o escudo do Corinthians em destaque no peito. Apresentado pelo vendedor como uma homenagem aos 50 anos da Invasão Corintiana de 1976, o modelo une referências à história da Fiel e estilo esportivo. Segundo o anúncio, a peça conta com tecnologia Dri-FIT para auxiliar no gerenciamento do suor. A versão mostrada nas fotos tem mangas curtas e costas sem número. O anúncio do Mercado Livre reúne três opções de camisas: selecione o modelo II preto com listras brancas e confira as fotos, a tabela de medidas e as características da variação antes de comprar.",
       "highlights": [
         "Modelo masculino anunciado como camisa II do Corinthians, temporada 2026/27.",
@@ -463,11 +482,11 @@
         "Tamanhos, composição, procedência, embalagem, frete e prazo de envio devem ser confirmados no Mercado Livre."
       ],
       "price_snapshot": {
-        "amount_brl": 209.92,
+        "amount_brl": 299.9,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-22",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável para o modelo II preto em 22/10/2026; pode variar conforme modelo, tamanho e pagamento."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "description_source": "Texto editorial original baseado nas imagens e nas informações fornecidas pelo responsável em 22/10/2026. Correspondência com o link ML-013 confirmada pelo responsável. Temporada, homenagem, marca e tecnologia são informações do vendedor, sem autenticação independente.",
       "photo_added_on": "2026-10-22",
@@ -480,7 +499,8 @@
         "./assets/produtos/ML-013/04-detalhe-peito.webp",
         "./assets/produtos/ML-013/05-modelo-detalhe.webp",
         "./assets/produtos/ML-013/06-modelo-costas.webp"
-      ]
+      ],
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-014",
@@ -493,7 +513,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "souvenirs",
-      "availability": "not_verified",
+      "availability": "available",
       "description": "Complete o visual alvinegro com o Boné Corinthians Supercap Branco com Monograma CP e Ajuste Traseiro. A combinação da cor branca com o bordado preto na parte frontal traz uma referência discreta ao Timão, fácil de combinar com camisetas, camisas de futebol e roupas casuais. A aba curva e o fechamento traseiro com regulagem permitem adaptar o uso à sua rotina, dos dias de jogo aos passeios pela cidade. As fotos mostram painéis fechados, pequenos ilhoses de ventilação e acabamento interno com a identificação Supercap. Uma opção de acessório para torcer pelo Corinthians ou presentear quem leva o clube para todos os lugares. Confira as medidas, a composição e as características da versão escolhida no Mercado Livre antes de comprar.",
       "highlights": [
         "Cor branca com monograma CP preto bordado na parte frontal.",
@@ -507,11 +527,11 @@
         "A descrição do vendedor usa o termo trucker, mas as fotos mostram painéis fechados. Confirme o modelo e o material antes da compra."
       ],
       "price_snapshot": {
-        "amount_brl": 64.76,
+        "amount_brl": 78.99,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-29",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Valor informado pelo responsável em 29/10/2026; condições de pagamento não especificadas."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "description_source": "Texto editorial baseado nas cinco imagens e na descrição do vendedor enviadas pelo responsável em 29/10/2026. Não se afirma composição, tamanho ou tela respirável sem confirmação. Originalidade e garantia são informações do vendedor.",
       "photo_added_on": "2026-10-29",
@@ -522,7 +542,8 @@
         "./assets/produtos/ML-014/03-acabamento-interno.webp",
         "./assets/produtos/ML-014/04-modelo-estadio.webp",
         "./assets/produtos/ML-014/05-composicao-casual.webp"
-      ]
+      ],
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-015",
@@ -535,7 +556,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "souvenirs",
-      "availability": "not_verified",
+      "availability": "available",
       "description": "O Timão também tem lugar na mesa de jogo! O Baralho Plástico Corinthians Copas Personalizado com Escudo reúne a paixão alvinegra e a diversão de uma boa partida entre amigos ou em família. São 52 cartas em plástico, com personalização do escudo do Corinthians, para levar a identidade da Fiel aos momentos de lazer. Uma ideia de presente para aquele corinthiano que não perde a chance de reunir a turma e falar de futebol. Seja no encontro do fim de semana ou na resenha antes do jogo, coloque as cartas na mesa e deixe a paixão pelo Corinthians participar da partida. Confira no Mercado Livre as características do baralho, os itens incluídos e as condições de entrega.",
       "highlights": [
         "Baralho Copas personalizado com o escudo do Corinthians, conforme as informações fornecidas.",
@@ -547,11 +568,11 @@
         "Confira dimensões, conteúdo da embalagem, cuidados de conservação, preço, frete e disponibilidade no anúncio."
       ],
       "price_snapshot": {
-        "amount_brl": 37.5,
+        "amount_brl": 35.51,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-29",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável em 29/10/2026; condições de pagamento não especificadas."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "images": [
         "./assets/produtos/ML-015/01-baralho-ambiente.webp",
@@ -562,7 +583,8 @@
       ],
       "photo_added_on": "2026-10-29",
       "description_source": "Texto editorial baseado nas informações e nas cinco imagens fornecidas pelo responsável; sem verificação independente de estoque, licenciamento ou preço no destino.",
-      "image_source_note": "Cinco imagens fornecidas pelo responsável, otimizadas em WebP. Imagem ambientada ilustrativa; objetos do cenário não incluídos."
+      "image_source_note": "Cinco imagens fornecidas pelo responsável, otimizadas em WebP. Imagem ambientada ilustrativa; objetos do cenário não incluídos.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-016",
@@ -575,7 +597,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "casuais",
-      "availability": "not_verified",
+      "availability": "out_of_stock",
       "description": "O peso do rap. A força da Fiel. Uma camiseta que veste as suas raízes. A Camiseta Corinthians x Sabotage oversized preta une a paixão pelo Timão à memória de uma voz marcante do rap nacional. Uma peça para quem se identifica com a cultura das ruas, a música e o sentimento que atravessa gerações de corinthianos. Com visual urbano e modelagem ampla, combina uma estampa frontal com os nomes Corinthians e Sabotage a uma arte de destaque nas costas, reunindo o retrato do rapper e elementos do clube. Confeccionada em malha encorpada 100% algodão, oferece toque macio e caimento solto. A gola em ribana larga complementa o estilo, e as estampas em silk com tinta à base de água valorizam a homenagem. Use com jeans, bermuda ou calça cargo para assistir ao jogo, encontrar os amigos ou curtir um show. Acompanha caixa promocional exclusiva: uma opção de presente para corinthianos e fãs de rap. Consulte a tabela de medidas do vendedor antes de escolher o tamanho.",
       "highlights": [
         "Cor preta; composição 100% algodão, conforme ficha fornecida.",
@@ -613,7 +635,8 @@
         "./assets/produtos/ML-016/04-modelagem.webp",
         "./assets/produtos/ML-016/05-caixa-promocional.webp"
       ],
-      "photo_added_on": "2026-11-10"
+      "photo_added_on": "2026-11-10",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-017",
@@ -626,7 +649,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "casuais",
-      "availability": "not_verified",
+      "availability": "available",
       "description": "O escudo no peito. A identidade da Fiel em cada detalhe. A jaqueta Corinthians masculina preta e cinza com capuz é para quem leva o Timão para além dos dias de jogo. Com visual esportivo, combinação de cores versátil e escudo em destaque no peito, a peça coloca a paixão corinthiana no centro do seu estilo. Da arquibancada à rotina na cidade, é uma opção para completar o visual com personalidade. O contraste entre a parte superior preta e o corpo cinza facilita as combinações com jeans, calça esportiva ou jogger. O escudo em tons escuros acompanha a proposta discreta, enquanto os detalhes gráficos nas mangas acrescentam personalidade. O capuz com ajuste, o fechamento frontal completo e os bolsos laterais com zíper reúnem praticidade no dia a dia. Procurando um presente para corinthiano? Esta jaqueta reúne estilo esportivo e identificação com o clube em uma peça fácil de incluir no guarda-roupa. Vista a sua paixão. Leve o Corinthians com você.",
       "highlights": [
         "Jaqueta masculina do Corinthians nas cores preta e cinza, conforme as fotos fornecidas.",
@@ -649,13 +672,14 @@
       "price_snapshot": {
         "amount_brl": 287.97,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-11-18",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável em 18/11/2026; não verificado no destino."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "photo_added_on": "2026-11-18",
       "description_source": "Descrição editorial baseada nas cinco fotos fornecidas pelo responsável.",
-      "image_source_note": "Fotos fornecidas pelo responsável, otimizadas em WebP."
+      "image_source_note": "Fotos fornecidas pelo responsável, otimizadas em WebP.",
+      "availability_checked_on": "2026-12-11"
     },
     {
       "id": "ML-018",
@@ -668,7 +692,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "souvenirs",
-      "availability": "not_verified",
+      "availability": "available",
       "description": "A paixão pelo Timão também entra em campo. A Bola de Futebol Corinthians Estádios 5 leva o escudo e as cores do clube para a sua próxima partida. Com visual preto e branco, detalhes gráficos e a inscrição Tu és orgulho, é uma escolha para quem quer transformar a brincadeira, a resenha e o futebol com os amigos em mais uma forma de representar o Corinthians. Indicada para uso recreativo, combina a identidade alvinegra com cobertura em PVC FOAM e construção de 32 gomos costurados à máquina. Uma opção para momentos de lazer com a bola nos pés ou para presentear aquele corinthiano que vive futebol. O modelo tem peso aproximado de 420 a 450 gramas, conforme as especificações fornecidas pelo vendedor. O escudo do Sport Club Corinthians Paulista aparece em destaque, acompanhado pelo nome Corinthians e por elementos gráficos em preto e branco. Reúna os amigos, prepare a brincadeira e coloque a paixão alvinegra em jogo.",
       "highlights": [
         "Modelo: Bola Corinthians Estádios 5.",
@@ -692,12 +716,13 @@
       "price_snapshot": {
         "amount_brl": 77.9,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-11-18",
+        "observed_on": "2026-12-11",
         "live_price": false,
-        "source": "Preço informado pelo responsável em 18/11/2026."
+        "source": "Conferência manual do responsável em 11/12/2026"
       },
       "photo_added_on": "2026-11-18",
-      "description_source": "Informações e cinco fotos fornecidas pelo responsável. Material da câmara interna omitido por divergência entre látex e borracha butílica no texto de origem."
+      "description_source": "Informações e cinco fotos fornecidas pelo responsável. Material da câmara interna omitido por divergência entre látex e borracha butílica no texto de origem.",
+      "availability_checked_on": "2026-12-11"
     }
   ],
   "identified_count": 12
