@@ -191,7 +191,7 @@ $("#year").textContent=new Date().getFullYear();
 async function init(){
  try{
    const payloads=await Promise.all(["./data/shopee-links-pendentes.json","./data/mercado-livre-links-pendentes.json"].map(async path=>{const response=await fetch(path,{cache:"no-store"});if(!response.ok)throw Error("Não foi possível carregar o catálogo.");return response.json();}));
-   state.items=payloads.flatMap(catalog=>catalog.links||[]).filter(isIdentified);
+   state.items=payloads.flatMap(catalog=>catalog.links||[]).filter(p=>isIdentified(p)&&!unavailable(p));
    state.loaded=true;
    updateCategoryCounts();
    const requestedCategory=new URLSearchParams(window.location.search).get("categoria");
