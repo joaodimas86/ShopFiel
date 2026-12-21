@@ -4,7 +4,7 @@
   "marketplace": "mercado_livre",
   "affiliate_status": "not_approved",
   "note": "Links compartilhados pelo responsável, não comprovadamente comissionados. Nome/foto/preço/produto não identificados. Não apresentar como links de afiliados elegíveis até aprovação e validação.",
-  "total": 15,
+  "total": 21,
   "links": [
     {
       "id": "ML-001",
@@ -723,6 +723,54 @@
       "photo_added_on": "2026-11-18",
       "description_source": "Informações e cinco fotos fornecidas pelo responsável. Material da câmara interna omitido por divergência entre látex e borracha butílica no texto de origem.",
       "availability_checked_on": "2026-12-11"
+    },
+    {
+      "id": "ML-019",
+      "marketplace": "mercado_livre",
+      "url": "https://meli.la/2Zgasq2",
+      "affiliate_link_verified": false,
+      "status": "identified",
+      "product_name": "Boneco Mascote Mosqueteiro Corinthians Listrado",
+      "product_image": null,
+      "price_brl": null,
+      "verified_at": null,
+      "category_id": "souvenirs",
+      "availability": null,
+      "description": "Boneco do mascote Mosqueteiro com a camisa listrada. Confira fotos, medidas e especificações do anúncio antes de comprar.",
+      "images": [],
+      "image_unavailable": true
+    },
+    {
+      "id": "ML-020",
+      "marketplace": "mercado_livre",
+      "url": "https://meli.la/2WbJaQV",
+      "affiliate_link_verified": false,
+      "status": "identified",
+      "product_name": "Almofada de Pescoço Corinthians Preta",
+      "product_image": null,
+      "price_brl": null,
+      "verified_at": null,
+      "category_id": "souvenirs",
+      "availability": null,
+      "description": "Uma opção para levar nas viagens ou presentear a Fiel. Confira dimensões, material e o que vem na embalagem no anúncio.",
+      "images": [],
+      "image_unavailable": true
+    },
+    {
+      "id": "ML-021",
+      "marketplace": "mercado_livre",
+      "url": "https://meli.la/28MrFXk",
+      "affiliate_link_verified": false,
+      "status": "identified",
+      "product_name": "Mala com Rodas e Alças 16 Corinthians S 16418 Preta Xeryus",
+      "product_image": null,
+      "price_brl": null,
+      "verified_at": null,
+      "category_id": "souvenirs",
+      "availability": null,
+      "description": "Mala preta com rodas e alças para quem quer levar o Timão na rotina. Confira fotos, medidas, capacidade e compartimentos no anúncio.",
+      "images": [],
+      "image_unavailable": true
     }
   ],
   "identified_count": 12

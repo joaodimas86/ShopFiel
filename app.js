@@ -35,6 +35,11 @@ function productVisual(product,season){
    return art;
  }
  const name=searchTerm(product.product_name||product.name||"");
+ if(product.image_unavailable===true){
+   const placeholder=make("div","shop-visual");
+   placeholder.append(make("span","visual-watermark","Veja as fotos no anúncio"));
+   return placeholder;
+ }
  const category=season?"camisas-atuais":product.category_id;
  let kind="shirt";
  if(/moletom|casaco|blusa de frio/.test(name))kind="hoodie";
