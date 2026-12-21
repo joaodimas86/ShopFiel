@@ -13,7 +13,7 @@
 
 
 /* Shop Fiel — identidade aprovada e vitrine de lançamento */
-.brand{min-width:190px}.brand-logo{width:210px;height:auto;display:block}
+
 .feature-section{padding:79px 0 68px;background:#fff}
 .feature-heading{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:28px}
 .feature-heading h2{font:900 clamp(51px,6vw,84px)/.9 var(--display);margin:10px 0;color:#151515}
@@ -36,14 +36,14 @@
 .feature-dialog-content p{color:#6b6b6b;font-size:13px;line-height:1.7}
 .feature-dialog-content strong{display:block;margin-top:27px;font-size:12px;letter-spacing:.05em}
 .feature-close{position:absolute;right:13px;top:13px;border:1px solid #ddd;background:white;width:36px;height:36px;font-size:25px}
-@media(max-width:980px){.brand-logo{width:170px}.featured-grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:750px){.brand-logo{width:177px}.feature-section{padding:55px 0 45px}.feature-heading h2{font-size:58px}.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.feature-name{font-size:12px;min-height:76px}.feature-media{aspect-ratio:4/4.6}.feature-image-note{font-size:8px}.feature-dialog-content{padding:48px 20px 22px}.feature-dialog-content h2{font-size:39px}}
+@media(max-width:980px){.featured-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:750px){.feature-section{padding:55px 0 45px}.feature-heading h2{font-size:58px}.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.feature-name{font-size:12px;min-height:76px}.feature-media{aspect-ratio:4/4.6}.feature-image-note{font-size:8px}.feature-dialog-content{padding:48px 20px 22px}.feature-dialog-content h2{font-size:39px}}
 
 
 /* Identidade oficial aprovada — marca preta e branca */
 :root{--ink:#111;--paper:#fff;--muted:#676767;--border:#e3e3e3}
-.brand{position:relative;overflow:hidden;width:204px;height:58px;flex:0 0 204px}
-.brand-logo{display:block;position:absolute;width:206px;max-width:none;height:auto;left:-1px;top:-111px}
+
+
 .hero-art{background:linear-gradient(145deg,#292929,#111)}
 .hero-art:before{content:"";position:absolute;inset:0;background-image:linear-gradient(90deg,#111a,#0002),url("https://dcdn-us.mitiendanube.com/stores/007/757/700/themes/morelia/2-slide-1779930958028-7649906998-9615210119d6466e11e95f6606f0f4291779930961-480-0.webp");background-size:cover;background-position:center;opacity:.65}
 .hero-art:after{background:linear-gradient(90deg,#10101044,#10101022)}
@@ -57,9 +57,9 @@
 .hero-link{color:#fff}
 .feature-action{background:#fff;color:#111}
 a,button{accent-color:#151515}
-@media(max-width:980px){.brand{width:180px;flex-basis:180px}.brand-logo{width:184px;top:-99px}.hero-brand{right:4%;width:72%}}
+@media(max-width:980px){.hero-brand{right:4%;width:72%}}
 @media(max-width:750px){
- .brand{width:182px;flex-basis:182px;height:56px}.brand-logo{width:186px;top:-100px}
+ 
  .hero-inner{min-height:680px}
  .hero-copy{padding:50px 0 200px}
  .hero-art{opacity:1;inset:0 0 0 0}
@@ -70,8 +70,8 @@ a,button{accent-color:#151515}
  .hero h1{font-size:clamp(69px,14vw,95px)}
 }
 
-/* Mantém apenas o nome no cabeçalho compacto, sem mostrar fragmentos do monograma */
-.brand::before{content:"";position:absolute;top:0;left:0;right:0;height:12px;background:#fff;z-index:2;pointer-events:none}
+/* O cabeçalho exibe a marca inteira, sem recorte. */
+
 
 
 /* Departamentos Shop Fiel — coleção por categoria */
@@ -264,5 +264,27 @@ body{background:#fff}
 .partner-list .partner{min-height:115px}
 .partner-list .partner span{line-height:1.45}
 @media(max-width:1050px){.header-instagram{display:flex}}
-@media(max-width:750px){.follow-fiel{padding:53px 0 56px}.follow-fiel-inner{align-items:flex-start;flex-direction:column;gap:24px}.follow-fiel h2{font-size:clamp(39px,10.2vw,60px)}.follow-fiel-button{width:100%}.header-row{gap:10px}.brand{min-width:0}.brand-logo{width:min(210px,49vw)}.header-instagram{width:38px;height:38px}.partner-list .partner{min-height:105px}}
-@media(max-width:380px){.brand-logo{width:48vw}.menu-button{padding:3px}}
+@media(max-width:750px){.follow-fiel{padding:53px 0 56px}.follow-fiel-inner{align-items:flex-start;flex-direction:column;gap:24px}.follow-fiel h2{font-size:clamp(39px,10.2vw,60px)}.follow-fiel-button{width:100%}.header-row{gap:10px}.header-instagram{width:38px;height:38px}.partner-list .partner{min-height:105px}}
+@media(max-width:380px){.menu-button{padding:3px}}
+
+/* Cabeçalho: preserva o viewBox completo de 315 × 261 do logo Shop Fiel. */
+.site-header .header-row>.brand:has(>.brand-logo){
+  --sf-header-logo-width:clamp(90px,16vw,110px);
+  flex:0 1 var(--sf-header-logo-width);
+  inline-size:var(--sf-header-logo-width);
+  min-inline-size:0;
+  block-size:auto;
+  padding-block:3px;
+  overflow:visible;
+}
+.site-header .header-row>.brand>.brand-logo{
+  display:block;
+  position:static;
+  inset:auto;
+  inline-size:100%;
+  max-inline-size:100%;
+  block-size:auto;
+  aspect-ratio:315 / 261;
+  object-fit:contain;
+  object-position:left center;
+}
