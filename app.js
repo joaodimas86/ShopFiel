@@ -95,7 +95,7 @@ function productVisual(product,season){
 function validPriceSnapshot(product){
  const s=product.price_snapshot;
  const amount=s?.amount_brl??s?.pix_brl;
- if(!Number.isFinite(amount)||amount<=0||(s.currency&&s.currency!=="BRL")||!/^\d{4}-\d{2}-\d{2}$/.test(s.observed_on||""))return false;
+ if(!Number.isFinite(amount)||amount<=0||(s.range_max_brl!==undefined&&(!Number.isFinite(s.range_max_brl)||s.range_max_brl<amount))||(s.currency&&s.currency!=="BRL")||!/^\d{4}-\d{2}-\d{2}$/.test(s.observed_on||""))return false;
  const date=new Date(s.observed_on+"T00:00:00Z");
  return Number.isFinite(date.valueOf())&&date.toISOString().slice(0,10)===s.observed_on;
 }
@@ -108,9 +108,9 @@ function snapshotDetails(product){
  if(!qualifier&&snapshot.pix_brl!==undefined)qualifier="Pix na captura";
  if(qualifier==="menor preço da faixa")qualifier="menor valor entre variações";
  const wrap=make("div","shop-snapshot");
- wrap.append(make("strong","shop-snapshot-amount",money(amount)));
+ wrap.append(make("strong","shop-snapshot-amount",money(amount)+(snapshot.range_max_brl!==undefined?" a "+money(snapshot.range_max_brl):"")));
  const observed=snapshot.observed_on.split("-").reverse().join("/");
- const market=snapshot.currency==="BRL"&&product.marketplace==="mercado_livre"?" · Mercado Livre":product.id==="SHP-003"?" · Shopee":"";
+ const market=snapshot.currency==="BRL"&&product.marketplace==="mercado_livre"?" · Mercado Livre":snapshot.currency==="BRL"&&product.marketplace==="shopee"?" · Shopee":"";
  const description=make("span","shop-snapshot-label","Preço de referência • "+observed+market);
  if(qualifier)description.textContent+=" · "+qualifier;
  wrap.append(description);
