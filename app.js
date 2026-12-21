@@ -22,6 +22,7 @@ const collections={
 };
 
 const listingPhotoById=Object.freeze({
+ "SHP-003":"https://down-br.img.susercontent.com/file/br-11134207-7r98o-m1o5ab9epn9k76",
  "ML-018":"https://http2.mlstatic.com/D_Q_NP_2X_678777-MLB105892736634_022026-V.webp",
  "ML-013":"https://http2.mlstatic.com/D_Q_NP_2X_772133-MLB117823113527_092026-V-camisas-de-futebol-corinthians-202627-masculino-torcedor.webp",
  "ML-014":"https://http2.mlstatic.com/D_Q_NP_2X_603568-MLB109510455118_042026-V.webp",
@@ -109,13 +110,13 @@ function snapshotDetails(product){
  const wrap=make("div","shop-snapshot");
  wrap.append(make("strong","shop-snapshot-amount",money(amount)));
  const observed=snapshot.observed_on.split("-").reverse().join("/");
- const market=snapshot.currency==="BRL"&&product.marketplace==="mercado_livre"?" · Mercado Livre":"";
+ const market=snapshot.currency==="BRL"&&product.marketplace==="mercado_livre"?" · Mercado Livre":product.id==="SHP-003"?" · Shopee":"";
  const description=make("span","shop-snapshot-label","Preço de referência • "+observed+market);
  if(qualifier)description.textContent+=" · "+qualifier;
  wrap.append(description);
  return wrap;
 }
-const reviewedProductRoutes=Object.freeze({"ML-001":"produtos/miniatura-neo-quimica-arena-23-cm-sem-led-ml-001.html","ML-002":"produtos/camisa-corinthians-iii-2026-27-azul-com-gola-polo-ml-002.html","ML-006":"produtos/cropped-feminino-corinthians-rosa-e-branco-com-gola-polo-ml-006.html","ML-010":"produtos/camisa-corinthians-retro-preta-topper-pepsi-masculina-ml-010.html","ML-012":"produtos/camisa-corinthians-baby-look-feminina-branca-dry-com-recortes-ml-012.html","ML-016":"produtos/camiseta-corinthians-x-sabotage-oversized-preta-100-algodao-ml-016.html","ML-008":"produtos/camisa-corinthians-branca-e-preta-com-escudo-central-ml-008.html","ML-009":"produtos/camisa-corinthians-retro-pepsi-cola-branca-masculina-90-anos-ml-009.html","ML-013":"produtos/camisa-corinthians-ii-2026-27-preta-com-listras-brancas-ml-013.html","ML-014":"produtos/bone-corinthians-supercap-branco-com-monograma-cp-e-ajuste-traseiro-ml-014.html","ML-018":"produtos/bola-de-futebol-corinthians-campo-society-preta-ml-018.html"});
+const reviewedProductRoutes=Object.freeze({"ML-001":"produtos/miniatura-neo-quimica-arena-23-cm-sem-led-ml-001.html","ML-002":"produtos/camisa-corinthians-iii-2026-27-azul-com-gola-polo-ml-002.html","ML-006":"produtos/cropped-feminino-corinthians-rosa-e-branco-com-gola-polo-ml-006.html","ML-010":"produtos/camisa-corinthians-retro-preta-topper-pepsi-masculina-ml-010.html","ML-012":"produtos/camisa-corinthians-baby-look-feminina-branca-dry-com-recortes-ml-012.html","ML-016":"produtos/camiseta-corinthians-x-sabotage-oversized-preta-100-algodao-ml-016.html","ML-008":"produtos/camisa-corinthians-branca-e-preta-com-escudo-central-ml-008.html","ML-009":"produtos/camisa-corinthians-retro-pepsi-cola-branca-masculina-90-anos-ml-009.html","ML-013":"produtos/camisa-corinthians-ii-2026-27-preta-com-listras-brancas-ml-013.html","ML-014":"produtos/bone-corinthians-supercap-branco-com-monograma-cp-e-ajuste-traseiro-ml-014.html","ML-018":"produtos/bola-de-futebol-corinthians-campo-society-preta-ml-018.html","SHP-003":"produtos/camisa-retro-corinthians-democracia-1982-masculina-shp-003.html"});
 function productHref(product){if(Object.hasOwn(reviewedProductRoutes,product.id))return './'+reviewedProductRoutes[product.id];return './produtos/'+product.product_name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+product.id.toLowerCase()+'.html';}
 
 function actualProductCard(product){

@@ -114,57 +114,70 @@
     {
       "id": "SHP-003",
       "marketplace": "shopee",
-      "url": "https://s.shopee.com.br/BUU0erc8w",
+      "url": "https://s.shopee.com.br/5Av0D33mYP",
       "source": "links compartilhados pelo responsável da Shop Fiel",
       "status": "identified",
-      "product_name": "Camiseta Retrô Corinthians Democracia N° 8 Masculina Oficial",
-      "product_image": "./assets/produtos/SHP-003/01-frente.webp",
+      "product_name": "Camisa Retrô Corinthians Democracia 1982 Masculina",
+      "product_image": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m1o5ab9epn9k76",
       "price_brl": null,
       "verified_at": null,
-      "notes": "A ficha permanece visível, mas o usuário solicitou remover o selo de esgotado e informou que enviará um novo link ativo ao final da atualização do catálogo. Não exibir botão de compra usando o link antigo. O link curto original permanece preservado no histórico deste cadastro.",
+      "notes": "Novo modelo Democracia 1982, sem número. Preço de referência para outros meios de pagamento, sem Pix; valor final e estoque não confirmados.",
       "category_id": "historicas",
-      "seller_product_id": "55017972877",
-      "seller_shop_id": "1310381126",
+      "seller_product_id": "17393815408",
+      "seller_shop_id": "698219490",
       "price_snapshot": {
-        "pix_brl": 184.28,
-        "other_payment_methods_brl": 193.97,
-        "observed_on": "2026-10-15",
-        "source": "captura de tela enviada pelo responsável",
-        "live_price": false
+        "amount_brl": 220.71,
+        "currency": "BRL",
+        "type": "outros meios de pagamento",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Preço para outros meios de pagamento exibido no anúncio exato da Shopee na consulta de 21/12/2026. Não é preço Pix nem valor de checkout confirmado.",
+        "source_url": "https://s.shopee.com.br/5Av0D33mYP"
       },
-      "rating_snapshot": {
-        "rating": 5,
-        "review_count": 1,
-        "sales_label": "8 vendidos",
-        "observed_on": "2026-10-15"
-      },
-      "color_observed": "Preto",
-      "availability": "out_of_stock",
+      "availability": "not_verified",
       "availability_verified_at": null,
-      "listing_title_verified_at": "2026-10-15",
+      "listing_title_verified_at": "2026-12-21",
       "affiliate_link_mapping_status": "confirmed_by_owner",
-      "affiliate_link_mapping_confirmed_at": "2026-10-15",
-      "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
-      "description": "Camiseta retrô dedicada à Democracia Corinthiana e ao número 8, uma homenagem a um dos capítulos mais marcantes da história do clube. A compra ficará disponível após a atualização do link de afiliado.",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "affiliate_link_mapping_confirmation_source": "Link e troca de modelo sem número autorizados pelo responsável.",
+      "description": "A camisa retrô masculina do Corinthians homenageia a Democracia Corinthiana de 1982. As fotos mostram a frente listrada em preto e branco e o selo Democracia nas costas. Este anúncio é do modelo sem número nas costas. Antes de comprar, compare as medidas e verifique a composição na Shopee.",
       "highlights": [
-        "Visual inspirado em referências históricas e no estilo retrô.",
-        "Confira composição, numeração e detalhes da peça na Shopee."
+        "Frente com listras pretas e brancas.",
+        "Costas com selo Democracia, sem número.",
+        "Confira tecido, tamanhos e medidas na página exata do vendedor."
       ],
-      "description_source": "Texto editorial preparado para a Shop Fiel com base no título do anúncio; características específicas devem ser confirmadas com o vendedor.",
-      "link_update_status": "awaiting_replacement_affiliate_link",
-      "link_update_requested_on": "2026-10-15",
+      "description_source": "Texto original sobre o modelo confirmado pelas fotos do anúncio Shopee e reativação autorizada pelo responsável.",
+      "link_update_status": "replacement_verified",
       "images": [
-        "./assets/produtos/SHP-003/01-frente.webp",
-        "./assets/produtos/SHP-003/02-costas.webp",
-        "./assets/produtos/SHP-003/03-frente-costas.webp",
-        "./assets/produtos/SHP-003/04-estadio-frente.webp",
-        "./assets/produtos/SHP-003/05-estadio-costas.webp",
-        "./assets/produtos/SHP-003/06-escudo.webp",
-        "./assets/produtos/SHP-003/07-detalhe.webp"
+        "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m1o5ab9epn9k76",
+        "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m3np4zegrtbsdd"
       ],
-      "image_source_note": "Fotografias do anúncio compartilhadas pelo responsável para uso na Shop Fiel; confirmar direito de uso.",
-      "photo_added_on": "2026-10-15",
-      "availability_checked_on": "2026-12-11"
+      "image_source_note": "Fotos da frente e das costas exibidas no anúncio Shopee 698219490/17393815408, referenciadas pela CDN original.",
+      "photo_added_on": "2026-12-21",
+      "affiliate_link_history": [
+        {
+          "url": "https://s.shopee.com.br/BUU0erc8w",
+          "display_name": "Camiseta Retrô Corinthians Democracia N° 8 Masculina Oficial",
+          "availability": "out_of_stock",
+          "seller_product_id": "55017972877",
+          "seller_shop_id": "1310381126",
+          "price_snapshot": {
+            "pix_brl": 184.28,
+            "other_payment_methods_brl": 193.97,
+            "observed_on": "2026-10-15",
+            "source": "captura de tela enviada pelo responsável",
+            "live_price": false
+          },
+          "availability_checked_on": "2026-12-11"
+        }
+      ],
+      "image_alt": "Frente da camisa retrô do Corinthians Democracia 1982 com listras pretas e brancas",
+      "related_offer_candidate": {
+        "marketplace": "mercado_livre",
+        "url": "https://meli.la/1u9Xom3",
+        "listing_id": "MLB7459987652",
+        "reason": "Oferta relacionada, não exibida por não haver prova de que seja a mesma camisa (marca e desenho exato)."
+      }
     },
     {
       "id": "SHP-004",
