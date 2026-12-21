@@ -9,83 +9,86 @@
     {
       "id": "ML-001",
       "marketplace": "mercado_livre",
-      "url": "https://meli.la/1kzhf3G",
+      "url": "https://meli.la/1eqKJsN",
       "affiliate_link_verified": false,
       "status": "identified",
-      "product_name": "Miniatura Neo Química Arena com LED em Impressão 3D PLA",
-      "product_image": "./assets/produtos/ML-001/01-arena-led.webp",
+      "product_name": "Miniatura Neo Química Arena 23 cm sem LED",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_762861-MLB113884264505_062026-V.webp",
       "price_brl": null,
       "verified_at": null,
       "category_id": "souvenirs",
-      "availability": "out_of_stock",
-      "description": "O lugar de tantos encontros com a Fiel, agora no seu cantinho corinthiano. A Miniatura Neo Química Arena com LED em Impressão 3D PLA reproduz o estádio do Corinthians em uma peça decorativa para a mesa de trabalho, a estante ou a sala gamer. A iluminação destaca o campo e as arquibancadas, criando um ponto de atenção na decoração e uma ideia de presente para quem vive a torcida pelo Timão. Segundo a descrição fornecida, a miniatura é produzida artesanalmente em PLA, nas cores branca e preta, com fita de LED e botão de liga e desliga. A embalagem contém uma miniatura e uma fonte de energia. Confira no Mercado Livre as dimensões, a voltagem da fonte e as condições atuais da oferta antes da compra.",
+      "availability": "not_verified",
+      "description": "Miniatura de 23 cm da Neo Química Arena, sem iluminação. Uma lembrança do estádio do Corinthians para decorar a estante, a mesa ou um espaço da torcida.",
       "highlights": [
-        "Miniatura decorativa da Neo Química Arena, produzida em impressão 3D, conforme a descrição enviada.",
-        "Material informado: PLA. Apresentação em branco e preto, com detalhes do estádio e do campo.",
-        "Iluminação por fita de LED com botão de liga e desliga, conforme o anúncio.",
-        "Conteúdo informado: 1 miniatura do estádio e 1 fonte de energia. Consulte dimensões e especificações elétricas com o vendedor.",
-        "Uma opção de decoração para escritório, quarto, estante ou sala gamer e de presente para torcedores do Corinthians.",
-        "Produto decorativo, não é brinquedo. Pequenas marcas da impressão 3D fazem parte do processo artesanal.",
-        "Fotos ambientadas ilustram sugestões de uso e não comprovam escala ou dimensões exatas. Cores podem variar conforme a tela."
+        "Modelo decorativo de 23 cm; esta versão não inclui iluminação.",
+        "Consulte no anúncio as demais medidas, o material e o conteúdo da embalagem."
       ],
-      "price_snapshot": {
-        "amount_brl": 237.5,
-        "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
-        "live_price": false,
-        "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
-      },
-      "description_source": "Texto original baseado nas cinco imagens e descrição fornecidas pelo responsável em 16/10/2026. Não se afirma licenciamento oficial, dimensão não informada ou verificação independente do desempenho elétrico.",
-      "photo_added_on": "2026-10-16",
+      "description_source": "Texto original baseado no cartão público do anúncio e nas características confirmadas, sem garantia de estoque, preço ou procedência.",
+      "photo_added_on": "2026-12-21",
       "images": [
-        "./assets/produtos/ML-001/01-arena-led.webp",
-        "./assets/produtos/ML-001/02-vista-superior.webp",
-        "./assets/produtos/ML-001/03-ambiente.webp",
-        "./assets/produtos/ML-001/04-apresentacao.webp",
-        "./assets/produtos/ML-001/05-arena-angulo.webp"
+        "https://http2.mlstatic.com/D_Q_NP_2X_762861-MLB113884264505_062026-V.webp"
       ],
-      "image_source_note": "Cinco imagens fornecidas pelo responsável em 16/10/2026 e convertidas para WebP sem ampliação. Fotos ambientadas são ilustrativas; capa com a miniatura iluminada.",
-      "availability_checked_on": "2026-12-11"
+      "image_source_note": "Foto do cartão do anúncio MLB7057733734 no Mercado Livre (vendedor).",
+      "affiliate_link_history": [
+        {
+          "url": "https://meli.la/1kzhf3G",
+          "availability": "out_of_stock",
+          "availability_checked_on": "2026-12-11",
+          "price_snapshot": {
+            "amount_brl": 237.5,
+            "type": "valor informado pelo responsável",
+            "observed_on": "2026-10-16",
+            "live_price": false,
+            "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
+          }
+        }
+      ],
+      "image_alt": "Miniatura do estádio Neo Química Arena, com 23 cm e sem iluminação",
+      "affiliate_link_status": "public_featured_card_matched",
+      "offer_checked_on": "2026-12-21",
+      "listing_id": "MLB7057733734"
     },
     {
       "id": "ML-002",
       "marketplace": "mercado_livre",
-      "url": "https://meli.la/2J1AeXd",
+      "url": "https://meli.la/1Nj1eSo",
       "affiliate_link_verified": false,
       "status": "identified",
       "product_name": "Camisa Corinthians III 2026/27 Azul com Gola Polo",
-      "product_image": "./assets/produtos/ML-002/01-polo-azul-modelo.webp",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_749908-MLB118920008679_102026-V.webp",
       "price_brl": null,
       "verified_at": null,
       "category_id": "camisas-atuais",
-      "availability": "out_of_stock",
-      "description": "A paixão pelo Timão ganha uma nova cor para acompanhar a Fiel. A Camisa Corinthians III 2026/27 Azul com Gola Polo, identificada pelo responsável da Shop Fiel como o terceiro uniforme da temporada, combina o escudo no peito com grafismos em tons de azul, mangas curtas e detalhes escuros nos ombros. Uma opção para vestir a torcida nos dias de jogo e levar a identidade corinthiana para outros momentos da rotina. A descrição do vendedor apresenta a peça como leve, confortável e de bom caimento. Confira no Mercado Livre a composição, a tabela de medidas, a procedência e as variações disponíveis antes de escolher seu tamanho.",
+      "availability": "not_verified",
+      "description": "A camisa azul com gola polo traz o escudo do Corinthians e grafismos tonais. Veja os detalhes do terceiro uniforme 2026/27 e compare as medidas com uma camisa que já veste bem antes de escolher.",
       "highlights": [
-        "Modelo identificado pelo responsável da Shop Fiel como o terceiro uniforme Corinthians 2026/27.",
-        "Visual azul com grafismos tonais, gola polo, mangas curtas e escudo no peito, conforme as fotos.",
-        "Galeria com apresentação no modelo, vista frontal, costas e detalhe do escudo.",
-        "Leveza e conforto são características descritas pelo vendedor; a composição do tecido não foi informada.",
-        "Esta ficha apresenta a camisa. Bermuda, boné, óculos, tênis e outros itens do look não são apresentados como inclusos.",
-        "Confirme tabela de medidas, tamanhos, autenticidade e eventuais informações de licenciamento no anúncio.",
-        "Prazo de postagem, frete e condições de devolução devem ser conferidos no Mercado Livre no momento da compra."
+        "Cor azul, gola polo e grafismos tonais na foto do anúncio.",
+        "Consulte a tabela de medidas, a composição e a procedência no anúncio."
       ],
-      "description_source": "Texto editorial original baseado nas quatro imagens e na descrição fornecidas pelo responsável. Identificação como terceiro uniforme 2026/27 e classificação na coleção Camisas solicitadas expressamente pelo responsável; sem confirmação independente de temporada, autenticidade ou licenciamento. Não se garantem prazo de envio ou política de devolução além das condições da plataforma.",
-      "price_snapshot": {
-        "amount_brl": 225.8,
-        "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
-        "live_price": false,
-        "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
-      },
+      "description_source": "Texto original baseado no cartão público do anúncio e nas características confirmadas, sem garantia de estoque, preço ou procedência.",
       "images": [
-        "./assets/produtos/ML-002/01-polo-azul-modelo.webp",
-        "./assets/produtos/ML-002/02-frente-completa.webp",
-        "./assets/produtos/ML-002/03-costas.webp",
-        "./assets/produtos/ML-002/04-escudo-detalhe.webp"
+        "https://http2.mlstatic.com/D_Q_NP_2X_749908-MLB118920008679_102026-V.webp"
       ],
-      "photo_added_on": "2026-10-16",
-      "image_source_note": "Quatro imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa com a camisa azul no modelo; galeria com vista frontal, costas e detalhe do escudo.",
-      "availability_checked_on": "2026-12-11"
+      "photo_added_on": "2026-12-21",
+      "image_source_note": "Foto do cartão do anúncio MLB5348620269 no Mercado Livre (vendedor).",
+      "affiliate_link_history": [
+        {
+          "url": "https://meli.la/2J1AeXd",
+          "availability": "out_of_stock",
+          "availability_checked_on": "2026-12-11",
+          "price_snapshot": {
+            "amount_brl": 225.8,
+            "type": "valor informado pelo responsável",
+            "observed_on": "2026-10-16",
+            "live_price": false,
+            "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
+          }
+        }
+      ],
+      "image_alt": "Camisa azul do Corinthians com gola polo e escudo no peito",
+      "affiliate_link_status": "public_featured_card_matched",
+      "offer_checked_on": "2026-12-21",
+      "listing_id": "MLB5348620269"
     },
     {
       "id": "ML-003",
@@ -188,45 +191,45 @@
     {
       "id": "ML-006",
       "marketplace": "mercado_livre",
-      "url": "https://meli.la/2nDdyka",
+      "url": "https://meli.la/1MTyUo8",
       "affiliate_link_verified": false,
       "status": "identified",
       "product_name": "Cropped Feminino Corinthians Rosa e Branco com Gola Polo",
-      "product_image": "./assets/produtos/ML-006/04-look-estadio.webp",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_772583-MLB117071566195_092026-V.webp",
       "price_brl": null,
       "verified_at": null,
       "category_id": "casuais",
       "subcategory_id": "feminino",
-      "availability": "out_of_stock",
-      "description": "A torcida é a mesma; o jeito de vestir essa paixão é seu. O Cropped Feminino Corinthians Rosa e Branco com Gola Polo leva a identidade do Timão para um visual casual, com grafismos nas faixas claras e rosas e contraste preto na gola com abertura em V. O escudo no peito e a inscrição Corinthians nas costas completam a peça, conforme as fotos. Para acompanhar o jogo, encontrar as amigas ou combinar com jeans, shorts e saias, o corte cropped cria uma opção de look para torcedoras que gostam de colocar personalidade na produção. Segundo a descrição do vendedor, a composição é 100% algodão, com emblema bordado e tamanhos P, M, G e GG. O anúncio apresenta o produto como oficial e licenciado; confira a etiqueta, a tabela de medidas e a identificação de procedência no Mercado Livre.",
+      "availability": "not_verified",
+      "description": "O cropped rosa e branco combina a identidade do Corinthians com uma gola polo escura. A peça funciona com jeans ou shorts para um visual casual de dia de jogo. Confira o comprimento e a tabela de medidas antes de escolher.",
       "highlights": [
-        "Cropped feminino em rosa e branco, com grafismos, gola polo preta com abertura em V e mangas curtas, conforme as fotos.",
-        "Escudo no peito e inscrição Corinthians na parte superior das costas. O bordado é informado na descrição do vendedor.",
-        "Composição anunciada: 100% algodão. Confira a etiqueta e a ficha do anúncio para confirmar o material da variação escolhida.",
-        "Tamanhos P, M, G e GG informados pelo vendedor; compare as medidas antes de selecionar a numeração.",
-        "Produto apresentado como oficial e licenciado na descrição enviada; confira identificação e procedência no anúncio.",
-        "Galeria com frente, costas, detalhe do escudo e etiqueta, além de imagens ambientadas de looks.",
-        "As fotos com várias torcedoras são ilustrativas e não indicam um kit. Acessórios e demais roupas não são apresentados como inclusos.",
-        "Garantia de fábrica de 3 meses e devolução em até 30 dias são condições informadas no texto do vendedor; confirme vigência, elegibilidade e regras no Mercado Livre antes da compra."
+        "Corte cropped com visual rosa e branco e gola escura.",
+        "Confira tamanho, comprimento e composição no anúncio."
       ],
-      "price_snapshot": {
-        "amount_brl": 143.47,
-        "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
-        "live_price": false,
-        "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
-      },
-      "description_source": "Texto editorial original baseado nas cinco imagens e na descrição fornecidas pelo responsável em 16/10/2026. Composição, tamanhos, bordado, licenciamento e garantia são informações do vendedor, sem verificação independente. Não se afirmam durabilidade superior, retenção permanente de cor e forma, envio rápido garantido ou devolução incondicional.",
+      "description_source": "Texto original baseado no cartão público do anúncio e nas características confirmadas, sem garantia de estoque, preço ou procedência.",
       "images": [
-        "./assets/produtos/ML-006/04-look-estadio.webp",
-        "./assets/produtos/ML-006/01-cropped-frente.webp",
-        "./assets/produtos/ML-006/02-costas.webp",
-        "./assets/produtos/ML-006/03-escudo-etiqueta.webp",
-        "./assets/produtos/ML-006/05-editorial-torcedoras.webp"
+        "https://http2.mlstatic.com/D_Q_NP_2X_772583-MLB117071566195_092026-V.webp"
       ],
-      "photo_added_on": "2026-10-16",
-      "image_source_note": "Cinco imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa com mulher vestindo o cropped no estádio, escolhida pelo responsável; galeria com frente no cabide, costas, etiqueta e imagem de torcedoras.",
-      "availability_checked_on": "2026-12-11"
+      "photo_added_on": "2026-12-21",
+      "image_source_note": "Foto do cartão do anúncio MLB5177643077 no Mercado Livre (vendedor).",
+      "affiliate_link_history": [
+        {
+          "url": "https://meli.la/2nDdyka",
+          "availability": "out_of_stock",
+          "availability_checked_on": "2026-12-11",
+          "price_snapshot": {
+            "amount_brl": 143.47,
+            "type": "valor informado pelo responsável",
+            "observed_on": "2026-10-16",
+            "live_price": false,
+            "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
+          }
+        }
+      ],
+      "image_alt": "Cropped rosa e branco do Corinthians com gola polo escura",
+      "affiliate_link_status": "public_featured_card_matched",
+      "offer_checked_on": "2026-12-21",
+      "listing_id": "MLB5177643077"
     },
     {
       "id": "ML-007",
@@ -356,45 +359,44 @@
     {
       "id": "ML-010",
       "marketplace": "mercado_livre",
-      "url": "https://meli.la/1PoFi5Y",
+      "url": "https://meli.la/1siBzZT",
       "affiliate_link_verified": false,
       "status": "identified",
       "product_name": "Camisa Corinthians Retrô Preta Topper Pepsi Masculina",
-      "product_image": "./assets/produtos/ML-010/01-modelo-frente.webp",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_848972-MLB115250727217_072026-V.webp",
       "price_brl": null,
       "verified_at": null,
       "category_id": "historicas",
-      "availability": "out_of_stock",
-      "description": "Tem camisa que basta olhar para lembrar da torcida, dos jogos e das histórias contadas entre amigos. A Camisa Corinthians Retrô Preta Topper Pepsi Masculina traz essa memória para o guarda-roupa, com corpo preto, recortes brancos e escudo central em destaque. A marca Topper acima do escudo, a inscrição Pepsi no peito e nas costas e os detalhes nas mangas compõem o visual de inspiração nos anos 2000 apresentado no anúncio. Com mangas curtas, gola redonda e costas sem número nas fotos, a peça combina com jeans, bermuda e a vontade de vestir o Timão em qualquer dia da semana. Uma opção para acompanhar os jogos, presentear um corinthiano ou ampliar uma coleção de camisas retrô. Confira a composição, a tabela de medidas e a procedência no Mercado Livre antes de escolher seu tamanho.",
+      "availability": "not_verified",
+      "description": "Esta camisa retrô do Corinthians combina o corpo preto, os recortes claros e as marcas Topper e Pepsi que aparecem na estampa. É uma opção para quem procura esse visual para a coleção ou para usar nos dias de jogo.",
       "highlights": [
-        "Camisa retrô masculina preta, com recortes brancos e gola redonda, conforme as imagens.",
-        "Escudo do Corinthians centralizado, com estrelas acima e marca Topper no peito.",
-        "Patrocínio Pepsi na frente, nas costas e nas mangas, conforme as fotos enviadas.",
-        "Mangas curtas e costas sem número na versão apresentada.",
-        "Modelo anunciado como inspirado nos anos 2000; não se atribui temporada exata ou fabricação naquela época.",
-        "Tecido descrito pelo vendedor como leve e confortável. A composição não foi informada; confira a etiqueta e as especificações do anúncio.",
-        "Galeria com frente no modelo, peça no cabide, escudo, manga e duas vistas das costas.",
-        "Produto informado como novo. Consulte medidas, conservação, disponibilidade e condições atuais no Mercado Livre; licenciamento e autenticidade não foram verificados de forma independente."
+        "Cor preta, recortes claros e marcas Topper e Pepsi na foto.",
+        "Conferir medidas, composição e procedência no anúncio; não verificamos autenticidade."
       ],
-      "price_snapshot": {
-        "amount_brl": 155,
-        "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-16",
-        "live_price": false,
-        "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
-      },
-      "description_source": "Texto editorial original baseado nas sete imagens e na descrição fornecidas pelo responsável em 16/10/2026. Inspiração nos anos 2000, condição nova e características de conforto são informações do vendedor. Marca Topper e patrocínio Pepsi descrevem o visual das fotos, sem comprovação independente de autenticidade ou licenciamento. Não se afirma composição ou temporada exata.",
+      "description_source": "Texto original baseado no cartão público do anúncio e nas características confirmadas, sem garantia de estoque, preço ou procedência.",
       "images": [
-        "./assets/produtos/ML-010/01-modelo-frente.webp",
-        "./assets/produtos/ML-010/02-frente-cabide.webp",
-        "./assets/produtos/ML-010/03-escudo-topper.webp",
-        "./assets/produtos/ML-010/04-manga-pepsi.webp",
-        "./assets/produtos/ML-010/05-costas-detalhe.webp",
-        "./assets/produtos/ML-010/06-costas-completa.webp"
+        "https://http2.mlstatic.com/D_Q_NP_2X_848972-MLB115250727217_072026-V.webp"
       ],
-      "photo_added_on": "2026-10-16",
-      "image_source_note": "Sete anexos recebidos, sendo a última foto das costas repetida. Seis imagens usadas na galeria e otimizadas em WebP sem ampliação. Capa com vista frontal no modelo.",
-      "availability_checked_on": "2026-12-11"
+      "photo_added_on": "2026-12-21",
+      "image_source_note": "Foto do cartão do anúncio MLB4959582943 no Mercado Livre (vendedor).",
+      "affiliate_link_history": [
+        {
+          "url": "https://meli.la/1PoFi5Y",
+          "availability": "out_of_stock",
+          "availability_checked_on": "2026-12-11",
+          "price_snapshot": {
+            "amount_brl": 155,
+            "type": "valor informado pelo responsável",
+            "observed_on": "2026-10-16",
+            "live_price": false,
+            "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
+          }
+        }
+      ],
+      "image_alt": "Camisa retrô preta do Corinthians com Topper e Pepsi no peito",
+      "affiliate_link_status": "public_featured_card_matched",
+      "offer_checked_on": "2026-12-21",
+      "listing_id": "MLB4959582943"
     },
     {
       "id": "ML-011",
@@ -422,44 +424,44 @@
     {
       "id": "ML-012",
       "marketplace": "mercado_livre",
-      "url": "https://meli.la/1xxrBPm",
+      "url": "https://meli.la/1oVHbet",
       "affiliate_link_verified": false,
       "status": "identified",
-      "product_name": "Camisa Corinthians Baby Look Feminina Branca Dry com Recortes",
-      "product_image": "./assets/produtos/ML-012/01-modelo-frente.webp",
+      "product_name": "Camisa Corinthians Baby Look Feminina Branca com Recortes",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_860766-MLB106132650558_022026-V.webp",
       "price_brl": null,
       "verified_at": null,
       "category_id": "casuais",
-      "availability": "out_of_stock",
-      "description": "Vista a paixão pelo Timão com a Camisa Corinthians Baby Look Feminina Branca Dry com Recortes. O branco ganha contraste com o escudo preto estampado e as costuras escuras que destacam os recortes da peça. A modelagem feminina levemente acinturada combina com jeans, shorts e roupas esportivas, acompanhando os dias de jogo, os treinos e os momentos de lazer. Segundo as informações do vendedor, o tecido Dry 100% poliéster tem toque macio, é leve, respirável e de secagem rápida. As mangas curtas e a gola redonda completam um visual versátil para levar o Corinthians ao dia a dia. Confira a tabela de medidas e os tamanhos disponíveis no Mercado Livre antes de escolher a sua.",
+      "availability": "not_verified",
+      "description": "A baby look branca do Corinthians tem recortes com contraste escuro e escudo no peito. Para comparar o caimento, use como referência a largura e o comprimento de uma camiseta ajustada que você já usa.",
       "highlights": [
-        "Modelo baby look feminino, com caimento levemente acinturado.",
-        "Cor branca com costuras contrastantes escuras e recortes nas laterais e na região do peito.",
-        "Escudo do Corinthians estampado no peito e na parte superior das costas, conforme as fotos.",
-        "Tecido Dry 100% poliéster, conforme a composição informada pelo vendedor.",
-        "Leveza, respirabilidade, toque macio e secagem rápida são características descritas pelo vendedor.",
-        "Mangas curtas e gola redonda.",
-        "Sugestão de uso: dia a dia, treinos e dias de jogo.",
-        "O anúncio identifica a peça como oficial; confirme etiqueta, procedência e licenciamento com o vendedor.",
-        "Consulte a tabela de medidas e a disponibilidade de tamanhos no anúncio."
+        "Modelo baby look em branco, com recortes de contraste escuro.",
+        "Consulte composição, medidas e variações no anúncio."
       ],
-      "price_snapshot": {
-        "amount_brl": 109.9,
-        "type": "valor informado pelo responsável",
-        "observed_on": "2026-10-22",
-        "live_price": false,
-        "source": "Preço informado pelo responsável em 22/10/2026; condições de pagamento não especificadas."
-      },
-      "description_source": "Texto editorial baseado nas quatro fotos e nas informações fornecidas pelo responsável em 22/10/2026. Composição, desempenho do tecido e identificação como oficial são informações do vendedor, sem autenticação independente.",
-      "photo_added_on": "2026-10-22",
-      "image_source_note": "Quatro fotos fornecidas pelo responsável, convertidas para WebP sem ampliação. Capa com mulher vestindo a peça.",
+      "description_source": "Texto original baseado no cartão público do anúncio e nas características confirmadas, sem garantia de estoque, preço ou procedência.",
+      "photo_added_on": "2026-12-21",
+      "image_source_note": "Foto do cartão do anúncio MLB6233650366 no Mercado Livre (vendedor).",
       "images": [
-        "./assets/produtos/ML-012/01-modelo-frente.webp",
-        "./assets/produtos/ML-012/02-frente.webp",
-        "./assets/produtos/ML-012/03-escudo-etiqueta.webp",
-        "./assets/produtos/ML-012/04-costas.webp"
+        "https://http2.mlstatic.com/D_Q_NP_2X_860766-MLB106132650558_022026-V.webp"
       ],
-      "availability_checked_on": "2026-12-11"
+      "affiliate_link_history": [
+        {
+          "url": "https://meli.la/1xxrBPm",
+          "availability": "out_of_stock",
+          "availability_checked_on": "2026-12-11",
+          "price_snapshot": {
+            "amount_brl": 109.9,
+            "type": "valor informado pelo responsável",
+            "observed_on": "2026-10-22",
+            "live_price": false,
+            "source": "Preço informado pelo responsável em 22/10/2026; condições de pagamento não especificadas."
+          }
+        }
+      ],
+      "image_alt": "Baby look branca do Corinthians com recortes e costuras escuras",
+      "affiliate_link_status": "public_featured_card_matched",
+      "offer_checked_on": "2026-12-21",
+      "listing_id": "MLB6233650366"
     },
     {
       "id": "ML-013",
@@ -601,34 +603,20 @@
     {
       "id": "ML-016",
       "marketplace": "mercado_livre",
-      "url": "https://meli.la/2sZ9pbS",
+      "url": "https://meli.la/2t7oRJF",
       "affiliate_link_verified": false,
       "status": "identified",
-      "product_name": "Camiseta Corinthians x Sabotage Oversized Preta 100% Algodão",
-      "product_image": "./assets/produtos/ML-016/01-frente.webp",
+      "product_name": "Camiseta Corinthians x Sabotage Oversized Preta",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_715463-MLB117415259761_092026-V.webp",
       "price_brl": null,
       "verified_at": null,
       "category_id": "casuais",
-      "availability": "out_of_stock",
-      "description": "O peso do rap. A força da Fiel. Uma camiseta que veste as suas raízes. A Camiseta Corinthians x Sabotage oversized preta une a paixão pelo Timão à memória de uma voz marcante do rap nacional. Uma peça para quem se identifica com a cultura das ruas, a música e o sentimento que atravessa gerações de corinthianos. Com visual urbano e modelagem ampla, combina uma estampa frontal com os nomes Corinthians e Sabotage a uma arte de destaque nas costas, reunindo o retrato do rapper e elementos do clube. Confeccionada em malha encorpada 100% algodão, oferece toque macio e caimento solto. A gola em ribana larga complementa o estilo, e as estampas em silk com tinta à base de água valorizam a homenagem. Use com jeans, bermuda ou calça cargo para assistir ao jogo, encontrar os amigos ou curtir um show. Acompanha caixa promocional exclusiva: uma opção de presente para corinthianos e fãs de rap. Consulte a tabela de medidas do vendedor antes de escolher o tamanho.",
+      "availability": "not_verified",
+      "description": "A camiseta preta Corinthians x Sabotage combina a identidade do clube com a homenagem a um nome do rap brasileiro. A modelagem oversized é mais ampla: compare largura e comprimento antes de escolher o tamanho.",
       "highlights": [
-        "Cor preta; composição 100% algodão, conforme ficha fornecida.",
-        "Modelagem oversized: ampla, com caimento solto no corpo e nas mangas.",
-        "Malha encorpada e gola em ribana larga.",
-        "Estampas frente e costas em silk com tinta à base de água.",
-        "Arte com retrato do Sabotage e elementos do Corinthians nas costas.",
-        "Público informado pelo fabricante: masculino.",
-        "Acompanha caixa promocional exclusiva, conforme informações fornecidas.",
-        "Presente para corinthianos e fãs de rap; estilo urbano para o dia a dia.",
-        "Consulte a tabela de medidas e confirme tamanho, estoque, frete e conteúdo da embalagem no anúncio."
+        "Camiseta preta de modelagem ampla, com arte Corinthians x Sabotage.",
+        "Confirme composição, tamanho e conteúdo da embalagem com o vendedor."
       ],
-      "price_snapshot": {
-        "amount_brl": 128.44,
-        "type": "valor informado pelo responsável",
-        "observed_on": "2026-11-10",
-        "live_price": false,
-        "source": "Preço informado pelo responsável, sem verificação independente."
-      },
       "additional_offers": [
         {
           "marketplace": "shopee",
@@ -641,14 +629,29 @@
         }
       ],
       "images": [
-        "./assets/produtos/ML-016/01-frente.webp",
-        "./assets/produtos/ML-016/02-costas.webp",
-        "./assets/produtos/ML-016/03-detalhe-estampa.webp",
-        "./assets/produtos/ML-016/04-modelagem.webp",
-        "./assets/produtos/ML-016/05-caixa-promocional.webp"
+        "https://http2.mlstatic.com/D_Q_NP_2X_715463-MLB117415259761_092026-V.webp"
       ],
-      "photo_added_on": "2026-11-10",
-      "availability_checked_on": "2026-12-11"
+      "photo_added_on": "2026-12-21",
+      "affiliate_link_history": [
+        {
+          "url": "https://meli.la/2sZ9pbS",
+          "availability": "out_of_stock",
+          "availability_checked_on": "2026-12-11",
+          "price_snapshot": {
+            "amount_brl": 128.44,
+            "type": "valor informado pelo responsável",
+            "observed_on": "2026-11-10",
+            "live_price": false,
+            "source": "Preço informado pelo responsável, sem verificação independente."
+          }
+        }
+      ],
+      "image_alt": "Camiseta oversized preta da coleção Corinthians x Sabotage",
+      "affiliate_link_status": "public_featured_card_matched",
+      "offer_checked_on": "2026-12-21",
+      "listing_id": "MLB7612633660",
+      "description_source": "Texto original baseado no cartão público do anúncio e nas características confirmadas, sem garantia de estoque, preço ou procedência.",
+      "image_source_note": "Foto do cartão do anúncio MLB7612633660 no Mercado Livre (vendedor)."
     },
     {
       "id": "ML-017",

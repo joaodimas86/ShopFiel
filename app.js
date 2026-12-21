@@ -22,6 +22,12 @@ const collections={
 };
 
 const listingPhotoById=Object.freeze({
+ "ML-001":"https://http2.mlstatic.com/D_Q_NP_2X_762861-MLB113884264505_062026-V.webp",
+ "ML-002":"https://http2.mlstatic.com/D_Q_NP_2X_749908-MLB118920008679_102026-V.webp",
+ "ML-006":"https://http2.mlstatic.com/D_Q_NP_2X_772583-MLB117071566195_092026-V.webp",
+ "ML-010":"https://http2.mlstatic.com/D_Q_NP_2X_848972-MLB115250727217_072026-V.webp",
+ "ML-012":"https://http2.mlstatic.com/D_Q_NP_2X_860766-MLB106132650558_022026-V.webp",
+ "ML-016":"https://http2.mlstatic.com/D_Q_NP_2X_715463-MLB117415259761_092026-V.webp",
  "ML-019":"https://http2.mlstatic.com/D_Q_NP_2X_844121-MLB69710278355_052023-V.webp",
  "ML-020":"https://http2.mlstatic.com/D_Q_NP_2X_970653-MLA99561449202_122025-V.webp",
  "ML-021":"https://http2.mlstatic.com/D_Q_NP_2X_825605-MLA99961089125_112025-V.webp"
@@ -96,7 +102,8 @@ function snapshotDetails(product){
  wrap.append(description);
  return wrap;
 }
-function productHref(product){return './produtos/'+product.product_name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+product.id.toLowerCase()+'.html';}
+const reviewedProductRoutes=Object.freeze({"ML-001":"produtos/miniatura-neo-quimica-arena-23-cm-sem-led-ml-001.html","ML-002":"produtos/camisa-corinthians-iii-2026-27-azul-com-gola-polo-ml-002.html","ML-006":"produtos/cropped-feminino-corinthians-rosa-e-branco-com-gola-polo-ml-006.html","ML-010":"produtos/camisa-corinthians-retro-preta-topper-pepsi-masculina-ml-010.html","ML-012":"produtos/camisa-corinthians-baby-look-feminina-branca-dry-com-recortes-ml-012.html","ML-016":"produtos/camiseta-corinthians-x-sabotage-oversized-preta-100-algodao-ml-016.html"});
+function productHref(product){if(Object.hasOwn(reviewedProductRoutes,product.id))return './'+reviewedProductRoutes[product.id];return './produtos/'+product.product_name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+product.id.toLowerCase()+'.html';}
 
 function actualProductCard(product){
  const out=unavailable(product);
