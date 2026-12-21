@@ -91,9 +91,16 @@ function productVisual(product,season){
  return art;
 }
 
+function validPriceSnapshot(product){
+ const s=product.price_snapshot;
+ const amount=s?.amount_brl??s?.pix_brl;
+ if(!Number.isFinite(amount)||amount<=0||(s.currency&&s.currency!=="BRL")||!/^\d{4}-\d{2}-\d{2}$/.test(s.observed_on||""))return false;
+ const date=new Date(s.observed_on+"T00:00:00Z");
+ return Number.isFinite(date.valueOf())&&date.toISOString().slice(0,10)===s.observed_on;
+}
 function snapshotDetails(product){
  const snapshot=product.price_snapshot;
- if(!snapshot)return null;
+ if(!validPriceSnapshot(product))return null;
  const amount=snapshot.amount_brl??snapshot.pix_brl;
  if(typeof amount!=="number")return null;
  let qualifier=snapshot.type||"";
@@ -101,8 +108,9 @@ function snapshotDetails(product){
  if(qualifier==="menor preço da faixa")qualifier="menor valor entre variações";
  const wrap=make("div","shop-snapshot");
  wrap.append(make("strong","shop-snapshot-amount",money(amount)));
- const observed=/^\d{4}-\d{2}-\d{2}$/.test(snapshot.observed_on||"")?snapshot.observed_on.slice(8,10)+"/"+snapshot.observed_on.slice(5,7):"15/10";
- const description=make("span","shop-snapshot-label","Valor de referência em "+observed);
+ const observed=snapshot.observed_on.split("-").reverse().join("/");
+ const market=snapshot.currency==="BRL"&&product.marketplace==="mercado_livre"?" · Mercado Livre":"";
+ const description=make("span","shop-snapshot-label","Preço de referência • "+observed+market);
  if(qualifier)description.textContent+=" · "+qualifier;
  wrap.append(description);
  return wrap;
@@ -124,7 +132,7 @@ function actualProductCard(product){
  body.append(make("h3","shop-card-title",product.product_name));
  const price=snapshotDetails(product);
  if(price)body.append(price);
- else body.append(make("p","shop-card-price-note","Consulte o valor atualizado no anúncio"));
+
  if(out)body.append(make("p","shop-stock-note","Produto esgotado na captura de 15/10/2026."));
  if(product.availability==="pending_new_link")body.append(make("p","shop-stock-note","Novo link de compra em preparação."));
  body.append(make("span","shop-card-action","VER DETALHES ↗"));
@@ -214,7 +222,7 @@ $("#year").textContent=new Date().getFullYear();
 async function init(){
  try{
    const payloads=await Promise.all(["./data/shopee-links-pendentes.json","./data/mercado-livre-links-pendentes.json"].map(async path=>{const response=await fetch(path,{cache:"no-store"});if(!response.ok)throw Error("Não foi possível carregar o catálogo.");return response.json();}));
-   state.items=payloads.flatMap(catalog=>catalog.links||[]).filter(p=>isIdentified(p)&&!unavailable(p)&&p.hide_from_storefront!==true);
+   state.items=payloads.flatMap(catalog=>catalog.links||[]).filter(p=>isIdentified(p)&&!unavailable(p)&&p.hide_from_storefront!==true&&validPriceSnapshot(p));
    state.loaded=true;
    updateCategoryCounts();
    const requestedCategory=new URLSearchParams(window.location.search).get("categoria");
