@@ -731,14 +731,26 @@
       "affiliate_link_verified": false,
       "status": "identified",
       "product_name": "Boneco Mascote Mosqueteiro Corinthians Listrado",
-      "product_image": null,
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_844121-MLB69710278355_052023-V.webp",
       "price_brl": null,
       "verified_at": null,
       "category_id": "souvenirs",
       "availability": null,
-      "description": "Boneco do mascote Mosqueteiro com a camisa listrada. Confira fotos, medidas e especificações do anúncio antes de comprar.",
-      "images": [],
-      "image_unavailable": true
+      "description": "O Mosqueteiro com camisa listrada é uma peça para quem quer levar um símbolo do Timão para a estante, a mesa ou o cantinho do jogo. Com 12 cm de altura, o boneco ocupa pouco espaço e funciona como presente para um corinthiano que prefere um item de decoração a uma camisa.",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_844121-MLB69710278355_052023-V.webp"
+      ],
+      "image_unavailable": false,
+      "image_alt": "Boneco Mosqueteiro do Corinthians com camisa listrada em preto e branco",
+      "image_source_note": "Foto exibida no cartão do anúncio afiliado no Mercado Livre / Fut Mascots. Referenciada pelo endereço original do Mercado Livre.",
+      "highlights": [
+        "Marca: Fut Mascots.",
+        "Material informado no anúncio: vinil.",
+        "Altura: 12 cm. Largura e profundidade: 6 cm cada."
+      ],
+      "highlights_verified_source": "Anúncio correspondente no Mercado Livre",
+      "seller_catalog_id": "MLBU796479495",
+      "seller_product_id": "MLB3321916201"
     },
     {
       "id": "ML-020",
@@ -747,14 +759,25 @@
       "affiliate_link_verified": false,
       "status": "identified",
       "product_name": "Almofada de Pescoço Corinthians Preta",
-      "product_image": null,
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_970653-MLA99561449202_122025-V.webp",
       "price_brl": null,
       "verified_at": null,
       "category_id": "souvenirs",
       "availability": null,
-      "description": "Uma opção para levar nas viagens ou presentear a Fiel. Confira dimensões, material e o que vem na embalagem no anúncio.",
-      "images": [],
-      "image_unavailable": true
+      "description": "Com o escudo do Corinthians em destaque, esta almofada de pescoço preta é uma ideia de presente para quem viaja de carro, ônibus ou avião. O formato em U foi pensado para apoiar a região do pescoço em viagens sentadas, sem ocupar o espaço de um travesseiro convencional.",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_970653-MLA99561449202_122025-V.webp"
+      ],
+      "image_unavailable": false,
+      "image_alt": "Almofada preta de pescoço em formato de U com escudo do Corinthians",
+      "image_source_note": "Foto exibida no cartão do anúncio afiliado no Mercado Livre. Referenciada pelo endereço original do Mercado Livre.",
+      "highlights": [
+        "Cor: preta.",
+        "Formato em U, com escudo do Corinthians.",
+        "Modelo de apoio para o pescoço em viagens."
+      ],
+      "highlights_verified_source": "Anúncio correspondente no Mercado Livre",
+      "seller_catalog_id": "MLB22490348"
     },
     {
       "id": "ML-021",
@@ -763,14 +786,25 @@
       "affiliate_link_verified": false,
       "status": "identified",
       "product_name": "Mala com Rodas e Alças 16 Corinthians S 16418 Preta Xeryus",
-      "product_image": null,
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_825605-MLA99961089125_112025-V.webp",
       "price_brl": null,
       "verified_at": null,
       "category_id": "souvenirs",
       "availability": null,
-      "description": "Mala preta com rodas e alças para quem quer levar o Timão na rotina. Confira fotos, medidas, capacidade e compartimentos no anúncio.",
-      "images": [],
-      "image_unavailable": true
+      "description": "A mochila de rodinhas Corinthians Xeryus 16418 combina rodinhas e alças em uma opção escolar para quem quer levar o escudo do Timão na rotina. O mesmo modelo pode ser puxado nos corredores e carregado pelas alças nos trechos em que as rodas não ajudam, como em escadas.",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_825605-MLA99961089125_112025-V.webp"
+      ],
+      "image_unavailable": false,
+      "image_alt": "Mochila escolar preta Xeryus do Corinthians com rodinhas, alças e puxador",
+      "image_source_note": "Foto exibida no cartão do anúncio afiliado no Mercado Livre. Referenciada pelo endereço original do Mercado Livre.",
+      "highlights": [
+        "Marca: Xeryus.",
+        "Modelo: Corinthians S 16418, na cor preta.",
+        "Tamanho comercial: 16 polegadas, com rodas e alças."
+      ],
+      "highlights_verified_source": "Anúncio correspondente no Mercado Livre",
+      "seller_catalog_id": "MLB54795023"
     }
   ],
   "identified_count": 12

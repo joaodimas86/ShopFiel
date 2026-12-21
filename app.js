@@ -21,16 +21,22 @@ const collections={
  "souvenirs":{kicker:"PRESENTES PARA A FIEL",title:"SOUVENIRS",accent:"& ACESSÓRIOS.",description:"Copos, capinhas, bandeiras, itens para casa e presentes para torcedores."}
 };
 
+const listingPhotoById=Object.freeze({
+ "ML-019":"https://http2.mlstatic.com/D_Q_NP_2X_844121-MLB69710278355_052023-V.webp",
+ "ML-020":"https://http2.mlstatic.com/D_Q_NP_2X_970653-MLA99561449202_122025-V.webp",
+ "ML-021":"https://http2.mlstatic.com/D_Q_NP_2X_825605-MLA99961089125_112025-V.webp"
+});
+
 function productVisual(product,season){
- const photos=Array.isArray(product.images)?product.images.filter(src=>typeof src==="string"&&/^\.\/assets\/produtos\/(?:SHP|ML)-\d{3}\/[A-Za-z0-9_-]+\.webp$/.test(src)):[];
+ const photos=Array.isArray(product.images)?product.images.filter(src=>typeof src==="string"&&(/^\.\/assets\/produtos\/(?:SHP|ML)-\d{3}\/[A-Za-z0-9_-]+\.webp$/.test(src)||src===listingPhotoById[product.id])):[];
  if(photos.length){
    const art=make("div","shop-visual shop-visual-photo");
    const img=make("img","shop-product-image");
    img.src=photos[0];
-   img.alt="Foto do produto: "+(product.product_name||product.name||"Shop Fiel");
+   img.alt=listingPhotoById[product.id]&&product.image_alt?product.image_alt:"Foto do produto: "+(product.product_name||product.name||"Shop Fiel");
    img.loading="lazy";
    img.decoding="async";
-   img.addEventListener("error",()=>art.replaceWith(productVisual({...product,images:[]},season)),{once:true});
+   img.addEventListener("error",()=>art.replaceWith(productVisual({...product,images:[],image_unavailable:listingPhotoById[product.id]?true:product.image_unavailable},season)),{once:true});
    art.append(img);
    return art;
  }
