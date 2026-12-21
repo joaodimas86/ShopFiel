@@ -144,11 +144,13 @@
         "Consulte medidas, numeração, procedência, cuidados de lavagem e condições atuais da oferta no Mercado Livre."
       ],
       "price_snapshot": {
-        "amount_brl": 187.9,
-        "type": "valor informado pelo responsável",
-        "observed_on": "2026-12-11",
+        "amount_brl": 187.2,
+        "currency": "BRL",
+        "type": "sem cupom",
+        "observed_on": "2026-12-21",
         "live_price": false,
-        "source": "Conferência manual do responsável em 11/12/2026"
+        "source": "Preço sem cupom exibido no cartão público do anúncio correspondente no Mercado Livre em 21/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/1edXhpb"
       },
       "description_source": "Texto editorial original baseado na descrição e nas imagens fornecidas pelo responsável em 16/10/2026. Nome comemorativo Japão 2012, marca Coimbra e referência a algodão são informações do anúncio. Composição percentual e licenciamento não foram verificados. Não se afirmam desempenho ou durabilidade superiores.",
       "images": [
