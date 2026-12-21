@@ -2,7 +2,7 @@
   "project": "Shop Fiel",
   "type": "affiliate_links_inbox",
   "description": "Links encaminhados pelo responsável. Cada link precisa de identificação do produto, conferência de validade e confirmação das regras de comissão antes de ativar no catálogo.",
-  "total": 25,
+  "total": 26,
   "links": [
     {
       "id": "SHP-001",
@@ -1433,9 +1433,51 @@
       "photo_added_on": "2026-10-16",
       "image_source_note": "Duas imagens fornecidas pelo responsável em 16/10/2026, otimizadas em WebP sem ampliar a resolução original. Capa frontal de 544 × 544 pixels e detalhe do bordado de 1024 × 1024 pixels. Acessórios e outras peças do look não são apresentados como itens inclusos.",
       "availability_checked_on": "2026-12-11"
+    },
+    {
+      "id": "SHP-026",
+      "marketplace": "shopee",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://s.shopee.com.br/30qVjFtJ2y",
+      "seller_shop_id": "815462994",
+      "seller_product_id": "58253693776",
+      "product_name": "Luminária LED Corinthians em acrílico com controle remoto",
+      "product_image": "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjq4jgdcwutf97@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjq4jgdcwutf97@resize_w450_nl.webp",
+        "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjq4jgd8nqwyaf",
+        "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjq4jgdcy9dv24"
+      ],
+      "image_alt": "Luminária de acrílico com escudo do Corinthians iluminado, base preta e controle remoto na mesa",
+      "image_source_note": "Imagens exibidas no anúncio exato 815462994/58253693776, referenciadas na CDN original Shopee.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "Uma opção de presente para quem quer levar o Timão à mesa ou à estante. O anúncio apresenta uma luminária de acrílico com LED, controle remoto e opções de base preta ou branca. Antes de escolher a base, confira as medidas e o conteúdo da embalagem no anúncio.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Luminária decorativa de acrílico com LED e controle remoto.",
+        "Segundo o vendedor, mede 25 cm de altura com a base e a placa tem 15 cm de largura.",
+        "O anúncio informa placa gravada, base, controle remoto com bateria e cabo USB. Pilhas para a base não acompanham.",
+        "O vendedor oferece os desenhos Escudo Corinthians e Retrô, com opções de base preta ou branca. As fotos mostram variações, não um kit. Confirme o valor e a disponibilidade da sua escolha."
+      ],
+      "price_snapshot": {
+        "amount_brl": 49.7,
+        "currency": "BRL",
+        "type": "Escudo Corinthians, base preta",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Preço exibido no anúncio exato da Shopee na consulta de 21/12/2026, sem frete, Pix ou cupom.",
+        "source_url": "https://s.shopee.com.br/30qVjFtJ2y"
+      }
     }
   ],
-  "identified_count": 25,
+  "identified_count": 26,
   "total_received_links": 25,
   "correction_note": "O responsável confirmou em 15/10/2026 a correspondência entre todos os 25 produtos e os 25 links encurtados de afiliado da listagem mais recente. Os botões de compra leem diretamente a URL curta original em links[].url. A atribuição de comissão depende da Shopee e não foi verificada no painel de afiliados.",
   "owner_confirmed_product_links_count": 25,
