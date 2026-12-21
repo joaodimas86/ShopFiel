@@ -4,7 +4,7 @@
   "marketplace": "mercado_livre",
   "affiliate_status": "not_approved",
   "note": "Links compartilhados pelo responsável, não comprovadamente comissionados. Nome/foto/preço/produto não identificados. Não apresentar como links de afiliados elegíveis até aprovação e validação.",
-  "total": 21,
+  "total": 27,
   "links": [
     {
       "id": "ML-001",
@@ -962,7 +962,242 @@
         "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
         "source_url": "https://meli.la/28MrFXk"
       }
+    },
+    {
+      "id": "ML-022",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://meli.la/2xCVfdU",
+      "listing_id": "MLB5669272665",
+      "listing_catalog_id": "MLBU6169332655",
+      "product_name": "Camiseta casual masculina Corinthians preta",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_877454-MLA123361425263_122026-V.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_877454-MLA123361425263_122026-V.webp"
+      ],
+      "image_alt": "Camiseta masculina casual preta com escudo branco pequeno e linhas finas no peito",
+      "image_source_note": "Imagem exibida no cartão oficial do anúncio MLB5669272665, referenciada pelo endereço original do Mercado Livre.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "affiliate_link_status": "public_featured_card_matched",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "Uma camiseta preta para levar o Timão ao dia a dia sem uma estampa grande. A foto mostra o escudo branco em tamanho discreto e linhas finas no peito. Compare as medidas do vendedor com uma camiseta que já veste bem.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Visual preto com escudo discreto em branco e linhas finas no peito.",
+        "A referência é da opção preta, tamanho GG. Consulte a tabela de medidas e o material no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 43.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source_url": "https://meli.la/2xCVfdU",
+        "type": "preta, tamanho GG"
+      }
+    },
+    {
+      "id": "ML-023",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://meli.la/1DTzh7M",
+      "listing_id": "MLB-4142193003",
+      "listing_catalog_id": null,
+      "product_name": "Agasalho infantil Corinthians com blusa e calça",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_911960-MLB119454162081_102026-V-agasalho-infantil-blusa-corinthians-conjunto-juvenil-e-calca.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_911960-MLB119454162081_102026-V-agasalho-infantil-blusa-corinthians-conjunto-juvenil-e-calca.webp"
+      ],
+      "image_alt": "Conjunto infantil Corinthians com blusa preta e branca e calça preta",
+      "image_source_note": "Imagem exibida no cartão oficial do anúncio MLB-4142193003, referenciada pelo endereço original do Mercado Livre.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "affiliate_link_status": "public_featured_card_matched",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "Para presentear quem já torce pelo Timão, este conjunto infantil combina uma blusa preta e branca com calça preta. Compare as medidas das duas peças na tabela do vendedor antes de escolher.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Conjunto infantil com blusa e calça, conforme apresentação do anúncio.",
+        "Blusa em preto e branco e calça preta na foto.",
+        "Confira as medidas das duas peças, o material e a variação no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 124.89,
+        "currency": "BRL",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source_url": "https://meli.la/1DTzh7M"
+      }
+    },
+    {
+      "id": "ML-024",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://meli.la/2Uj2Xf7",
+      "listing_id": "MLB6934799124",
+      "listing_catalog_id": "MLBU4067097205",
+      "product_name": "Toalha Corinthians Döhler preta com escudo",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_625888-MLB111906025176_062026-V.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_625888-MLB111906025176_062026-V.webp"
+      ],
+      "image_alt": "Toalha preta Döhler com escudo grande do Corinthians e listras claras",
+      "image_source_note": "Imagem exibida no cartão oficial do anúncio MLB6934799124, referenciada pelo endereço original do Mercado Livre.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "affiliate_link_status": "public_featured_card_matched",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "Uma ideia de presente para quem quer levar o Corinthians para os itens do dia a dia. Na foto, a toalha preta tem listras e escudo grande do clube. Confira medidas, tecido e orientações de lavagem antes de escolher.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Marca Döhler, conforme identificação do anúncio.",
+        "Toalha preta com listras e escudo grande do Corinthians.",
+        "Confira dimensões, composição e cuidados com o vendedor."
+      ],
+      "price_snapshot": {
+        "amount_brl": 72,
+        "currency": "BRL",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source_url": "https://meli.la/2Uj2Xf7"
+      }
+    },
+    {
+      "id": "ML-025",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://meli.la/2b6CuQ3",
+      "listing_id": "MLB4465559106",
+      "listing_catalog_id": "MLBU776402843",
+      "product_name": "Caneca Corinthians Estádio 360 ml",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_905218-MLB116824180053_082026-V.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_905218-MLB116824180053_082026-V.webp"
+      ],
+      "image_alt": "Duas vistas da caneca branca Corinthians Estádio de 360 ml, escudo por fora e ilustração por dentro",
+      "image_source_note": "Imagem exibida no cartão oficial do anúncio MLB4465559106, referenciada pelo endereço original do Mercado Livre.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "affiliate_link_status": "public_featured_card_matched",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "Para o café antes do jogo ou para presentear alguém da Fiel, a caneca branca Corinthians Estádio tem 360 ml. A imagem mostra o escudo na parte externa e uma ilustração do estádio na parte interna. As duas vistas são da mesma caneca.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Capacidade anunciada: 360 ml.",
+        "Caneca branca com escudo na frente e ilustração na parte interna.",
+        "A foto mostra dois ângulos da mesma peça, não um kit. Confira material e cuidados no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 69.06,
+        "currency": "BRL",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source_url": "https://meli.la/2b6CuQ3"
+      }
+    },
+    {
+      "id": "ML-026",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://meli.la/24enJue",
+      "listing_id": "MLB6571881670",
+      "listing_catalog_id": "MLBU3877410287",
+      "product_name": "Camiseta branca Corinthians x Sabotage Surf Center",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_877828-MLB117108045104_102026-V.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_877828-MLB117108045104_102026-V.webp"
+      ],
+      "image_alt": "Camiseta branca Corinthians x Sabotage Surf Center com estampa frontal azul",
+      "image_source_note": "Imagem exibida no cartão oficial do anúncio MLB6571881670, referenciada pelo endereço original do Mercado Livre.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "affiliate_link_status": "public_featured_card_matched",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "A camiseta branca une referências ao Corinthians e ao rapper Sabotage em uma estampa frontal azul. É uma opção para quem procura esse visual na coleção ou quer combinar com peças escuras no dia a dia. Compare largura e comprimento antes de escolher.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Modelo branco com estampa frontal azul.",
+        "Identificação Surf Center no anúncio. Não é a versão oversized preta da vitrine.",
+        "Confirme as medidas, a composição e a variação antes de comprar."
+      ],
+      "price_snapshot": {
+        "amount_brl": 199.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source_url": "https://meli.la/24enJue",
+        "type": "branca"
+      }
+    },
+    {
+      "id": "ML-027",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://meli.la/1mFXb6Y",
+      "listing_id": "MLB6511198454",
+      "listing_catalog_id": "MLBU3857394241",
+      "product_name": "Agasalho masculino Corinthians preto e laranja com blusa e calça",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_632541-MLB113914664125_062026-V.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_632541-MLB113914664125_062026-V.webp"
+      ],
+      "image_alt": "Conjunto masculino Corinthians com blusa e calça pretas com detalhes laranja",
+      "image_source_note": "Imagem exibida no cartão oficial do anúncio MLB6511198454, referenciada pelo endereço original do Mercado Livre.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "affiliate_link_status": "public_featured_card_matched",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "O agasalho masculino combina blusa e calça em preto com detalhes laranja. É uma opção para montar um visual completo de torcida. Antes de comprar, compare a largura da blusa e o comprimento da calça com peças que já usa.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Conjunto masculino com blusa e calça.",
+        "Cor predominante preta com detalhes em laranja, conforme a foto.",
+        "Consulte tabela de medidas, composição e condições no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 169.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source_url": "https://meli.la/1mFXb6Y"
+      }
     }
   ],
-  "identified_count": 12
+  "identified_count": 25
 }
