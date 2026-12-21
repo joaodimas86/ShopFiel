@@ -2,7 +2,7 @@
   "project": "Shop Fiel",
   "type": "affiliate_links_inbox",
   "description": "Links encaminhados pelo responsável. Cada link precisa de identificação do produto, conferência de validade e confirmação das regras de comissão antes de ativar no catálogo.",
-  "total": 26,
+  "total": 31,
   "links": [
     {
       "id": "SHP-001",
@@ -1475,9 +1475,205 @@
         "source": "Preço exibido no anúncio exato da Shopee na consulta de 21/12/2026, sem frete, Pix ou cupom.",
         "source_url": "https://s.shopee.com.br/30qVjFtJ2y"
       }
+    },
+    {
+      "id": "SHP-027",
+      "marketplace": "shopee",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://s.shopee.com.br/5VXqiDEdXL",
+      "seller_shop_id": "1545584749",
+      "seller_product_id": "22498791954",
+      "product_name": "Garrafa térmica Corinthians 600 ml em inox",
+      "product_image": "https://down-br.img.susercontent.com/file/br-11134207-820lx-mwvxqofobnk220@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/br-11134207-820lx-mwvxqofobnk220@resize_w450_nl.webp"
+      ],
+      "image_alt": "Uma garrafa térmica preta do Corinthians em dois ângulos, com escudo, tampa e alça",
+      "image_source_note": "Imagens exibidas no anúncio exato 1545584749/22498791954, referenciadas pelo endereço original da Shopee.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "Uma garrafa para levar o Timão à mesa do trabalho, à aula ou aos passeios. O anúncio descreve a versão de 600 ml em aço inox com parede dupla, tampa e alça. O preço de referência é da garrafa preta sem protetor, e a foto mostra a mesma peça de dois lados.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Capacidade anunciada: 600 ml.",
+        "Parede dupla em aço inox, tampa e alça, conforme o anúncio.",
+        "A foto mostra dois ângulos da mesma garrafa, não um kit. A referência é da opção preta sem protetor."
+      ],
+      "price_snapshot": {
+        "amount_brl": 64.98,
+        "currency": "BRL",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Valor exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, frete ou cupom.",
+        "source_url": "https://s.shopee.com.br/5VXqiDEdXL",
+        "type": "preta, 600 ml, sem protetor"
+      }
+    },
+    {
+      "id": "SHP-028",
+      "marketplace": "shopee",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://s.shopee.com.br/AAJgGrCr1b",
+      "seller_shop_id": "1443732254",
+      "seller_product_id": "23598796745",
+      "product_name": "Kit com 3 bermudas Gaviões da Fiel",
+      "product_image": "https://down-br.img.susercontent.com/file/br-11134207-820m8-mmhsmpicb287a2",
+      "images": [
+        "https://down-br.img.susercontent.com/file/br-11134207-820m8-mmhsmpicb287a2"
+      ],
+      "image_alt": "Kit de três bermudas Gaviões da Fiel nas cores preto, branco e cinza",
+      "image_source_note": "Imagens exibidas no anúncio exato 1443732254/23598796745, referenciadas pelo endereço original da Shopee.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "Uma opção para alternar o visual no dia a dia. Antes de comprar, compare as medidas com uma bermuda sua e confira se é possível escolher as cores e estampas da combinação.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Kit com três bermudas.",
+        "O preço de referência foi consultado no kit preto, branco e cinza, tamanho M.",
+        "Confira a tabela de medidas e as combinações antes de comprar."
+      ],
+      "price_snapshot": {
+        "amount_brl": 55.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Valor exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, frete ou cupom.",
+        "source_url": "https://s.shopee.com.br/AAJgGrCr1b",
+        "type": "kit preto, branco e cinza, tamanho M"
+      }
+    },
+    {
+      "id": "SHP-029",
+      "marketplace": "shopee",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://s.shopee.com.br/6AnXVaymKk",
+      "seller_shop_id": "388739239",
+      "seller_product_id": "43737520893",
+      "product_name": "Kit de toalhas Corinthians Bene Casa personalizável",
+      "product_image": "https://down-br.img.susercontent.com/file/br-11134207-820m8-mwucokhk8uf447",
+      "images": [
+        "https://down-br.img.susercontent.com/file/br-11134207-820m8-mwucokhk8uf447"
+      ],
+      "image_alt": "Kit com toalha de banho preta do Corinthians, caixa temática e toalha de lavabo branca ilustrativa",
+      "image_source_note": "Imagens exibidas no anúncio exato 388739239/43737520893, referenciadas pelo endereço original da Shopee.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "Uma ideia de presente com o nome de quem vai receber. O kit preto anunciado inclui toalha de banho Bene Casa de 70 × 130 cm, caixa e uma toalha de lavabo de brinde com estampa sortida. Após fazer o pedido, envie pelo chat do vendedor o nome a bordar, com até 12 letras.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Toalha de banho preta de 70 × 130 cm, conforme o anúncio.",
+        "A oferta inclui caixa e lavabo de brinde com estampa sortida.",
+        "Personalização: até 12 letras para o nome. Após o pedido, envie a grafia pelo chat do vendedor."
+      ],
+      "price_snapshot": {
+        "amount_brl": 99.99,
+        "currency": "BRL",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Valor exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, frete ou cupom.",
+        "source_url": "https://s.shopee.com.br/6AnXVaymKk",
+        "type": "kit preto, outros meios de pagamento"
+      }
+    },
+    {
+      "id": "SHP-030",
+      "marketplace": "shopee",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://s.shopee.com.br/9AR95Bq9Nc",
+      "seller_shop_id": "1262594553",
+      "seller_product_id": "18099381184",
+      "product_name": "Almofada decorativa Corinthians Sude",
+      "product_image": "https://down-br.img.susercontent.com/file/br-11134207-820mb-mtpea7uwui9v94",
+      "images": [
+        "https://down-br.img.susercontent.com/file/br-11134207-820mb-mtpea7uwui9v94",
+        "https://down-br.img.susercontent.com/file/br-11134207-820ll-mqi2k0b9y58i2f"
+      ],
+      "image_alt": "Almofada decorativa preta com a frase Meu coração é preto e branco",
+      "image_source_note": "Imagens exibidas no anúncio exato 1262594553/18099381184, referenciadas pelo endereço original da Shopee.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "A almofada decorativa preta tem a frase “Meu coração é preto e branco”. É uma opção para a poltrona, o sofá ou o cantinho do jogo. Confira as medidas e se a capa e o enchimento estão inclusos no anúncio.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Almofada de decoração, diferente de um apoio de pescoço.",
+        "Peça preta com a frase “Meu coração é preto e branco”.",
+        "Confirme medidas, material e enchimento com o vendedor."
+      ],
+      "price_snapshot": {
+        "amount_brl": 47.41,
+        "currency": "BRL",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Valor exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, frete ou cupom.",
+        "source_url": "https://s.shopee.com.br/9AR95Bq9Nc",
+        "type": "sem cupom"
+      }
+    },
+    {
+      "id": "SHP-031",
+      "marketplace": "shopee",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://s.shopee.com.br/5qAh78E0jw",
+      "seller_shop_id": "395049562",
+      "seller_product_id": "58273465187",
+      "product_name": "Camiseta oversized Corinthians Libertadores",
+      "product_image": "https://down-br.img.susercontent.com/file/sg-11134201-8259r-mvph725ejvgh8e",
+      "images": [
+        "https://down-br.img.susercontent.com/file/sg-11134201-8259r-mvph725ejvgh8e"
+      ],
+      "image_alt": "Camiseta oversized preta do Corinthians com referências à Libertadores, frente e costas",
+      "image_source_note": "Imagens exibidas no anúncio exato 395049562/58273465187, referenciadas pelo endereço original da Shopee.",
+      "photo_added_on": "2026-12-21",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "listing_title_verified_at": "2026-12-21",
+      "description": "A camiseta oversized do Corinthians traz uma estampa com referências à Libertadores. O vendedor informa tecido 100% algodão. A foto mostra a frente e as costas da versão preta; compare as medidas do anúncio com uma camiseta que já veste bem, pois a modelagem é mais solta.",
+      "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
+      "highlights": [
+        "Modelagem oversized e tecido 100% algodão, conforme o anúncio.",
+        "A referência é para a variante preta, tamanho M.",
+        "Consulte medidas e outras versões no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 29.99,
+        "currency": "BRL",
+        "observed_on": "2026-12-21",
+        "live_price": false,
+        "source": "Valor exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, frete ou cupom.",
+        "source_url": "https://s.shopee.com.br/5qAh78E0jw",
+        "type": "preta, tamanho M"
+      }
     }
   ],
-  "identified_count": 26,
+  "identified_count": 31,
   "total_received_links": 25,
   "correction_note": "O responsável confirmou em 15/10/2026 a correspondência entre todos os 25 produtos e os 25 links encurtados de afiliado da listagem mais recente. Os botões de compra leem diretamente a URL curta original em links[].url. A atribuição de comissão depende da Shopee e não foi verificada no painel de afiliados.",
   "owner_confirmed_product_links_count": 25,
