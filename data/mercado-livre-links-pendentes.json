@@ -4,7 +4,7 @@
   "marketplace": "mercado_livre",
   "affiliate_status": "not_approved",
   "note": "Links compartilhados pelo responsável, não comprovadamente comissionados. Nome/foto/preço/produto não identificados. Não apresentar como links de afiliados elegíveis até aprovação e validação.",
-  "total": 27,
+  "total": 31,
   "links": [
     {
       "id": "ML-001",
@@ -1197,7 +1197,160 @@
         "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
         "source_url": "https://meli.la/1mFXb6Y"
       }
+    },
+    {
+      "id": "ML-028",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://meli.la/1jKHJFD",
+      "listing_id": "MLB6611123410",
+      "listing_catalog_id": "MLBU3893068267",
+      "product_name": "Camiseta Corinthians Arte masculina preta e branca",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_854253-MLB110037494672_042026-V.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_854253-MLB110037494672_042026-V.webp"
+      ],
+      "image_alt": "Camiseta masculina preta do Corinthians com escudo branco e acabamento branco na gola e nas mangas",
+      "image_source_note": "Foto do anúncio exato MLB6611123410/MLBU3893068267 via CDN do Mercado Livre.",
+      "photo_added_on": "2026-12-22",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-22",
+      "listing_title_verified_at": "2026-12-22",
+      "description": "Uma camiseta preta para quem prefere um visual de torcida mais discreto. Na foto, o escudo branco aparece no peito e o friso claro contorna a gola e as mangas. O cartão identifica a peça como Salute Sports.",
+      "description_source": "Texto original da Shop Fiel, com base no anúncio exato.",
+      "highlights": [
+        "Camiseta preta com escudo branco e frisos claros na gola e nas mangas.",
+        "Marca informada no cartão: Salute Sports.",
+        "Confira composição, medidas e disponibilidade no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 120.49,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque do link do Mercado Livre em 22/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/1jKHJFD",
+        "type": "preta e branca"
+      }
+    },
+    {
+      "id": "ML-029",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://meli.la/2wuVfgy",
+      "listing_id": "MLB6934824666",
+      "listing_catalog_id": "MLBU4067097199",
+      "product_name": "Toalha de banho Corinthians clara com escudo",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_879407-MLB111906025096_062026-V.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_879407-MLB111906025096_062026-V.webp"
+      ],
+      "image_alt": "Toalha clara do Corinthians com escudo grande em vermelho e preto e inscrição Corinthians",
+      "image_source_note": "Foto do anúncio exato MLB6934824666/MLBU4067097199 via CDN do Mercado Livre.",
+      "photo_added_on": "2026-12-22",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-22",
+      "listing_title_verified_at": "2026-12-22",
+      "description": "Uma toalha para quem quer levar o Timão para o banho ou para a bolsa de praia. A foto mostra fundo claro, escudo grande em vermelho e preto e a inscrição Corinthians. É a estampa clara, diferente da toalha preta listrada da vitrine.",
+      "description_source": "Texto original da Shop Fiel, com base no anúncio exato.",
+      "highlights": [
+        "Toalha de banho com fundo claro e escudo grande do Corinthians.",
+        "Consulte medidas, composição e cuidados com o vendedor."
+      ],
+      "price_snapshot": {
+        "amount_brl": 72,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque do link do Mercado Livre em 22/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/2wuVfgy"
+      }
+    },
+    {
+      "id": "ML-030",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://meli.la/28uEysb",
+      "listing_id": "MLB4114349771",
+      "listing_catalog_id": "MLBU3269975603",
+      "product_name": "Boné Corinthians preto com monograma CP",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_661531-MLB115136263025_072026-V.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_661531-MLB115136263025_072026-V.webp"
+      ],
+      "image_alt": "Boné preto do Corinthians com monograma CP branco e friso claro na aba",
+      "image_source_note": "Foto do anúncio exato MLB4114349771/MLBU3269975603 via CDN do Mercado Livre.",
+      "photo_added_on": "2026-12-22",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-22",
+      "listing_title_verified_at": "2026-12-22",
+      "description": "Um boné preto para combinar com o look da Fiel no dia a dia. Na foto, o monograma CP aparece em branco na frente e a aba tem um friso claro. Consulte a regulagem e o material com o vendedor antes de comprar.",
+      "description_source": "Texto original da Shop Fiel, com base no anúncio exato.",
+      "highlights": [
+        "Boné preto com monograma CP branco na frente e friso claro na aba.",
+        "Confira tamanho, regulagem, material e condições no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 80.59,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque do link do Mercado Livre em 22/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/28uEysb",
+        "type": "preto"
+      }
+    },
+    {
+      "id": "ML-031",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://meli.la/2JDUpJf",
+      "listing_id": "MLB5466601827",
+      "listing_catalog_id": "MLBU5706816412",
+      "product_name": "Camisa baby look Corinthians All Black Gel",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_822201-MLB118576172098_102026-V.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_822201-MLB118576172098_102026-V.webp"
+      ],
+      "image_alt": "Camisa feminina baby look escura com escudo discreto do Corinthians no peito",
+      "image_source_note": "Foto do anúncio exato MLB5466601827/MLBU5706816412 via CDN do Mercado Livre.",
+      "photo_added_on": "2026-12-22",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-22",
+      "listing_title_verified_at": "2026-12-22",
+      "description": "Para quem prefere um visual mais discreto, a baby look All Black Gel traz o escudo do Timão em tom escuro no peito. O cartão identifica a versão como preta e informa Olden Sports; confira o caimento na tabela de medidas do vendedor.",
+      "description_source": "Texto original da Shop Fiel, com base no anúncio exato.",
+      "highlights": [
+        "Modelo feminino baby look All Black Gel, conforme o cartão do anúncio.",
+        "Cor anunciada: preta. Escudo escuro no peito, conforme a foto.",
+        "Confira o material e a largura na tabela do vendedor."
+      ],
+      "price_snapshot": {
+        "amount_brl": 109.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque do link do Mercado Livre em 22/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/2JDUpJf",
+        "type": "preta"
+      }
     }
   ],
-  "identified_count": 25
+  "identified_count": 29
 }
