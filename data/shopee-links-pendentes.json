@@ -21,9 +21,9 @@
       "price_snapshot": {
         "amount_brl": 183.91,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/9V297awrtB"
       },
       "sizes_observed": [
@@ -73,9 +73,9 @@
       "price_snapshot": {
         "amount_brl": 234.51,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/4B0clsNwzB"
       },
       "rating_snapshot": {
@@ -131,9 +131,9 @@
         "amount_brl": 220.71,
         "currency": "BRL",
         "type": "outros meios de pagamento",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço para outros meios de pagamento exibido no anúncio exato da Shopee na consulta de 21/12/2026. Não é preço Pix nem valor de checkout confirmado.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/5Av0D33mYP"
       },
       "availability": "not_verified",
@@ -201,9 +201,9 @@
       "price_snapshot": {
         "amount_brl": 30.89,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/9APIjEaHSx"
       },
       "rating_snapshot": null,
@@ -251,9 +251,9 @@
       "price_snapshot": {
         "amount_brl": 160,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/7faUwcl9ex"
       },
       "rating_snapshot": null,
@@ -364,9 +364,9 @@
       "price_snapshot": {
         "amount_brl": 170.11,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/7ptv923tBM"
       },
       "rating_snapshot": {
@@ -488,10 +488,10 @@
       "price_snapshot": {
         "amount_brl": 244.73,
         "currency": "BRL",
-        "type": "oferta relâmpago exibida na consulta; pode expirar",
-        "observed_on": "2026-12-21",
+        "type": "outros meios de pagamento; pode expirar",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/3Vkvz9eZS7"
       },
       "rating_snapshot": {
@@ -545,9 +545,9 @@
       "price_snapshot": {
         "amount_brl": 79.95,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/9pezWpxeL1"
       },
       "rating_snapshot": {
@@ -599,9 +599,9 @@
         "range_max_brl": 85.9,
         "currency": "BRL",
         "type": "faixa conforme a variação",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/5LCaAcQlgD"
       },
       "rating_snapshot": {
@@ -720,9 +720,9 @@
       "price_snapshot": {
         "amount_brl": 19.04,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/6AlhAGpUtX"
       },
       "rating_snapshot": {
@@ -777,9 +777,9 @@
         "range_max_brl": 85,
         "currency": "BRL",
         "type": "faixa conforme a variação",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/4VdTBGGYnQ"
       },
       "rating_snapshot": {
@@ -828,9 +828,9 @@
       "price_snapshot": {
         "amount_brl": 817.99,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/3qNqTn3iVy"
       },
       "rating_snapshot": {
@@ -909,9 +909,9 @@
       "price_snapshot": {
         "amount_brl": 234.51,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/2LZ2hAJX5z"
       },
       "rating_snapshot": {
@@ -965,9 +965,9 @@
       "price_snapshot": {
         "amount_brl": 29.57,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/20wE1Bu40o"
       },
       "rating_snapshot": {
@@ -1021,9 +1021,9 @@
         "range_max_brl": 76.6,
         "currency": "BRL",
         "type": "faixa conforme a variação",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/2BFeDUtQfr"
       },
       "rating_snapshot": {
@@ -1074,9 +1074,9 @@
       "price_snapshot": {
         "amount_brl": 65.9,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/1gJNcZvKgm"
       },
       "rating_snapshot": {
@@ -1124,12 +1124,13 @@
       "seller_shop_id": "393058924",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 37.5,
+        "amount_brl": 49.99,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
-        "source_url": "https://s.shopee.com.br/1qcnosuhLp"
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source_url": "https://s.shopee.com.br/1qcnosuhLp",
+        "type": "opção preta"
       },
       "rating_snapshot": {
         "rating": 5,
@@ -1184,9 +1185,9 @@
       "price_snapshot": {
         "amount_brl": 75.9,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/6Almz4csLw"
       },
       "rating_snapshot": {
@@ -1278,9 +1279,9 @@
       "price_snapshot": {
         "amount_brl": 19.63,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/4qGSaJBijY?share_channel_code=1"
       },
       "availability_checked_on": "2026-12-11"
@@ -1303,9 +1304,9 @@
       "price_snapshot": {
         "amount_brl": 185.99,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/6VOdNgbbg2"
       },
       "rating_snapshot": null,
@@ -1380,9 +1381,9 @@
       "price_snapshot": {
         "amount_brl": 55.46,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/6L5DBNcF11"
       },
       "availability_checked_on": "2026-12-11"
@@ -1403,12 +1404,13 @@
       "seller_shop_id": "1021676691",
       "seller_product_id": "58259857899",
       "price_snapshot": {
-        "amount_brl": 134.99,
+        "amount_brl": 128.25,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
-        "source_url": "https://s.shopee.com.br/qkGdbShJi"
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source_url": "https://s.shopee.com.br/qkGdbShJi",
+        "type": "preta, outros meios de pagamento"
       },
       "listing_title_verified_at": "2026-10-15",
       "availability": "available",
@@ -1470,9 +1472,9 @@
         "amount_brl": 49.7,
         "currency": "BRL",
         "type": "Escudo Corinthians, base preta",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no anúncio exato da Shopee na consulta de 21/12/2026, sem frete, Pix ou cupom.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/30qVjFtJ2y"
       }
     },
@@ -1508,9 +1510,9 @@
       "price_snapshot": {
         "amount_brl": 64.98,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Valor exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, frete ou cupom.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/5VXqiDEdXL",
         "type": "preta, 600 ml, sem protetor"
       }
@@ -1547,9 +1549,9 @@
       "price_snapshot": {
         "amount_brl": 55.9,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Valor exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, frete ou cupom.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/AAJgGrCr1b",
         "type": "kit preto, branco e cinza, tamanho M"
       }
@@ -1586,9 +1588,9 @@
       "price_snapshot": {
         "amount_brl": 99.99,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Valor exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, frete ou cupom.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/6AnXVaymKk",
         "type": "kit preto, outros meios de pagamento"
       }
@@ -1626,9 +1628,9 @@
       "price_snapshot": {
         "amount_brl": 47.41,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Valor exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, frete ou cupom.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/9AR95Bq9Nc",
         "type": "sem cupom"
       }
@@ -1665,9 +1667,9 @@
       "price_snapshot": {
         "amount_brl": 29.99,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Valor exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, frete ou cupom.",
+        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/5qAh78E0jw",
         "type": "preta, tamanho M"
       }

@@ -48,11 +48,11 @@
       "offer_checked_on": "2026-12-21",
       "listing_id": "MLB7057733734",
       "price_snapshot": {
-        "amount_brl": 132.09,
+        "amount_brl": 141.55,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1eqKJsN",
         "listing_id": "MLB7057733734"
       }
@@ -200,11 +200,13 @@
       "photo_added_on": "2026-10-16",
       "image_source_note": "Cinco imagens fornecidas pelo responsável e otimizadas em WebP sem ampliação. Capa frontal da camisa; galeria com modelo, costas, detalhes das mangas e look casual.",
       "price_snapshot": {
-        "amount_brl": 141,
+        "amount_brl": 169.98,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-12-11",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Conferência manual do responsável em 11/12/2026"
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
+        "currency": "BRL",
+        "source_url": "https://meli.la/1dRFr4m"
       },
       "availability_checked_on": "2026-12-11"
     },
@@ -780,11 +782,13 @@
         "./assets/produtos/ML-017/05-detalhe-escudo.webp"
       ],
       "price_snapshot": {
-        "amount_brl": 287.97,
+        "amount_brl": 279.33,
         "type": "valor informado pelo responsável",
-        "observed_on": "2026-12-11",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Conferência manual do responsável em 11/12/2026"
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
+        "currency": "BRL",
+        "source_url": "https://meli.la/1SevMp1"
       },
       "photo_added_on": "2026-11-18",
       "description_source": "Descrição editorial baseada nas cinco fotos fornecidas pelo responsável.",
@@ -848,11 +852,11 @@
       ],
       "reviewed_listing_catalog_id": "MLBU3492334213",
       "price_snapshot": {
-        "amount_brl": 85.49,
+        "amount_brl": 88.13,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/26V7gAV",
         "listing_id": "MLB5814088850"
       }
@@ -955,11 +959,11 @@
       "highlights_verified_source": "Anúncio correspondente no Mercado Livre",
       "seller_catalog_id": "MLB54795023",
       "price_snapshot": {
-        "amount_brl": 132.9,
+        "amount_brl": 133,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/28MrFXk"
       }
     },
