@@ -591,7 +591,24 @@
         "source_url": "https://meli.la/1s6gDif",
         "listing_id": "MLB-7658533354",
         "variation_id": "199356223712"
-      }
+      },
+      "offer_refs": [
+        {
+          "catalog": "mercado_livre",
+          "id": "ML-013"
+        },
+        {
+          "catalog": "manto_store",
+          "id": "MST-001"
+        }
+      ],
+      "search_aliases": [
+        "MST-001",
+        "Manto Store",
+        "réplica",
+        "camisa reserva"
+      ],
+      "comparison_note": "Mesmo desenho-base II 2026/27, com diferença visível no símbolo do peito e autenticidade/construção não equivalentes."
     },
     {
       "id": "ML-014",

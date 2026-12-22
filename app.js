@@ -140,7 +140,7 @@ function snapshotDetails(product){
  wrap.append(make("strong","shop-snapshot-amount",money(amount)+(snapshot.range_max_brl!==undefined?" a "+money(snapshot.range_max_brl):"")));
  const observed=snapshot.observed_on.split("-").reverse().join("/");
  const market=isMantoProduct(product)?" · Manto Store":snapshot.currency==="BRL"&&product.marketplace==="mercado_livre"?" · Mercado Livre":snapshot.currency==="BRL"&&product.marketplace==="shopee"?" · Shopee":"";
- const description=make("span","shop-snapshot-label","Preço de referência • "+observed+market);
+ const description=make("span","shop-snapshot-label",(Array.isArray(product.offer_refs)&&product.offer_refs.length>1?"Menor referência entre "+product.offer_refs.length+" ofertas • ":"Preço de referência • ")+observed+market);
  if(qualifier)description.textContent+=" · "+qualifier;
  wrap.append(description);
  return wrap;
@@ -156,7 +156,7 @@ function actualProductCard(product){
  card.setAttribute("aria-label","Ver detalhes de "+product.product_name);
  const media=make("div","shop-card-media");
  media.append(productVisual(product,false));
- media.append(make("span","shop-card-badge",out?"ESGOTADO NA CAPTURA":product.availability==="pending_new_link"?"LINK EM ATUALIZAÇÃO":isMantoProduct(product)?"MANTO STORE":product.marketplace==="mercado_livre"?"MERCADO LIVRE":"SHOPEE"));
+ media.append(make("span","shop-card-badge",out?"ESGOTADO NA CAPTURA":product.availability==="pending_new_link"?"LINK EM ATUALIZAÇÃO":Array.isArray(product.offer_refs)&&product.offer_refs.length>1?product.offer_refs.length+" OFERTAS":isMantoProduct(product)?"MANTO STORE":product.marketplace==="mercado_livre"?"MERCADO LIVRE":"SHOPEE"));
  const body=make("div","shop-card-body");
  body.append(make("span","shop-card-eyebrow",product.id+" · "+(collections[product.category_id]?.title||"SHOP FIEL")));
  body.append(make("h3","shop-card-title",product.product_name));
@@ -165,14 +165,14 @@ function actualProductCard(product){
 
  if(out)body.append(make("p","shop-stock-note","Produto esgotado na captura de 15/10/2026."));
  if(product.availability==="pending_new_link")body.append(make("p","shop-stock-note","Novo link de compra em preparação."));
- body.append(make("span","shop-card-action","VER DETALHES ↗"));
+ body.append(make("span","shop-card-action",Array.isArray(product.offer_refs)&&product.offer_refs.length>1?"COMPARAR "+product.offer_refs.length+" OFERTAS ↗":"VER DETALHES ↗"));
  card.append(media,body);
  return card;
 }
 function filteredProducts(){
  const source=state.items.filter(p=>p.category_id===state.category);
  const query=searchTerm(state.query).trim();
- let values=source.filter(p=>searchTerm((p.product_name||"")+" "+(p.id||"")).includes(query));
+ let values=source.filter(p=>searchTerm((p.product_name||"")+" "+(p.id||"")+" "+(Array.isArray(p.search_aliases)?p.search_aliases.join(" "):"")).includes(query));
  if(state.sort==="az")values=values.sort((a,b)=>a.product_name.localeCompare(b.product_name,"pt-BR"));
  if(state.sort==="za")values=values.sort((a,b)=>b.product_name.localeCompare(a.product_name,"pt-BR"));
  if(state.sort==="featured")values=values.sort((a,b)=>Number(unavailable(a))-Number(unavailable(b)));
@@ -252,7 +252,7 @@ $("#year").textContent=new Date().getFullYear();
 async function init(){
  try{
    const payloads=await Promise.all(["./data/shopee-links-pendentes.json","./data/mercado-livre-links-pendentes.json","./data/manto-store.json"].map(async path=>{try{const response=await fetch(path,{cache:"no-store"});if(!response.ok)throw Error("Não foi possível carregar o catálogo.");const payload=await response.json();if(path.endsWith("/manto-store.json"))return {links:Array.isArray(payload.links)?payload.links.filter(isMantoProduct):[]};return payload;}catch(error){if(path.endsWith("/manto-store.json"))return {links:[]};throw error;}}));
-   state.items=payloads.flatMap(catalog=>catalog.links||[]).filter(p=>isIdentified(p)&&!unavailable(p)&&p.hide_from_storefront!==true&&validPriceSnapshot(p));
+   state.items=payloads.flatMap(catalog=>catalog.links||[]).filter(p=>isIdentified(p)&&!unavailable(p)&&p.hide_from_storefront!==true&&p.presentation!=="offer_only"&&validPriceSnapshot(p));
    state.loaded=true;
    updateCategoryCounts();
    const requestedCategory=new URLSearchParams(window.location.search).get("categoria");

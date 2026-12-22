@@ -37,7 +37,10 @@
         "type": "sem personalização",
         "personalized_brl": 249.9
       },
-      "authorization_note": "O responsável declarou em 22/12/2026 ter comprovação de autorização do fornecedor para comercialização. A documentação não foi verificada independentemente; a peça não é apresentada como original ou oficial."
+      "authorization_note": "O responsável declarou em 22/12/2026 ter comprovação de autorização do fornecedor para comercialização. A documentação não foi verificada independentemente; a peça não é apresentada como original ou oficial.",
+      "presentation": "offer_only",
+      "canonical_product_id": "ML-013",
+      "canonical_url": "https://www.shopfiel.com.br/produtos/camisa-corinthians-ii-2026-27-preta-com-listras-brancas-ml-013.html#oferta-manto-store"
     },
     {
       "id": "MST-002",
