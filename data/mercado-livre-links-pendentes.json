@@ -596,29 +596,29 @@
     {
       "id": "ML-014",
       "marketplace": "mercado_livre",
-      "url": "https://meli.la/2Xc1KcK",
+      "url": "https://meli.la/1ZStQHw",
       "affiliate_link_verified": false,
       "status": "identified",
-      "product_name": "Boné Corinthians Supercap Branco com Monograma CP e Ajuste Traseiro",
-      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_603568-MLB109510455118_042026-V.webp",
+      "product_name": "Boné Corinthians Supercap 37842 Preto de Aba Curva",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_755274-MLB110381023123_042026-V.webp",
       "price_brl": null,
       "verified_at": null,
       "category_id": "souvenirs",
       "availability": "not_verified",
-      "description": "O boné branco tem o monograma CP em contraste e deixa a referência ao Corinthians no destaque. Para usar em dia de jogo ou no cotidiano, confira a faixa de medidas e o tipo de ajuste no anúncio.",
+      "description": "O Supercap 37842 preto tem aba curva lisa e monograma CP branco pequeno, bordado fora do centro. É uma opção discreta para o dia a dia ou para acompanhar o jogo. Confira a circunferência e o tipo de ajuste no anúncio antes de escolher.",
       "highlights": [
-        "Boné branco com monograma CP na frente.",
-        "Confira as medidas e o tipo de ajuste no anúncio."
+        "Aba curva preta sem friso claro, com pequeno monograma CP branco bordado.",
+        "Modelo Supercap 37842. Confira as medidas, o tipo de ajuste e a procedência no anúncio."
       ],
       "description_source": "Texto original baseado no cartão público do anúncio e nas características confirmadas, sem garantia de estoque, preço ou procedência.",
-      "photo_added_on": "2026-12-21",
-      "image_source_note": "Foto do cartão do anúncio MLB6611797958 no Mercado Livre (vendedor).",
+      "photo_added_on": "2026-12-22",
+      "image_source_note": "Foto do cartão do anúncio MLB4604257607 no Mercado Livre (vendedor).",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_603568-MLB109510455118_042026-V.webp"
+        "https://http2.mlstatic.com/D_Q_NP_2X_755274-MLB110381023123_042026-V.webp"
       ],
       "affiliate_link_status": "public_featured_card_matched",
-      "affiliate_link_checked_on": "2026-12-21",
-      "affiliate_link_note": "A foto do cartão de destino mostra boné preto com monograma branco, diferente do boné branco da ficha.",
+      "affiliate_link_checked_on": "2026-12-22",
+      "affiliate_link_note": "Substituição do modelo branco por preto autorizada pelo responsável; foto e cartão exatos conferidos.",
       "affiliate_link_history": [
         {
           "url": "https://meli.la/1GMeYaM",
@@ -632,20 +632,37 @@
             "live_price": false,
             "source": "Conferência manual do responsável em 11/12/2026"
           }
+        },
+        {
+          "url": "https://meli.la/2Xc1KcK",
+          "listing_id": "MLB6611797958",
+          "reviewed_listing_catalog_id": "MLBU3893248697",
+          "price_snapshot": {
+            "amount_brl": 95.61,
+            "currency": "BRL",
+            "observed_on": "2026-12-21",
+            "live_price": false,
+            "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+            "source_url": "https://meli.la/2Xc1KcK",
+            "listing_id": "MLB6611797958"
+          },
+          "affiliate_link_status": "empty_profile_observed",
+          "availability": "not_verified",
+          "link_checked_on": "2026-12-22"
         }
       ],
-      "image_alt": "Boné branco do Corinthians com monograma CP em contraste",
-      "offer_checked_on": "2026-12-21",
-      "listing_id": "MLB6611797958",
-      "reviewed_listing_catalog_id": "MLBU3893248697",
+      "image_alt": "Boné preto Supercap com aba curva lisa e pequeno monograma CP branco bordado",
+      "offer_checked_on": "2026-12-22",
+      "listing_id": "MLB4604257607",
+      "reviewed_listing_catalog_id": "MLBU3893245597",
       "price_snapshot": {
         "amount_brl": 95.61,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
-        "source_url": "https://meli.la/2Xc1KcK",
-        "listing_id": "MLB6611797958"
+        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 22/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source_url": "https://meli.la/1ZStQHw",
+        "listing_id": "MLB4604257607"
       }
     },
     {
