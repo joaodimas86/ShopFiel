@@ -101,9 +101,9 @@
       "price_snapshot": {
         "amount_brl": 188.98,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1Nj1eSo",
         "listing_id": "MLB5348620269"
       }
@@ -147,9 +147,9 @@
         "amount_brl": 187.2,
         "currency": "BRL",
         "type": "sem cupom",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço sem cupom exibido no cartão público do anúncio correspondente no Mercado Livre em 21/12/2026. Preço final e disponibilidade não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1edXhpb"
       },
       "description_source": "Texto editorial original baseado na descrição e nas imagens fornecidas pelo responsável em 16/10/2026. Nome comemorativo Japão 2012, marca Coimbra e referência a algodão são informações do anúncio. Composição percentual e licenciamento não foram verificados. Não se afirmam desempenho ou durabilidade superiores.",
@@ -255,9 +255,9 @@
       "price_snapshot": {
         "amount_brl": 151.9,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1MTyUo8",
         "listing_id": "MLB5177643077"
       }
@@ -286,10 +286,11 @@
       ],
       "price_snapshot": {
         "amount_brl": 138.95,
-        "type": "valor informado pelo responsável",
-        "observed_on": "2026-12-11",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Conferência manual do responsável em 11/12/2026"
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
+        "currency": "BRL",
+        "source_url": "https://meli.la/19bLvkK"
       },
       "description_source": "Texto editorial original baseado nas quatro imagens e nas especificações fornecidas pelo responsável em 16/10/2026. Composição, cor predominante laranja, origem nacional, escudo aplicado e modelagem masculina são informações enviadas. Não se afirma licenciamento oficial, associação a uniforme de jogo, tecnologia de tecido ou desempenho não comprovado.",
       "images": [
@@ -347,9 +348,9 @@
       "price_snapshot": {
         "amount_brl": 422.4,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/14jPoJY",
         "listing_id": "MLB-6476416566",
         "variation_id": "191644247480"
@@ -403,9 +404,9 @@
       "price_snapshot": {
         "amount_brl": 209.9,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/2CJuGnn",
         "listing_id": "MLB8129079608"
       }
@@ -454,9 +455,9 @@
       "price_snapshot": {
         "amount_brl": 175,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1siBzZT",
         "listing_id": "MLB4959582943"
       }
@@ -528,9 +529,9 @@
       "price_snapshot": {
         "amount_brl": 99.9,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1oVHbet",
         "listing_id": "MLB6233650366"
       }
@@ -584,9 +585,9 @@
       "price_snapshot": {
         "amount_brl": 119,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1s6gDif",
         "listing_id": "MLB-7658533354",
         "variation_id": "199356223712"
@@ -671,10 +672,11 @@
       ],
       "price_snapshot": {
         "amount_brl": 35.51,
-        "type": "valor informado pelo responsável",
-        "observed_on": "2026-12-11",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Conferência manual do responsável em 11/12/2026"
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
+        "currency": "BRL",
+        "source_url": "https://meli.la/2qbKhpB"
       },
       "images": [
         "./assets/produtos/ML-015/01-baralho-ambiente.webp",
@@ -743,9 +745,9 @@
       "price_snapshot": {
         "amount_brl": 119.9,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/2t7oRJF",
         "listing_id": "MLB7612633660"
       }
@@ -891,9 +893,9 @@
       "price_snapshot": {
         "amount_brl": 78.99,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/2Zgasq2"
       }
     },
@@ -926,9 +928,9 @@
       "price_snapshot": {
         "amount_brl": 59.95,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Preço exibido no cartão público do anúncio exato no Mercado Livre em 21/12/2026, sem aplicar cupom; preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/2WbJaQV"
       }
     },
@@ -999,9 +1001,9 @@
       "price_snapshot": {
         "amount_brl": 43.9,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/2xCVfdU",
         "type": "preta, tamanho GG"
       }
@@ -1039,9 +1041,9 @@
       "price_snapshot": {
         "amount_brl": 124.89,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1DTzh7M"
       }
     },
@@ -1078,9 +1080,9 @@
       "price_snapshot": {
         "amount_brl": 72,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/2Uj2Xf7"
       }
     },
@@ -1117,9 +1119,9 @@
       "price_snapshot": {
         "amount_brl": 69.06,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/2b6CuQ3"
       }
     },
@@ -1156,9 +1158,9 @@
       "price_snapshot": {
         "amount_brl": 199.9,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/24enJue",
         "type": "branca"
       }
@@ -1196,9 +1198,9 @@
       "price_snapshot": {
         "amount_brl": 169.9,
         "currency": "BRL",
-        "observed_on": "2026-12-21",
+        "observed_on": "2026-12-22",
         "live_price": false,
-        "source": "Valor exibido no cartão oficial do Mercado Livre em 21/12/2026, sem incluir Pix, frete ou cupom. Preço final e estoque não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1mFXb6Y"
       }
     },
