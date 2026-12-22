@@ -7,7 +7,24 @@ const origin='https://www.shopfiel.com.br';
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const urls=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1]);
 assert.equal(urls.length,new Set(urls).size);
-let links=0,images=0,products=0;
+const catalogFiles=['data/shopee-links-pendentes.json','data/mercado-livre-links-pendentes.json','data/manto-store.json'];
+// Include identified archived fichas in the SEO inventory even when hidden from the storefront.
+const catalogProducts=catalogFiles.flatMap(p=>JSON.parse(read(p)).links).filter(p=>p.status==='identified'&&p.product_name);
+const catalogById=new Map(catalogProducts.map(p=>[p.id,p]));
+assert.equal(catalogById.size,catalogProducts.length,'SKU duplicado no catálogo');
+const routeMatch=read('app.js').match(/const reviewedProductRoutes=Object\.freeze\((\{[^\r\n]+\})\);/);
+assert.ok(routeMatch,'Mapa de rotas do catálogo ausente');
+const overrides=JSON.parse(routeMatch[1]);
+const canonicalFor=p=>origin+'/'+(overrides[p.id]||'produtos/'+p.product_name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+p.id.toLowerCase()+'.html');
+const expected=new Map(), aliases=[];
+for(const p of catalogProducts){
+ if(p.presentation==='offer_only'){aliases.push(p);continue;}
+ const canonical=canonicalFor(p);
+ assert.ok(!expected.has(canonical),p.id+' compartilha canônica sem ser oferta alternativa');
+ expected.set(canonical,p.id);
+}
+const observed=new Map();
+let links=0,images=0;
 for(const url of urls){
  assert.ok(url.startsWith(origin+'/'));
  const rel=new URL(url).pathname.slice(1),file=rel.endsWith('/')||!rel?rel+'index.html':rel;
@@ -28,8 +45,9 @@ for(const url of urls){
  }
  for(const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)){
   const data=JSON.parse(m[1]);
-  if(Array.isArray(data))for(const item of data)if(item['@type']==='Product'){
-   products++;assert.equal(item.url,url);assert.ok(item.image.length);assert.ok(!item.offers,'Preço histórico não deve virar oferta atual');
+  for(const item of Array.isArray(data)?data:[data])if(item['@type']==='Product'){
+   assert.ok(!observed.has(url),file+' tem mais de um Product');assert.equal(item.url,url);assert.ok(item.image.length);assert.ok(!item.offers,'Preço histórico não deve virar oferta atual');
+   observed.set(url,item.sku);
   }
  }
  if(file.startsWith('produtos/')){
@@ -39,7 +57,17 @@ for(const url of urls){
   images+=(html.match(/<img /g)||[]).length;
  }
 }
-const catalogProducts=['data/shopee-links-pendentes.json','data/mercado-livre-links-pendentes.json'].flatMap(p=>JSON.parse(read(p)).links).filter(p=>p.status==='identified'&&p.product_name);
-assert.equal(products,catalogProducts.length);
+assert.deepEqual(observed,expected,'Canônicas e SKUs do sitemap divergem do catálogo');
+for(const p of aliases){
+ const target=catalogById.get(p.canonical_product_id);
+ assert.ok(target&&target.presentation!=='offer_only',p.id+' não aponta para uma ficha canônica');
+ const canonical=canonicalFor(target), ref=new URL(p.canonical_url);
+ assert.ok(ref.hash&&ref.href===canonical+ref.hash,p.id+' não aponta para uma âncora na canônica de '+target.id);
+ assert.equal(observed.get(canonical),target.id,p.id+' aponta para ficha ausente do sitemap');
+ const html=read(new URL(canonical).pathname.slice(1));
+ assert.ok(html.includes('id="'+decodeURIComponent(ref.hash.slice(1))+'"'),p.id+' aponta para âncora ausente');
+ assert.ok(html.includes('href="'+p.url.replaceAll('&','&amp;')+'"'),p.id+' oferta sem link na ficha canônica');
+ assert.ok(!urls.includes(canonicalFor(p)),p.id+' oferta alternativa tem canônica própria no sitemap');
+}
 assert.ok(read('robots.txt').includes(origin+'/sitemap.xml'));
-console.log('OK: '+urls.length+' URLs, '+products+' produtos, '+links+' referências locais e '+images+' elementos de imagem nas fichas.');
+console.log('OK: '+urls.length+' URLs, '+observed.size+' produtos, '+aliases.length+' ofertas sem ficha própria, '+links+' referências locais e '+images+' elementos de imagem nas fichas.');
