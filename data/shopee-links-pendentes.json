@@ -2,7 +2,7 @@
   "project": "Shop Fiel",
   "type": "affiliate_links_inbox",
   "description": "Links encaminhados pelo responsável. Cada link precisa de identificação do produto, conferência de validade e confirmação das regras de comissão antes de ativar no catálogo.",
-  "total": 31,
+  "total": 35,
   "links": [
     {
       "id": "SHP-001",
@@ -1671,9 +1671,165 @@
         "source_url": "https://s.shopee.com.br/5qAh78E0jw",
         "type": "preta, tamanho M"
       }
+    },
+    {
+      "id": "SHP-032",
+      "marketplace": "shopee",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://s.shopee.com.br/AAJhg2TExz",
+      "seller_shop_id": "1569145166",
+      "seller_product_id": "47516554353",
+      "product_name": "Porta-copos Corinthians 3D em PLA preto",
+      "product_image": "https://down-br.img.susercontent.com/file/sg-11134201-8259q-ms8xwmxg696ue9@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/sg-11134201-8259q-ms8xwmxg696ue9@resize_w450_nl.webp"
+      ],
+      "image_alt": "Porta-copos preto do Corinthians, com escudo em relevo",
+      "image_source_note": "Foto do anúncio exato 1569145166/47516554353 via CDN da Shopee.",
+      "photo_added_on": "2026-12-22",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-22",
+      "listing_title_verified_at": "2026-12-22",
+      "description": "Para apoiar um copo ou lata na mesa, o porta-copos preto do Corinthians tem escudo em relevo. O anúncio informa PLA impresso em 3D, 9 cm de diâmetro e 6 mm de altura. O valor de referência é de uma unidade; o anúncio também oferece kits.",
+      "description_source": "Texto original da Shop Fiel, com base no anúncio exato.",
+      "highlights": [
+        "A referência corresponde a 1 unidade preta.",
+        "Dimensões informadas no anúncio: 9 cm de diâmetro e 6 mm de altura.",
+        "Evite lava-louças, calor e produtos abrasivos, conforme os cuidados do vendedor."
+      ],
+      "price_snapshot": {
+        "amount_brl": 14.99,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "live_price": false,
+        "source": "Preço exibido no anúncio indicado na Shopee na data da conferência, sem frete nem cupom. Consulte o valor final.",
+        "source_url": "https://s.shopee.com.br/AAJhg2TExz",
+        "type": "1 unidade; promoção observada"
+      }
+    },
+    {
+      "id": "SHP-033",
+      "marketplace": "shopee",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://s.shopee.com.br/80FD66IkJn",
+      "seller_shop_id": "538048676",
+      "seller_product_id": "22293578181",
+      "product_name": "Manta personalizada Corinthians para bebê 80 × 70 cm",
+      "product_image": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m3c5zha2eti306@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m3c5zha2eti306@resize_w450_nl.webp"
+      ],
+      "image_alt": "Manta personalizada do Corinthians para bebê, com detalhes em preto e branco e acabamento de pompom",
+      "image_source_note": "Foto do anúncio exato 538048676/22293578181 via CDN da Shopee.",
+      "photo_added_on": "2026-12-22",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-22",
+      "listing_title_verified_at": "2026-12-22",
+      "description": "Uma opção de presente personalizado para a família que torce pelo Corinthians. A manta sob encomenda mede 80 × 70 cm segundo o anúncio, com poliéster, forro e acabamento de pompom. Após comprar, fale com o ateliê para acertar o nome, a arte e a cor do acabamento.",
+      "description_source": "Texto original da Shop Fiel, com base no anúncio exato.",
+      "highlights": [
+        "Medidas anunciadas: 80 × 70 cm.",
+        "Personalização sob encomenda. Confirme o nome e a cor dos pompons com o vendedor.",
+        "Confira o prazo de produção e a entrega diretamente no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 89.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "live_price": false,
+        "source": "Preço exibido no anúncio indicado na Shopee na data da conferência, sem frete nem cupom. Consulte o valor final.",
+        "source_url": "https://s.shopee.com.br/80FD66IkJn",
+        "type": "outros meios de pagamento"
+      }
+    },
+    {
+      "id": "SHP-034",
+      "marketplace": "shopee",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://s.shopee.com.br/3LTNXZZEPK",
+      "seller_shop_id": "1441960678",
+      "seller_product_id": "58273132225",
+      "product_name": "Camiseta oversized Corinthians preta com lettering nas costas",
+      "product_image": "https://down-br.img.susercontent.com/file/sg-11134201-825au-mvkelmbnw45hcc@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/sg-11134201-825au-mvkelmbnw45hcc@resize_w450_nl.webp"
+      ],
+      "image_alt": "Camiseta masculina oversized preta do Corinthians, com escudo na frente e lettering nas costas",
+      "image_source_note": "Foto do anúncio exato 1441960678/58273132225 via CDN da Shopee.",
+      "photo_added_on": "2026-12-22",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-22",
+      "listing_title_verified_at": "2026-12-22",
+      "description": "Uma camiseta preta de modelagem ampla para usar no dia a dia. O escudo aparece à frente e o lettering Corinthians, nas costas. O vendedor informa gola redonda e algodão. Compare as medidas do anúncio com uma camiseta sua para escolher como quer o caimento.",
+      "description_source": "Texto original da Shop Fiel, com base no anúncio exato.",
+      "highlights": [
+        "Modelagem oversized, gola redonda e tecido 100% algodão, conforme o anúncio.",
+        "Visual preto com escudo na frente e lettering Corinthians nas costas.",
+        "Consulte medidas e disponibilidade da variante no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 33.43,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "live_price": false,
+        "source": "Preço exibido no anúncio indicado na Shopee na data da conferência, sem frete nem cupom. Consulte o valor final.",
+        "source_url": "https://s.shopee.com.br/3LTNXZZEPK",
+        "type": "versão preta"
+      }
+    },
+    {
+      "id": "SHP-035",
+      "marketplace": "shopee",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://s.shopee.com.br/1gL9YauoPa",
+      "seller_shop_id": "1691965726",
+      "seller_product_id": "58217991195",
+      "product_name": "Cropped oversized Corinthians feminino preto em algodão",
+      "product_image": "https://down-br.img.susercontent.com/file/br-11134207-820lb-mt0css43w1s561@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/br-11134207-820lb-mt0css43w1s561@resize_w450_nl.webp"
+      ],
+      "image_alt": "Cropped oversized preto do Corinthians com escudo no peito e estampa nas costas",
+      "image_source_note": "Foto do anúncio exato 1691965726/58217991195 via CDN da Shopee.",
+      "photo_added_on": "2026-12-22",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-22",
+      "listing_title_verified_at": "2026-12-22",
+      "description": "Para combinar com calça ou saia de cintura alta, este cropped preto reúne corte curto e caimento amplo. A peça tem gola redonda, escudo no peito e estampa nas costas. O vendedor informa tecido 100% algodão.",
+      "description_source": "Texto original da Shop Fiel, com base no anúncio exato.",
+      "highlights": [
+        "Cropped feminino de gola redonda e modelagem oversized.",
+        "Versão preta com escudo no peito e estampa nas costas.",
+        "Confira comprimento, largura e variante no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 29,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "live_price": false,
+        "source": "Preço exibido no anúncio indicado na Shopee na data da conferência, sem frete nem cupom. Consulte o valor final.",
+        "source_url": "https://s.shopee.com.br/1gL9YauoPa",
+        "type": "versão preta"
+      }
     }
   ],
-  "identified_count": 31,
+  "identified_count": 35,
   "total_received_links": 25,
   "correction_note": "O responsável confirmou em 15/10/2026 a correspondência entre todos os 25 produtos e os 25 links encurtados de afiliado da listagem mais recente. Os botões de compra leem diretamente a URL curta original em links[].url. A atribuição de comissão depende da Shopee e não foi verificada no painel de afiliados.",
   "owner_confirmed_product_links_count": 25,

@@ -22,6 +22,10 @@ const collections={
 };
 
 const listingPhotoById=Object.freeze({
+ "SHP-032":"https://down-br.img.susercontent.com/file/sg-11134201-8259q-ms8xwmxg696ue9@resize_w450_nl.webp",
+ "SHP-033":"https://down-br.img.susercontent.com/file/br-11134207-7r98o-m3c5zha2eti306@resize_w450_nl.webp",
+ "SHP-034":"https://down-br.img.susercontent.com/file/sg-11134201-825au-mvkelmbnw45hcc@resize_w450_nl.webp",
+ "SHP-035":"https://down-br.img.susercontent.com/file/br-11134207-820lb-mt0css43w1s561@resize_w450_nl.webp",
  "ML-022":"https://http2.mlstatic.com/D_Q_NP_2X_877454-MLA123361425263_122026-V.webp",
  "ML-023":"https://http2.mlstatic.com/D_Q_NP_2X_911960-MLB119454162081_102026-V-agasalho-infantil-blusa-corinthians-conjunto-juvenil-e-calca.webp",
  "ML-024":"https://http2.mlstatic.com/D_Q_NP_2X_625888-MLB111906025176_062026-V.webp",
