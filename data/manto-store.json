@@ -1,0 +1,234 @@
+{
+  "project": "Shop Fiel",
+  "marketplace": "manto_store",
+  "affiliate": false,
+  "total": 7,
+  "links": [
+    {
+      "id": "MST-001",
+      "marketplace": "manto_store",
+      "seller": "Manto Store",
+      "url": "https://mantostore.net/produtos/camisa-corinthians-ii-26-27-versao-torcedor/",
+      "status": "identified",
+      "affiliate": false,
+      "availability": "not_verified",
+      "product_name": "Camisa Corinthians II 26/27 — versão torcedor (réplica)",
+      "description": "A base preta e os filetes claros retomam o desenho do segundo uniforme 2026/27. Veja o contraste na gola e nas mangas na foto da peça, e compare as medidas com uma camisa sua. A personalização, quando selecionada, tem preço separado. A Manto Store anuncia esta peça como réplica.",
+      "meta": "Veja os detalhes de Camisa Corinthians II 26/27 - Versão Torcedor na versão réplica anunciada pela Manto Store. Confira o modelo e as medidas antes de escolher.",
+      "category_id": "camisas-atuais",
+      "images": [
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-ii-foto-505d862358e877436317958041357931-1024-1024.webp",
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-ii-capa-8105c677d32d19076717958041334510-1024-1024.webp"
+      ],
+      "image_alt": "camisa preta com listras claras do Corinthians II 26/27, vista frontal",
+      "sizes_observed": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXL"
+      ],
+      "price_snapshot": {
+        "amount_brl": 199.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "source_url": "https://mantostore.net/produtos/camisa-corinthians-ii-26-27-versao-torcedor/",
+        "live_price": false,
+        "type": "sem personalização",
+        "personalized_brl": 249.9
+      },
+      "authorization_note": "O responsável declarou em 22/12/2026 ter comprovação de autorização do fornecedor para comercialização. A documentação não foi verificada independentemente; a peça não é apresentada como original ou oficial."
+    },
+    {
+      "id": "MST-002",
+      "marketplace": "manto_store",
+      "seller": "Manto Store",
+      "url": "https://mantostore.net/produtos/camisa-corinthians-retro-batavo-preta/",
+      "status": "identified",
+      "affiliate": false,
+      "availability": "not_verified",
+      "product_name": "Camisa Corinthians Retrô Batavo 2000 Preta (réplica)",
+      "description": "A frente preta, os recortes claros e o Batavo azul reúnem referências ao uniforme do início dos anos 2000. Repare no escudo central e compare gola e largura da peça na foto do fornecedor. A Manto Store anuncia esta peça como réplica.",
+      "meta": "Veja os detalhes de Camisa Corinthians Retrô Batavo 2000 Preta na versão réplica anunciada pela Manto Store. Confira o modelo e as medidas antes de escolher.",
+      "category_id": "historicas",
+      "images": [
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-batavo-preta-foto-556060860c541c67de17958132164031-1024-1024.webp",
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-batavo-preta-capa-1ce2fc1e99971bd8ba17958132139528-1024-1024.webp"
+      ],
+      "image_alt": "camisa retrô do Corinthians preta com patrocínio Batavo, vista frontal",
+      "sizes_observed": [
+        "M",
+        "G",
+        "GG"
+      ],
+      "price_snapshot": {
+        "amount_brl": 289.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "source_url": "https://mantostore.net/produtos/camisa-corinthians-retro-batavo-preta/",
+        "live_price": false,
+        "type": "sem personalização"
+      },
+      "authorization_note": "O responsável declarou em 22/12/2026 ter comprovação de autorização do fornecedor para comercialização. A documentação não foi verificada independentemente; a peça não é apresentada como original ou oficial."
+    },
+    {
+      "id": "MST-003",
+      "marketplace": "manto_store",
+      "seller": "Manto Store",
+      "url": "https://mantostore.net/produtos/camisa-corinthians-retro-neo-quimica-branca/",
+      "status": "identified",
+      "affiliate": false,
+      "availability": "not_verified",
+      "product_name": "Camisa Corinthians Retrô Neo Química Branca (réplica)",
+      "description": "A estampa Neo Química Genéricos em contraste com o branco remete ao começo dos anos 2010. A foto frontal ajuda a conferir o escudo, o patrocínio e o pequeno detalhe amarelo antes de escolher. A Manto Store anuncia esta peça como réplica.",
+      "meta": "Veja os detalhes de Camisa Corinthians Retrô Neo Química Branca na versão réplica anunciada pela Manto Store. Confira o modelo e as medidas antes de escolher.",
+      "category_id": "historicas",
+      "images": [
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-neo-quimica-branca-foto-77fc3a3516d80922ce17958156151619-1024-1024.webp",
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-neo-quimica-branca-capa-f20ccabc008a0fd17b17958156128274-1024-1024.webp"
+      ],
+      "image_alt": "camisa retrô do Corinthians Neo Química branca com patrocínio preto, vista frontal",
+      "sizes_observed": [
+        "P",
+        "M",
+        "G",
+        "GG",
+        "XXL"
+      ],
+      "price_snapshot": {
+        "amount_brl": 289.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "source_url": "https://mantostore.net/produtos/camisa-corinthians-retro-neo-quimica-branca/",
+        "live_price": false,
+        "type": "sem personalização"
+      },
+      "authorization_note": "O responsável declarou em 22/12/2026 ter comprovação de autorização do fornecedor para comercialização. A documentação não foi verificada independentemente; a peça não é apresentada como original ou oficial."
+    },
+    {
+      "id": "MST-004",
+      "marketplace": "manto_store",
+      "seller": "Manto Store",
+      "url": "https://mantostore.net/produtos/camisa-corinthians-retro-ronaldo/",
+      "status": "identified",
+      "affiliate": false,
+      "availability": "not_verified",
+      "product_name": "Camisa Corinthians Retrô 2011 Branca Ronaldo 9 (réplica)",
+      "description": "O ponto de destaque desta versão branca está nas costas: nome Ronaldo e número 9. Veja a foto traseira e confira se é esse acabamento que você procura para a coleção. A Manto Store anuncia esta peça como réplica.",
+      "meta": "Veja os detalhes de Camisa Corinthians Retrô 2011 Branca Ronaldo 9 na versão réplica anunciada pela Manto Store. Confira o modelo e as medidas antes de escolher.",
+      "category_id": "historicas",
+      "images": [
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-ronaldo-foto-8bf35ecf81c172e1b117958133454746-1024-1024.webp",
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-ronaldo-capa-fa58cbffdf188a77ab17958133431829-1024-1024.webp"
+      ],
+      "image_alt": "camisa retrô do Corinthians branca com Ronaldo 9 nas costas, vista traseira",
+      "sizes_observed": [
+        "P",
+        "M"
+      ],
+      "price_snapshot": {
+        "amount_brl": 289.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "source_url": "https://mantostore.net/produtos/camisa-corinthians-retro-ronaldo/",
+        "live_price": false,
+        "type": "sem personalização"
+      },
+      "authorization_note": "O responsável declarou em 22/12/2026 ter comprovação de autorização do fornecedor para comercialização. A documentação não foi verificada independentemente; a peça não é apresentada como original ou oficial."
+    },
+    {
+      "id": "MST-005",
+      "marketplace": "manto_store",
+      "seller": "Manto Store",
+      "url": "https://mantostore.net/produtos/camisa-corinthians-retro-sao-jorge/",
+      "status": "identified",
+      "affiliate": false,
+      "availability": "not_verified",
+      "product_name": "Camisa Corinthians III Retrô São Jorge 2011 (réplica)",
+      "description": "A base vermelha e a ilustração escura de São Jorge dão a esta releitura de 2011 um visual diferente dos mantos alvinegros. Confira a arte e o patrocínio frontal na foto da peça. A Manto Store anuncia esta peça como réplica.",
+      "meta": "Veja os detalhes de Camisa Corinthians III Retrô São Jorge 2011 na versão réplica anunciada pela Manto Store. Confira o modelo e as medidas antes de escolher.",
+      "category_id": "historicas",
+      "images": [
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-sao-jorge-foto-1462a97090413cd1e917958132581454-1024-1024.webp",
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-sao-jorge-capa-c4861aee3683c3ec4517958132561422-1024-1024.webp"
+      ],
+      "image_alt": "camisa retrô do Corinthians vermelha São Jorge 2011, vista frontal",
+      "sizes_observed": [
+        "M",
+        "G",
+        "GG",
+        "XXL"
+      ],
+      "price_snapshot": {
+        "amount_brl": 289.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "source_url": "https://mantostore.net/produtos/camisa-corinthians-retro-sao-jorge/",
+        "live_price": false,
+        "type": "sem personalização"
+      },
+      "authorization_note": "O responsável declarou em 22/12/2026 ter comprovação de autorização do fornecedor para comercialização. A documentação não foi verificada independentemente; a peça não é apresentada como original ou oficial."
+    },
+    {
+      "id": "MST-006",
+      "marketplace": "manto_store",
+      "seller": "Manto Store",
+      "url": "https://mantostore.net/produtos/camisa-corinthians-retro-suvinil-branca/",
+      "status": "identified",
+      "affiliate": false,
+      "availability": "not_verified",
+      "product_name": "Camisa Corinthians Retrô Suvinil Branca (réplica)",
+      "description": "A base branca e a gola polo preta dão destaque ao escudo e à estampa Suvinil. É a versão de fundo branco, distinta da Suvinil com faixas largas. Compare gola, mangas e medidas antes de escolher. A Manto Store anuncia esta peça como réplica.",
+      "meta": "Veja os detalhes de Camisa Corinthians Retrô Suvinil Branca na versão réplica anunciada pela Manto Store. Confira o modelo e as medidas antes de escolher.",
+      "category_id": "historicas",
+      "images": [
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-suvinil-branca-foto-d846505431df4736d317958155711459-1024-1024.webp",
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-suvinil-branca-capa-18655817a0dcdf031717958155686769-1024-1024.webp"
+      ],
+      "image_alt": "camisa retrô do Corinthians Suvinil branca com gola polo preta, vista frontal",
+      "sizes_observed": [
+        "P",
+        "G"
+      ],
+      "price_snapshot": {
+        "amount_brl": 289.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "source_url": "https://mantostore.net/produtos/camisa-corinthians-retro-suvinil-branca/",
+        "live_price": false,
+        "type": "sem personalização"
+      },
+      "authorization_note": "O responsável declarou em 22/12/2026 ter comprovação de autorização do fornecedor para comercialização. A documentação não foi verificada independentemente; a peça não é apresentada como original ou oficial."
+    },
+    {
+      "id": "MST-007",
+      "marketplace": "manto_store",
+      "seller": "Manto Store",
+      "url": "https://mantostore.net/produtos/camisa-corinthians-retro-suvinil/",
+      "status": "identified",
+      "affiliate": false,
+      "availability": "not_verified",
+      "product_name": "Camisa Corinthians Retrô Suvinil Listrada (réplica)",
+      "description": "As faixas brancas largas sobre o fundo preto enquadram a estampa Tintas Suvinil. A gola branca distingue a peça da versão de base branca e gola preta. Confira a frente e as medidas no anúncio. A Manto Store anuncia esta peça como réplica.",
+      "meta": "Veja os detalhes de Camisa Corinthians Retrô Suvinil Listrada na versão réplica anunciada pela Manto Store. Confira o modelo e as medidas antes de escolher.",
+      "category_id": "historicas",
+      "images": [
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-suvinil-foto-b47edaa6b2469cdca417958131571872-1024-1024.webp",
+        "https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-suvinil-capa-32a8c516d27701157b17958131546723-1024-1024.webp"
+      ],
+      "image_alt": "camisa retrô do Corinthians listrada com patrocínio Suvinil, vista frontal",
+      "sizes_observed": [
+        "P"
+      ],
+      "price_snapshot": {
+        "amount_brl": 289.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-22",
+        "source_url": "https://mantostore.net/produtos/camisa-corinthians-retro-suvinil/",
+        "live_price": false,
+        "type": "sem personalização"
+      },
+      "authorization_note": "O responsável declarou em 22/12/2026 ter comprovação de autorização do fornecedor para comercialização. A documentação não foi verificada independentemente; a peça não é apresentada como original ou oficial."
+    }
+  ]
+}

@@ -11,7 +11,8 @@ const make = (tag,klass,value) => {
 const affiliateUrl = url => typeof url==="string"&&/^https:\/\/(?:s\.shopee\.com\.br\/[A-Za-z0-9]+(?:\?share_channel_code=1)?|meli\.la\/[A-Za-z0-9]+)$/.test(url);
 const money = n => Number(n).toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const searchTerm = text => String(text||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-const isIdentified = product => product&&product.status==="identified"&&product.product_name&&affiliateUrl(product.url);
+const isMantoProduct = product => product?.marketplace==="manto_store" && /^MST-\d{3}$/.test(product.id) && product.seller==="Manto Store" && product.affiliate===false && typeof product.url==="string" && /^https:\/\/mantostore\.net\/produtos\/[a-z0-9]+(?:-[a-z0-9]+)*\/$/.test(product.url);
+const isIdentified = product => product&&product.status==="identified"&&product.product_name&&(isMantoProduct(product)||affiliateUrl(product.url));
 const unavailable = product => product.availability==="out_of_stock";
 const state={items:[],category:"casuais",query:"",sort:"featured",loaded:false};
 const collections={
@@ -22,6 +23,13 @@ const collections={
 };
 
 const listingPhotoById=Object.freeze({
+ "MST-001":"https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-ii-foto-505d862358e877436317958041357931-1024-1024.webp",
+ "MST-002":"https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-batavo-preta-foto-556060860c541c67de17958132164031-1024-1024.webp",
+ "MST-003":"https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-neo-quimica-branca-foto-77fc3a3516d80922ce17958156151619-1024-1024.webp",
+ "MST-004":"https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-ronaldo-foto-8bf35ecf81c172e1b117958133454746-1024-1024.webp",
+ "MST-005":"https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-sao-jorge-foto-1462a97090413cd1e917958132581454-1024-1024.webp",
+ "MST-006":"https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-suvinil-branca-foto-d846505431df4736d317958155711459-1024-1024.webp",
+ "MST-007":"https://dcdn-us.mitiendanube.com/stores/003/035/067/products/corinthians-retro-suvinil-foto-b47edaa6b2469cdca417958131571872-1024-1024.webp",
  "ML-028":"https://http2.mlstatic.com/D_Q_NP_2X_854253-MLB110037494672_042026-V.webp",
  "ML-029":"https://http2.mlstatic.com/D_Q_NP_2X_879407-MLB111906025096_062026-V.webp",
  "ML-030":"https://http2.mlstatic.com/D_Q_NP_2X_661531-MLB115136263025_072026-V.webp",
@@ -131,13 +139,13 @@ function snapshotDetails(product){
  const wrap=make("div","shop-snapshot");
  wrap.append(make("strong","shop-snapshot-amount",money(amount)+(snapshot.range_max_brl!==undefined?" a "+money(snapshot.range_max_brl):"")));
  const observed=snapshot.observed_on.split("-").reverse().join("/");
- const market=snapshot.currency==="BRL"&&product.marketplace==="mercado_livre"?" · Mercado Livre":snapshot.currency==="BRL"&&product.marketplace==="shopee"?" · Shopee":"";
+ const market=isMantoProduct(product)?" · Manto Store":snapshot.currency==="BRL"&&product.marketplace==="mercado_livre"?" · Mercado Livre":snapshot.currency==="BRL"&&product.marketplace==="shopee"?" · Shopee":"";
  const description=make("span","shop-snapshot-label","Preço de referência • "+observed+market);
  if(qualifier)description.textContent+=" · "+qualifier;
  wrap.append(description);
  return wrap;
 }
-const reviewedProductRoutes=Object.freeze({"ML-001":"produtos/miniatura-neo-quimica-arena-23-cm-sem-led-ml-001.html","ML-002":"produtos/camisa-corinthians-iii-2026-27-azul-com-gola-polo-ml-002.html","ML-006":"produtos/cropped-feminino-corinthians-rosa-e-branco-com-gola-polo-ml-006.html","ML-010":"produtos/camisa-corinthians-retro-preta-topper-pepsi-masculina-ml-010.html","ML-012":"produtos/camisa-corinthians-baby-look-feminina-branca-dry-com-recortes-ml-012.html","ML-016":"produtos/camiseta-corinthians-x-sabotage-oversized-preta-100-algodao-ml-016.html","ML-008":"produtos/camisa-corinthians-branca-e-preta-com-escudo-central-ml-008.html","ML-009":"produtos/camisa-corinthians-retro-pepsi-cola-branca-masculina-90-anos-ml-009.html","ML-013":"produtos/camisa-corinthians-ii-2026-27-preta-com-listras-brancas-ml-013.html","ML-014":"produtos/bone-corinthians-supercap-preto-aba-curva-ml-014.html","ML-018":"produtos/bola-de-futebol-corinthians-campo-society-preta-ml-018.html","SHP-003":"produtos/camisa-retro-corinthians-democracia-1982-masculina-shp-003.html"});
+const reviewedProductRoutes=Object.freeze({"MST-001":"produtos/camisa-corinthians-ii-26-27-versao-torcedor-replica-mst-001.html","MST-002":"produtos/camisa-corinthians-retro-batavo-preta-replica-mst-002.html","MST-003":"produtos/camisa-corinthians-retro-neo-quimica-branca-replica-mst-003.html","MST-004":"produtos/camisa-corinthians-retro-ronaldo-replica-mst-004.html","MST-005":"produtos/camisa-corinthians-retro-sao-jorge-replica-mst-005.html","MST-006":"produtos/camisa-corinthians-retro-suvinil-branca-replica-mst-006.html","MST-007":"produtos/camisa-corinthians-retro-suvinil-replica-mst-007.html","ML-001":"produtos/miniatura-neo-quimica-arena-23-cm-sem-led-ml-001.html","ML-002":"produtos/camisa-corinthians-iii-2026-27-azul-com-gola-polo-ml-002.html","ML-006":"produtos/cropped-feminino-corinthians-rosa-e-branco-com-gola-polo-ml-006.html","ML-010":"produtos/camisa-corinthians-retro-preta-topper-pepsi-masculina-ml-010.html","ML-012":"produtos/camisa-corinthians-baby-look-feminina-branca-dry-com-recortes-ml-012.html","ML-016":"produtos/camiseta-corinthians-x-sabotage-oversized-preta-100-algodao-ml-016.html","ML-008":"produtos/camisa-corinthians-branca-e-preta-com-escudo-central-ml-008.html","ML-009":"produtos/camisa-corinthians-retro-pepsi-cola-branca-masculina-90-anos-ml-009.html","ML-013":"produtos/camisa-corinthians-ii-2026-27-preta-com-listras-brancas-ml-013.html","ML-014":"produtos/bone-corinthians-supercap-preto-aba-curva-ml-014.html","ML-018":"produtos/bola-de-futebol-corinthians-campo-society-preta-ml-018.html","SHP-003":"produtos/camisa-retro-corinthians-democracia-1982-masculina-shp-003.html"});
 function productHref(product){if(Object.hasOwn(reviewedProductRoutes,product.id))return './'+reviewedProductRoutes[product.id];return './produtos/'+product.product_name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'-'+product.id.toLowerCase()+'.html';}
 
 function actualProductCard(product){
@@ -148,7 +156,7 @@ function actualProductCard(product){
  card.setAttribute("aria-label","Ver detalhes de "+product.product_name);
  const media=make("div","shop-card-media");
  media.append(productVisual(product,false));
- media.append(make("span","shop-card-badge",out?"ESGOTADO NA CAPTURA":product.availability==="pending_new_link"?"LINK EM ATUALIZAÇÃO":product.marketplace==="mercado_livre"?"MERCADO LIVRE":"SHOPEE"));
+ media.append(make("span","shop-card-badge",out?"ESGOTADO NA CAPTURA":product.availability==="pending_new_link"?"LINK EM ATUALIZAÇÃO":isMantoProduct(product)?"MANTO STORE":product.marketplace==="mercado_livre"?"MERCADO LIVRE":"SHOPEE"));
  const body=make("div","shop-card-body");
  body.append(make("span","shop-card-eyebrow",product.id+" · "+(collections[product.category_id]?.title||"SHOP FIEL")));
  body.append(make("h3","shop-card-title",product.product_name));
@@ -213,8 +221,8 @@ function selectCollection(category){
  heading.replaceChildren(document.createTextNode(selected.title+" "),make("span","",selected.accent));
  $("#collection-description").textContent=selected.description;
  $("#catalog-disclaimer").textContent=category==="camisas-atuais"?
- "Camisas com anúncios identificados na Shopee. Não representam necessariamente uniformes oficiais Nike 2026/27. Valores de referência; confirme preço, estoque, tamanho e procedência na Shopee.":
- "Valores de referência datados nas fichas, sujeitos a mudanças. O vendedor confirma preço, disponibilidade, tamanhos e autenticidade. Compra feita no marketplace indicado.";
+ "Camisas de vendedores identificados, incluindo réplicas descritas como tais. Preços de referência: confira o valor final, tamanho, estoque e procedência no anúncio.":
+ "Valores de referência datados. Confira preço, disponibilidade, tamanhos e procedência no destino indicado. A Manto Store é identificada e seus links não geram comissão de afiliado.";
  $$("[data-category-target]").forEach(a=>{
    const active=a.dataset.categoryTarget===category;
    a.classList.toggle("is-selected",active);
@@ -243,7 +251,7 @@ $("#year").textContent=new Date().getFullYear();
 
 async function init(){
  try{
-   const payloads=await Promise.all(["./data/shopee-links-pendentes.json","./data/mercado-livre-links-pendentes.json"].map(async path=>{const response=await fetch(path,{cache:"no-store"});if(!response.ok)throw Error("Não foi possível carregar o catálogo.");return response.json();}));
+   const payloads=await Promise.all(["./data/shopee-links-pendentes.json","./data/mercado-livre-links-pendentes.json","./data/manto-store.json"].map(async path=>{try{const response=await fetch(path,{cache:"no-store"});if(!response.ok)throw Error("Não foi possível carregar o catálogo.");const payload=await response.json();if(path.endsWith("/manto-store.json"))return {links:Array.isArray(payload.links)?payload.links.filter(isMantoProduct):[]};return payload;}catch(error){if(path.endsWith("/manto-store.json"))return {links:[]};throw error;}}));
    state.items=payloads.flatMap(catalog=>catalog.links||[]).filter(p=>isIdentified(p)&&!unavailable(p)&&p.hide_from_storefront!==true&&validPriceSnapshot(p));
    state.loaded=true;
    updateCategoryCounts();
