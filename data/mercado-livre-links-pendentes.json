@@ -902,10 +902,12 @@
           "marketplace": "shopee",
           "url": "https://s.shopee.com.br/1Cu3yQ9Dl",
           "affiliate_link_verified": false,
-          "availability": "not_verified",
+          "availability": "pending_new_link",
           "offer_checked_on": "2026-12-21",
           "listing_id": "337992886.58214309855",
-          "reviewed_listing_variation": "239446508918"
+          "reviewed_listing_variation": "239446508918",
+          "availability_checked_on": "2026-12-23",
+          "availability_note": "Oferta Shopee temporariamente indisponível em 23/12/2026; o anúncio principal do Mercado Livre permanece ativo."
         }
       ],
       "reviewed_listing_catalog_id": "MLBU3492334213",

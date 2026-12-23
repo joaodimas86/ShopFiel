@@ -545,9 +545,9 @@
       "price_snapshot": {
         "amount_brl": 79.95,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
         "source_url": "https://s.shopee.com.br/9pezWpxeL1"
       },
       "rating_snapshot": {
@@ -657,11 +657,11 @@
       "seller_shop_id": "1848758302",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 19.04,
+        "amount_brl": 18.04,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
         "source_url": "https://s.shopee.com.br/6AlhAGpUtX"
       },
       "rating_snapshot": {
@@ -712,13 +712,11 @@
       "seller_shop_id": "563968623",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 45,
-        "range_max_brl": 85,
+        "amount_brl": 80.75,
         "currency": "BRL",
-        "type": "faixa conforme a variação",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
         "source_url": "https://s.shopee.com.br/4VdTBGGYnQ"
       },
       "rating_snapshot": {
@@ -1024,7 +1022,7 @@
         "sales_count_at_least": 102,
         "observed_on": "2026-10-15"
       },
-      "availability": "available",
+      "availability": "pending_new_link",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -1045,7 +1043,9 @@
       ],
       "photo_added_on": "2026-10-16",
       "image_source_note": "Três imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP na resolução original de 800 × 800 pixels. Capa com os seis copos e a embalagem; galeria com o conjunto e a caixa.",
-      "availability_checked_on": "2026-12-11"
+      "availability_checked_on": "2026-12-23",
+      "hide_from_storefront": true,
+      "availability_note": "Oferta temporariamente indisponível em 23/12/2026; validar o link antes de reativar. Preço de referência anterior preservado."
     },
     {
       "id": "SHP-020",
@@ -1410,10 +1410,9 @@
       "price_snapshot": {
         "amount_brl": 49.7,
         "currency": "BRL",
-        "type": "Escudo Corinthians, base preta",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
         "source_url": "https://s.shopee.com.br/30qVjFtJ2y"
       }
     },
@@ -1449,11 +1448,10 @@
       "price_snapshot": {
         "amount_brl": 64.98,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
-        "source_url": "https://s.shopee.com.br/5VXqiDEdXL",
-        "type": "preta, 600 ml, sem protetor"
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source_url": "https://s.shopee.com.br/5VXqiDEdXL"
       }
     },
     {
@@ -1486,13 +1484,12 @@
         "Confira a tabela de medidas e as combinações antes de comprar."
       ],
       "price_snapshot": {
-        "amount_brl": 55.9,
+        "amount_brl": 53.66,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
-        "source_url": "https://s.shopee.com.br/AAJgGrCr1b",
-        "type": "kit preto, branco e cinza, tamanho M"
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source_url": "https://s.shopee.com.br/AAJgGrCr1b"
       }
     },
     {
@@ -1525,13 +1522,12 @@
         "Personalização: até 12 letras para o nome. Após o pedido, envie a grafia pelo chat do vendedor."
       ],
       "price_snapshot": {
-        "amount_brl": 99.99,
+        "amount_brl": 95,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
-        "source_url": "https://s.shopee.com.br/6AnXVaymKk",
-        "type": "kit preto, outros meios de pagamento"
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source_url": "https://s.shopee.com.br/6AnXVaymKk"
       }
     },
     {
@@ -1565,13 +1561,12 @@
         "Confirme medidas, material e enchimento com o vendedor."
       ],
       "price_snapshot": {
-        "amount_brl": 47.41,
+        "amount_brl": 46.41,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
-        "source_url": "https://s.shopee.com.br/9AR95Bq9Nc",
-        "type": "sem cupom"
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source_url": "https://s.shopee.com.br/9AR95Bq9Nc"
       }
     },
     {
@@ -1606,11 +1601,10 @@
       "price_snapshot": {
         "amount_brl": 29.99,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
-        "source_url": "https://s.shopee.com.br/5qAh78E0jw",
-        "type": "preta, tamanho M"
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source_url": "https://s.shopee.com.br/5qAh78E0jw"
       }
     },
     {
@@ -1645,11 +1639,10 @@
       "price_snapshot": {
         "amount_brl": 14.99,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço exibido no anúncio indicado na Shopee na data da conferência, sem frete nem cupom. Consulte o valor final.",
-        "source_url": "https://s.shopee.com.br/AAJhg2TExz",
-        "type": "1 unidade; promoção observada"
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source_url": "https://s.shopee.com.br/AAJhg2TExz"
       }
     },
     {
@@ -1668,7 +1661,7 @@
       "image_alt": "Manta personalizada do Corinthians para bebê, com detalhes em preto e branco e acabamento de pompom",
       "image_source_note": "Foto do anúncio exato 538048676/22293578181 via CDN da Shopee.",
       "photo_added_on": "2026-12-22",
-      "availability": "not_verified",
+      "availability": "pending_new_link",
       "price_brl": null,
       "verified_at": null,
       "affiliate_link_mapping_status": "confirmed_by_owner",
@@ -1689,7 +1682,10 @@
         "source": "Preço exibido no anúncio indicado na Shopee na data da conferência, sem frete nem cupom. Consulte o valor final.",
         "source_url": "https://s.shopee.com.br/80FD66IkJn",
         "type": "outros meios de pagamento"
-      }
+      },
+      "availability_checked_on": "2026-12-23",
+      "hide_from_storefront": true,
+      "availability_note": "Oferta temporariamente indisponível em 23/12/2026; validar o link antes de reativar. Preço de referência anterior preservado."
     },
     {
       "id": "SHP-034",
@@ -1723,11 +1719,10 @@
       "price_snapshot": {
         "amount_brl": 33.43,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço exibido no anúncio indicado na Shopee na data da conferência, sem frete nem cupom. Consulte o valor final.",
-        "source_url": "https://s.shopee.com.br/3LTNXZZEPK",
-        "type": "versão preta"
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source_url": "https://s.shopee.com.br/3LTNXZZEPK"
       }
     },
     {
@@ -1762,11 +1757,10 @@
       "price_snapshot": {
         "amount_brl": 29,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço exibido no anúncio indicado na Shopee na data da conferência, sem frete nem cupom. Consulte o valor final.",
-        "source_url": "https://s.shopee.com.br/1gL9YauoPa",
-        "type": "versão preta"
+        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source_url": "https://s.shopee.com.br/1gL9YauoPa"
       }
     }
   ],
