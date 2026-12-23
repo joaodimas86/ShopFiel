@@ -285,10 +285,10 @@
         "Consulte medidas, numeração disponível, cuidados de conservação e condições atuais da oferta no Mercado Livre. As tonalidades podem variar conforme a tela."
       ],
       "price_snapshot": {
-        "amount_brl": 138.95,
-        "observed_on": "2026-12-22",
+        "amount_brl": 116.75,
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
+        "source": "Preço de referência exibido no cartão do anúncio em 23/12/2026, sem o desconto por Pix. Preço final, frete e disponibilidade devem ser conferidos no Mercado Livre.",
         "currency": "BRL",
         "source_url": "https://meli.la/19bLvkK"
       },
