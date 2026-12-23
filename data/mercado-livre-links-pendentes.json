@@ -4,7 +4,7 @@
   "marketplace": "mercado_livre",
   "affiliate_status": "not_approved",
   "note": "Links compartilhados pelo responsável, não comprovadamente comissionados. Nome/foto/preço/produto não identificados. Não apresentar como links de afiliados elegíveis até aprovação e validação.",
-  "total": 31,
+  "total": 33,
   "links": [
     {
       "id": "ML-001",
@@ -1390,7 +1390,85 @@
         "source_url": "https://meli.la/2JDUpJf",
         "type": "preta"
       }
+    },
+    {
+      "id": "ML-032",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://meli.la/1EXK5fT",
+      "listing_id": "MLB3949499155",
+      "listing_catalog_id": "MLB45401453",
+      "product_name": "Carteira de couro Corinthians 1982 caramelo com proteção RFID",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_915394-MLA99919084247_112025-V.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_915394-MLA99919084247_112025-V.webp"
+      ],
+      "image_alt": "Carteira caramelo do Corinthians, modelo 1982, na foto da Mariart",
+      "image_source_note": "Foto do anúncio exato MLB3949499155/MLB45401453 via CDN do Mercado Livre.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-23",
+      "listing_title_verified_at": "2026-12-23",
+      "seller": "Mariart",
+      "description": "Uma carteira de cor caramelo para quem prefere carregar poucos cartões e levar a referência ao Corinthians no dia a dia. A Mariart identifica o modelo como 1982 e descreve proteção RFID. Se você usa notas ou vários cartões, confira a distribuição interna e as medidas antes de escolher.",
+      "description_source": "Texto original da Shop Fiel, com base no cartão do anúncio exato.",
+      "highlights": [
+        "Modelo 1982 caramelo de perfil fino, descrito como couro no anúncio.",
+        "A proteção RFID é informada pelo vendedor; não testamos o desempenho.",
+        "Confira o número de compartimentos e as medidas no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 149.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque do Mercado Livre em 23/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/1EXK5fT"
+      }
+    },
+    {
+      "id": "ML-033",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://meli.la/2G7pU8J",
+      "listing_id": "MLB4771045455",
+      "listing_catalog_id": "MLB72681508",
+      "product_name": "Quebra-cabeça Arena Corinthians 500 peças",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_780033-MLA112816280601_062026-V.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_780033-MLA112816280601_062026-V.webp"
+      ],
+      "image_alt": "Embalagem preta do quebra-cabeça Arena Corinthians de 500 peças com foto do estádio",
+      "image_source_note": "Foto do anúncio exato MLB4771045455/MLB72681508 via CDN do Mercado Livre.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-23",
+      "listing_title_verified_at": "2026-12-23",
+      "seller": "TRP Store",
+      "description": "Uma opção de presente para quem gosta de montar quebra-cabeças ou guarda lembranças da Arena Corinthians. A embalagem preta mostra o estádio, e o anúncio informa 500 peças. Para escolher a mesa de montagem ou planejar uma moldura, confira o tamanho da imagem montada no anúncio.",
+      "description_source": "Texto original da Shop Fiel, com base no cartão do anúncio exato.",
+      "highlights": [
+        "500 peças, conforme o anúncio.",
+        "A embalagem mostra a Arena Corinthians.",
+        "Confira o tamanho da montagem e a indicação da embalagem no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 53.5,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque do Mercado Livre em 23/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/2G7pU8J"
+      }
     }
   ],
-  "identified_count": 29
+  "identified_count": 31
 }
