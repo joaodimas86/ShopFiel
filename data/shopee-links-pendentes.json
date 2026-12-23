@@ -2,7 +2,7 @@
   "project": "Shop Fiel",
   "type": "affiliate_links_inbox",
   "description": "Links encaminhados pelo responsável. Cada link precisa de identificação do produto, conferência de validade e confirmação das regras de comissão antes de ativar no catálogo.",
-  "total": 34,
+  "total": 40,
   "links": [
     {
       "id": "SHP-001",
@@ -1761,6 +1761,232 @@
         "live_price": false,
         "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
         "source_url": "https://s.shopee.com.br/1gL9YauoPa"
+      }
+    },
+    {
+      "id": "SHP-036",
+      "marketplace": "shopee",
+      "source": "Link indicado pelo responsável da Shop Fiel",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://s.shopee.com.br/2qX8evkDoT",
+      "seller_shop_id": "698219490",
+      "seller_product_id": "52251921090",
+      "product_name": "Camiseta Corinthians Zé Maria 1983 off-white",
+      "product_image": "https://down-br.img.susercontent.com/file/sg-11134201-8225m-mhc636ncdiq140@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/sg-11134201-8225m-mhc636ncdiq140@resize_w450_nl.webp"
+      ],
+      "image_alt": "Camiseta off-white com escudo do Corinthians no peito e mancha vermelha impressa",
+      "image_source_note": "Imagem exibida no anúncio 698219490/52251921090 via CDN Shopee.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-23",
+      "listing_title_verified_at": "2026-12-23",
+      "description": "A camiseta off-white homenageia Zé Maria com uma estampa que combina o escudo do Corinthians e uma mancha vermelha. O ano de 1983 faz parte da identificação do modelo no anúncio. Compare a largura e o comprimento na tabela do vendedor.",
+      "description_source": "Texto original Shop Fiel baseado no anúncio e na foto da opção conferida.",
+      "highlights": [
+        "Compare a largura e o comprimento na tabela do vendedor."
+      ],
+      "price_snapshot": {
+        "amount_brl": 215.91,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço observado no anúncio da Shopee em 23/12/2026. Valor final e disponibilidade podem variar.",
+        "source_url": "https://s.shopee.com.br/2qX8evkDoT"
+      }
+    },
+    {
+      "id": "SHP-037",
+      "marketplace": "shopee",
+      "source": "Link indicado pelo responsável da Shop Fiel",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://s.shopee.com.br/6fjrE1d9E4",
+      "seller_shop_id": "365128762",
+      "seller_product_id": "58271690559",
+      "product_name": "Camiseta infantil Corinthians branca com monograma CP",
+      "product_image": "https://down-br.img.susercontent.com/file/br-11134207-820lk-muusatkqizur21@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/br-11134207-820lk-muusatkqizur21@resize_w450_nl.webp"
+      ],
+      "image_alt": "Frente e costas da camiseta infantil branca, com monograma CP no peito e letras Corinthians nas costas",
+      "image_source_note": "Imagem exibida no anúncio 365128762/58271690559 via CDN Shopee.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-23",
+      "listing_title_verified_at": "2026-12-23",
+      "description": "A camiseta infantil branca tem o monograma CP no peito e letras escuras nas costas. A imagem mostra frente e costas de uma única peça. O preço de referência é da opção infantil branca, tamanho 8. O anúncio também lista opções adultas com outro preço.",
+      "description_source": "Texto original Shop Fiel baseado no anúncio e na foto da opção conferida.",
+      "highlights": [
+        "O preço de referência é da opção infantil branca, tamanho 8. O anúncio também lista opções adultas com outro preço."
+      ],
+      "price_snapshot": {
+        "amount_brl": 28.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço observado no anúncio da Shopee em 23/12/2026. Valor final e disponibilidade podem variar.",
+        "source_url": "https://s.shopee.com.br/6fjrE1d9E4",
+        "type": "infantil branca, tamanho 8"
+      }
+    },
+    {
+      "id": "SHP-038",
+      "marketplace": "shopee",
+      "source": "Link indicado pelo responsável da Shop Fiel",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://s.shopee.com.br/30qYrRRCpm",
+      "seller_shop_id": "1858370513",
+      "seller_product_id": "58213353072",
+      "product_name": "Camiseta feminina Corinthians branca slim com escudo",
+      "product_image": "https://down-br.img.susercontent.com/file/sg-11134201-824h6-mq11w8wo8aobbc@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/sg-11134201-824h6-mq11w8wo8aobbc@resize_w450_nl.webp"
+      ],
+      "image_alt": "Camiseta feminina branca com escudo do Corinthians em preto e vermelho na frente",
+      "image_source_note": "Imagem exibida no anúncio 1858370513/58213353072 via CDN Shopee.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-23",
+      "listing_title_verified_at": "2026-12-23",
+      "description": "A camiseta branca de corte anunciado como slim traz o escudo do Corinthians na frente. É uma peça com base clara para combinar com jeans ou bermuda. A referência veio da opção branca M. Confira a tabela de medidas antes de escolher.",
+      "description_source": "Texto original Shop Fiel baseado no anúncio e na foto da opção conferida.",
+      "highlights": [
+        "A referência veio da opção branca M. Confira a tabela de medidas antes de escolher."
+      ],
+      "price_snapshot": {
+        "amount_brl": 29.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço observado no anúncio da Shopee em 23/12/2026. Valor final e disponibilidade podem variar.",
+        "source_url": "https://s.shopee.com.br/30qYrRRCpm",
+        "type": "branca M"
+      }
+    },
+    {
+      "id": "SHP-039",
+      "marketplace": "shopee",
+      "source": "Link indicado pelo responsável da Shop Fiel",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://s.shopee.com.br/4qID33Vd3b",
+      "seller_shop_id": "1802608300",
+      "seller_product_id": "58209880540",
+      "product_name": "Quadro preto com escudo do Corinthians em relevo",
+      "product_image": "https://down-br.img.susercontent.com/file/br-11134207-820lc-mnnhjamh883k1d@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/br-11134207-820lc-mnnhjamh883k1d@resize_w450_nl.webp"
+      ],
+      "image_alt": "Quadro de moldura preta com listras claras e escudo tridimensional preto do Corinthians",
+      "image_source_note": "Imagem exibida no anúncio 1802608300/58209880540 via CDN Shopee.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-23",
+      "listing_title_verified_at": "2026-12-23",
+      "description": "O escudo preto em relevo se destaca entre as listras claras dentro da moldura. O quadro funciona como peça de decoração para parede ou para o cantinho de jogo. Na opção SCCP MOD 1, o anúncio informa quadro de 25 × 34 cm e relevo de 17 × 14,2 × 2,2 cm. Confirme a forma de fixação no anúncio.",
+      "description_source": "Texto original Shop Fiel baseado no anúncio e na foto da opção conferida.",
+      "highlights": [
+        "Na opção SCCP MOD 1, o anúncio informa quadro de 25 × 34 cm e relevo de 17 × 14,2 × 2,2 cm. Confirme a forma de fixação no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 79.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço observado no anúncio da Shopee em 23/12/2026. Valor final e disponibilidade podem variar.",
+        "source_url": "https://s.shopee.com.br/4qID33Vd3b"
+      }
+    },
+    {
+      "id": "SHP-040",
+      "marketplace": "shopee",
+      "source": "Link indicado pelo responsável da Shop Fiel",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://s.shopee.com.br/70Mhd9gCzL",
+      "seller_shop_id": "324269327",
+      "seller_product_id": "58252920534",
+      "product_name": "Camiseta preta Corinthians Trio da Fiel",
+      "product_image": "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mj8eb858u8sia8@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mj8eb858u8sia8@resize_w450_nl.webp"
+      ],
+      "image_alt": "Camiseta preta com três figuras de jogadores em branco estampadas no peito",
+      "image_source_note": "Imagem exibida no anúncio 324269327/58252920534 via CDN Shopee.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-23",
+      "listing_title_verified_at": "2026-12-23",
+      "description": "A camiseta preta Trio da Fiel traz três figuras de jogadores em branco no peito. A estampa faz referência ao Corinthians sem ocupar toda a frente. A referência veio da opção preta M. Compare as medidas no anúncio.",
+      "description_source": "Texto original Shop Fiel baseado no anúncio e na foto da opção conferida.",
+      "highlights": [
+        "A referência veio da opção preta M. Compare as medidas no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 29.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço observado no anúncio da Shopee em 23/12/2026. Valor final e disponibilidade podem variar.",
+        "source_url": "https://s.shopee.com.br/70Mhd9gCzL",
+        "type": "preta M"
+      }
+    },
+    {
+      "id": "SHP-041",
+      "marketplace": "shopee",
+      "source": "Link indicado pelo responsável da Shop Fiel",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://s.shopee.com.br/30qYrscEH4",
+      "seller_shop_id": "444359820",
+      "seller_product_id": "58206118648",
+      "product_name": "Camiseta preta Corinthians DMC Street Pink Edition",
+      "product_image": "https://down-br.img.susercontent.com/file/sg-11134201-82609-mlcrn0ziolc80d@resize_w450_nl.webp",
+      "images": [
+        "https://down-br.img.susercontent.com/file/sg-11134201-82609-mlcrn0ziolc80d@resize_w450_nl.webp"
+      ],
+      "image_alt": "Frente e costas da camiseta preta, com escudo rosa na frente e a palavra Corinthians em rosa nas costas",
+      "image_source_note": "Imagem exibida no anúncio 444359820/58206118648 via CDN Shopee.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-23",
+      "listing_title_verified_at": "2026-12-23",
+      "description": "O visual preto da DMC Street Pink Edition ganha contraste com o escudo rosa na frente e a palavra Corinthians em rosa nas costas. A imagem mostra dois ângulos da mesma camiseta, não um kit. A referência veio da opção preta M. Confira as medidas e a variação no anúncio.",
+      "description_source": "Texto original Shop Fiel baseado no anúncio e na foto da opção conferida.",
+      "highlights": [
+        "A referência veio da opção preta M. Confira as medidas e a variação no anúncio."
+      ],
+      "price_snapshot": {
+        "amount_brl": 35.79,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço observado no anúncio da Shopee em 23/12/2026. Valor final e disponibilidade podem variar.",
+        "source_url": "https://s.shopee.com.br/30qYrscEH4",
+        "type": "preta M"
       }
     }
   ],
