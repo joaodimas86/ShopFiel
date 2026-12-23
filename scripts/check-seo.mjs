@@ -1,3 +1,4 @@
+import {visibleOffers} from './product-snippets.mjs';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import path from 'node:path';
@@ -25,6 +26,7 @@ for(const p of catalogProducts){
  expected.set(canonical,p.id);
 }
 const observed=new Map();
+let snippetCount=0;
 let links=0,images=0;
 for(const url of urls){
  assert.ok(url.startsWith(origin+'/'));
@@ -47,11 +49,20 @@ for(const url of urls){
  for(const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)){
   const data=JSON.parse(m[1]);
   for(const item of Array.isArray(data)?data:[data])if(item['@type']==='Product'){
-   assert.ok(!observed.has(url),file+' tem mais de um Product');assert.equal(item.url,url);assert.ok(item.image.length);assert.ok(!item.offers,'Preço histórico não deve virar oferta atual');
+   assert.ok(!observed.has(url),file+' tem mais de um Product');assert.equal(item.url,url);assert.ok(item.image.length);const wanted=visibleOffers(catalogById.get(expected.get(url)),html);
+   assert.ok(wanted.length,file+" Product sem preço associável");
+   assert.deepEqual([].concat(item.offers),wanted,file+" ofertas divergem dos links/preços visíveis");
+   assert.ok(!item.review&&!item.aggregateRating,file+" não deve inventar avaliações");
+   snippetCount++;
    observed.set(url,item.sku);
   }
  }
  if(file.startsWith('produtos/')){
+  assert.ok(expected.has(url),file+" não é uma ficha do catálogo");
+  const sku=expected.get(url), wanted=visibleOffers(catalogById.get(sku),html);
+  if(wanted.length)assert.equal(observed.get(url),sku,file+" falta Product elegível");
+  else assert.ok(!observed.has(url),file+" Product não elegível");
+  observed.set(url,sku);
   assert.ok(/fetchpriority="high" loading="eager"/.test(html));
   assert.ok(/width="\d+" height="\d+"/.test(html));
   for(const m of html.matchAll(/<a[^>]+href="https:\/\/(?:s\.shopee\.com\.br|meli\.la)[^"]*"[^>]*>/g))assert.ok(m[0].includes('sponsored nofollow'));
@@ -71,7 +82,7 @@ for(const p of aliases){
  assert.ok(!urls.includes(canonicalFor(p)),p.id+' oferta alternativa tem canônica própria no sitemap');
 }
 assert.ok(read('robots.txt').includes(origin+'/sitemap.xml'));
-console.log('OK: '+urls.length+' URLs, '+observed.size+' produtos, '+aliases.length+' ofertas sem ficha própria, '+links+' referências locais e '+images+' elementos de imagem nas fichas.');
+console.log('OK: '+urls.length+' URLs, '+observed.size+' produtos, '+aliases.length+' ofertas sem ficha própria, '+links+' referências locais e '+snippetCount+' fichas com ofertas, '+images+' elementos de imagem nas fichas.');
 
 
 // Check the same image resolver and active predicate the storefront runs, not a second allowlist.
