@@ -4,7 +4,7 @@
   "marketplace": "mercado_livre",
   "affiliate_status": "not_approved",
   "note": "Links compartilhados pelo responsável, não comprovadamente comissionados. Nome/foto/preço/produto não identificados. Não apresentar como links de afiliados elegíveis até aprovação e validação.",
-  "total": 34,
+  "total": 39,
   "links": [
     {
       "id": "ML-001",
@@ -1035,10 +1035,11 @@
       "url": "https://meli.la/2xCVfdU",
       "listing_id": "MLB5669272665",
       "listing_catalog_id": "MLBU6169332655",
-      "product_name": "Camiseta casual masculina Corinthians preta",
+      "product_name": "Camiseta casual masculina Corinthians preta ou bege",
       "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_877454-MLA123361425263_122026-V.webp",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_877454-MLA123361425263_122026-V.webp"
+        "https://http2.mlstatic.com/D_Q_NP_2X_877454-MLA123361425263_122026-V.webp",
+        "https://http2.mlstatic.com/D_Q_NP_2X_792377-MLA123362435737_122026-V-camiseta-masculina-corinthians-manga-curta-casual-estilosa-bege-g.webp"
       ],
       "image_alt": "Camiseta masculina casual preta com escudo branco pequeno e linhas finas no peito",
       "image_source_note": "Imagem exibida no cartão oficial do anúncio MLB5669272665, referenciada pelo endereço original do Mercado Livre.",
@@ -1050,11 +1051,12 @@
       "affiliate_link_mapping_confirmed_at": "2026-12-21",
       "affiliate_link_status": "public_featured_card_matched",
       "listing_title_verified_at": "2026-12-21",
-      "description": "Uma camiseta preta para levar o Timão ao dia a dia sem uma estampa grande. A foto mostra o escudo branco em tamanho discreto e linhas finas no peito. Compare as medidas do vendedor com uma camiseta que já veste bem.",
+      "description": "Camiseta casual do Corinthians com escudo pequeno e linhas finas no peito, nas cores preta ou bege. Veja as fotos e compare as medidas de cada anúncio.",
       "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
       "highlights": [
         "Visual preto com escudo discreto em branco e linhas finas no peito.",
-        "A referência é da opção preta, tamanho GG. Consulte a tabela de medidas e o material no anúncio."
+        "A referência é da opção preta, tamanho GG. Consulte a tabela de medidas e o material no anúncio.",
+        "A opção bege G está em outro anúncio do mesmo desenho."
       ],
       "price_snapshot": {
         "amount_brl": 43.9,
@@ -1064,7 +1066,29 @@
         "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/2xCVfdU",
         "type": "preta, tamanho GG"
-      }
+      },
+      "additional_offers": [
+        {
+          "marketplace": "mercado_livre",
+          "url": "https://meli.la/32CWLxj",
+          "listing_id": "MLB8117980754",
+          "listing_catalog_id": "MLBU6169332635",
+          "variant_label": "Bege, tamanho G",
+          "availability": "not_verified",
+          "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_792377-MLA123362435737_122026-V-camiseta-masculina-corinthians-manga-curta-casual-estilosa-bege-g.webp",
+          "image_alt": "Camiseta casual bege do Corinthians com escudo pequeno e linhas finas no peito",
+          "offer_checked_on": "2026-12-23",
+          "price_snapshot": {
+            "amount_brl": 38.63,
+            "currency": "BRL",
+            "observed_on": "2026-12-23",
+            "live_price": false,
+            "source": "Preço exibido no cartão em destaque do Mercado Livre em 23/12/2026. Preço final e disponibilidade não confirmados.",
+            "source_url": "https://meli.la/32CWLxj",
+            "type": "bege, tamanho G"
+          }
+        }
+      ]
     },
     {
       "id": "ML-023",
@@ -1604,7 +1628,182 @@
       "listing_catalog_id": "MLB22934622",
       "offer_checked_on": "2026-12-23",
       "affiliate_link_status": "public_featured_card_matched"
+    },
+    {
+      "id": "ML-034",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://meli.la/1h8jExH",
+      "listing_id": "MLB5000765475",
+      "listing_catalog_id": "MLBU4585197599",
+      "product_name": "Camiseta oversized Sócrates Democracia Corinthiana off-white",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_890889-MLB115676821041_082026-V-dr-socrates-democracia-corinthiana-camiseta-oversized-230g-off-withe-g.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_890889-MLB115676821041_082026-V-dr-socrates-democracia-corinthiana-camiseta-oversized-230g-off-withe-g.webp"
+      ],
+      "image_alt": "Camisa off-white oversized com retrato de Sócrates levantando o punho, em estampa frontal",
+      "image_source_note": "Imagem do cartão exato MLB5000765475 via CDN do Mercado Livre.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_status": "public_featured_card_matched",
+      "listing_title_verified_at": "2026-12-23",
+      "description": "O retrato de Sócrates com o punho erguido faz referência à Democracia Corinthiana. A estampa aparece na frente desta camiseta off-white de corte anunciado como oversized. Confira a largura e o comprimento antes de escolher. A estampa lembra a Democracia Corinthiana, mas a peça não é uma reprodução de uniforme.",
+      "description_source": "Texto original da Shop Fiel com base no cartão e na imagem.",
+      "highlights": [
+        "Confira a largura e o comprimento antes de escolher. A estampa lembra a Democracia Corinthiana, mas a peça não é uma reprodução de uniforme."
+      ],
+      "price_snapshot": {
+        "amount_brl": 137,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque do Mercado Livre em 23/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/1h8jExH"
+      }
+    },
+    {
+      "id": "ML-035",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://meli.la/2SHMHiE",
+      "listing_id": "MLB-5132717697",
+      "reviewed_listing_variation": "198850497280",
+      "product_name": "Camiseta oversized Poropópó branca com estampa nas costas",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_927035-MLB115305791570_082026-V-camiseta-oversized-masculina-poropopo-street-futebol.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_927035-MLB115305791570_082026-V-camiseta-oversized-masculina-poropopo-street-futebol.webp"
+      ],
+      "image_alt": "Costas da camiseta branca com estampa preta Fiel Poropópó e desenho de arquibancada",
+      "image_source_note": "Imagem do cartão exato MLB-5132717697 via CDN do Mercado Livre.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_status": "public_featured_card_matched",
+      "listing_title_verified_at": "2026-12-23",
+      "description": "A camiseta branca traz a frase Fiel Poropópó e um desenho de arquibancada em preto nas costas. O anúncio descreve a modelagem como oversized. A foto destaca as costas. Veja a frente e compare as medidas na tabela do vendedor.",
+      "description_source": "Texto original da Shop Fiel com base no cartão e na imagem.",
+      "highlights": [
+        "A foto destaca as costas. Veja a frente e compare as medidas na tabela do vendedor."
+      ],
+      "price_snapshot": {
+        "amount_brl": 83.5,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque do Mercado Livre em 23/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/2SHMHiE"
+      }
+    },
+    {
+      "id": "ML-036",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://meli.la/2Pt9pQA",
+      "listing_id": "MLB-4475352451",
+      "reviewed_listing_variation": "197117451251",
+      "product_name": "Camiseta Poropópó cinza com estampa O Som da Arquibancada",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_812844-MLB107254051733_022026-V-camisa-camiseta-masculina-poropopo-futebol-canto-da-torcida.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_812844-MLB107254051733_022026-V-camisa-camiseta-masculina-poropopo-futebol-canto-da-torcida.webp"
+      ],
+      "image_alt": "Camiseta cinza mescla com letras Poró Popó e O Som da Arquibancada na frente",
+      "image_source_note": "Imagem do cartão exato MLB-4475352451 via CDN do Mercado Livre.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_status": "public_featured_card_matched",
+      "listing_title_verified_at": "2026-12-23",
+      "description": "A camiseta cinza mescla leva o canto da torcida para a frente da peça, com uma estampa tipográfica que diz O Som da Arquibancada. É diferente do modelo branco que traz a arte nas costas. Confira a tabela de medidas e veja no anúncio se há outras cores.",
+      "description_source": "Texto original da Shop Fiel com base no cartão e na imagem.",
+      "highlights": [
+        "Confira a tabela de medidas e veja no anúncio se há outras cores."
+      ],
+      "price_snapshot": {
+        "amount_brl": 53.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque do Mercado Livre em 23/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/2Pt9pQA"
+      }
+    },
+    {
+      "id": "ML-037",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "casuais",
+      "url": "https://meli.la/2D89Wxr",
+      "listing_id": "MLB5735628375",
+      "listing_catalog_id": "MLBU6433161074",
+      "product_name": "Camiseta bege unissex Vai Corinthians com estampa frente e costas",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_990247-MLB122282564614_122026-V-camiseta-unissex-corinthians-camisa-time-cores-timao-torcida-bege-gg.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_990247-MLB122282564614_122026-V-camiseta-unissex-corinthians-camisa-time-cores-timao-torcida-bege-gg.webp"
+      ],
+      "image_alt": "Frente e costas da mesma camiseta bege Vai Corinthians, com escudo colorido",
+      "image_source_note": "Imagem do cartão exato MLB5735628375 via CDN do Mercado Livre.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_status": "public_featured_card_matched",
+      "listing_title_verified_at": "2026-12-23",
+      "description": "Na versão bege anunciada como unissex, o Vai Corinthians aparece discreto na frente e em tamanho maior nas costas, com escudo colorido. A foto reúne dois lados da mesma peça, não um kit. A referência vem do cartão da opção bege GG. Compare as medidas com uma camiseta que já usa.",
+      "description_source": "Texto original da Shop Fiel com base no cartão e na imagem.",
+      "highlights": [
+        "A referência vem do cartão da opção bege GG. Compare as medidas com uma camiseta que já usa."
+      ],
+      "price_snapshot": {
+        "amount_brl": 45.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque do Mercado Livre em 23/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/2D89Wxr"
+      }
+    },
+    {
+      "id": "ML-038",
+      "marketplace": "mercado_livre",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://meli.la/2tFtLjU",
+      "listing_id": "MLB7990684346",
+      "listing_catalog_id": "MLBU5911228860",
+      "product_name": "Boné Corinthians x Sabotage Supercap preto com patch",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_820654-MLB119741170308_112026-V-bone-corinthians-x-sabotage-patch-supercap-preto-un.webp",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_820654-MLB119741170308_112026-V-bone-corinthians-x-sabotage-patch-supercap-preto-un.webp"
+      ],
+      "image_alt": "Boné preto de aba curva com patch frontal com retrato e a palavra Sabotage",
+      "image_source_note": "Imagem do cartão exato MLB7990684346 via CDN do Mercado Livre.",
+      "photo_added_on": "2026-12-23",
+      "availability": "not_verified",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_status": "public_featured_card_matched",
+      "listing_title_verified_at": "2026-12-23",
+      "description": "O boné preto de aba curva se distingue pelo patch frontal com retrato e o nome Sabotage. É uma alternativa aos bonés com monograma da vitrine. O anúncio indica tamanho único. Confira a circunferência e o tipo de ajuste com o vendedor.",
+      "description_source": "Texto original da Shop Fiel com base no cartão e na imagem.",
+      "highlights": [
+        "O anúncio indica tamanho único. Confira a circunferência e o tipo de ajuste com o vendedor."
+      ],
+      "price_snapshot": {
+        "amount_brl": 109.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque do Mercado Livre em 23/12/2026. Preço final e disponibilidade não confirmados.",
+        "source_url": "https://meli.la/2tFtLjU"
+      }
     }
   ],
-  "identified_count": 32
+  "identified_count": 37
 }
