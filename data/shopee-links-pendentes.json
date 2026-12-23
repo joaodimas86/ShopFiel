@@ -2,7 +2,7 @@
   "project": "Shop Fiel",
   "type": "affiliate_links_inbox",
   "description": "Links encaminhados pelo responsável. Cada link precisa de identificação do produto, conferência de validade e confirmação das regras de comissão antes de ativar no catálogo.",
-  "total": 35,
+  "total": 34,
   "links": [
     {
       "id": "SHP-001",
@@ -640,80 +640,6 @@
       "photo_added_on": "2026-10-16",
       "image_source_note": "Sete imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP, preservando as dimensões de origem. Capa com costas do moletom preto e mensagem Democracia Corinthiana; detalhes da estampa têm resolução original menor.",
       "availability_checked_on": "2026-12-11"
-    },
-    {
-      "id": "SHP-012",
-      "marketplace": "shopee",
-      "url": "https://s.shopee.com.br/5VXsDJWMcc",
-      "source": "links compartilhados pelo responsável da Shop Fiel",
-      "status": "identified",
-      "product_name": "Taça Corinthians Brasfoot Série Ouro de Vidro 330 ml",
-      "product_image": "https://down-br.img.susercontent.com/file/sg-11134201-8257s-mt7bz0ecxc7d29@resize_w450_nl.webp",
-      "price_brl": null,
-      "verified_at": null,
-      "notes": "Produto identificado pela captura do vendedor. Preço e estoque não são informações em tempo real. Verificar procedência e titularidade de marca antes de chamar de 'oficial'. Preservar SEMPRE o link curto de afiliado na vitrine.",
-      "category_id": "souvenirs",
-      "seller_product_id": "58259955990",
-      "seller_shop_id": "1795472576",
-      "listing_title_verified_at": "2026-12-22",
-      "price_snapshot": {
-        "amount_brl": 56.99,
-        "currency": "BRL",
-        "observed_on": "2026-12-22",
-        "live_price": false,
-        "source": "Preço padrão exibido no anúncio exato da Shopee em 22/12/2026, sem incluir Pix, cupom ou frete.",
-        "source_url": "https://s.shopee.com.br/5VXsDJWMcc"
-      },
-      "availability": "not_verified",
-      "affiliate_link_mapping_status": "confirmed_by_owner",
-      "affiliate_link_mapping_confirmed_at": "2026-12-22",
-      "affiliate_link_mapping_confirmation_source": "Novo link enviado e autorizado pelo responsável; modelo conferido no anúncio exato.",
-      "description": "A taça Windsor Corinthians Série Ouro da Brasfoot é de vidro transparente, com capacidade de 330 ml. O escudo dourado e a borda no mesmo tom destacam a peça na mesa ou na estante. É uma ideia de presente para quem leva o Timão para os encontros de dia de jogo.",
-      "highlights": [
-        "Marca Brasfoot, linha Windsor Série Ouro.",
-        "Vidro transparente e capacidade de 330 ml, conforme o anúncio.",
-        "Escudo do Corinthians e borda dourados nas fotos do anúncio.",
-        "Confira conteúdo, cuidados e condições de entrega com o vendedor."
-      ],
-      "description_source": "Texto editorial original com base no anúncio confirmado e imagens do vendedor.",
-      "images": [
-        "https://down-br.img.susercontent.com/file/sg-11134201-8257s-mt7bz0ecxc7d29@resize_w450_nl.webp"
-      ],
-      "photo_added_on": "2026-12-22",
-      "image_source_note": "Imagens exibidas no anúncio exato 1795472576/58259955990, referenciadas pela CDN original da Shopee.",
-      "affiliate_link_history": [
-        {
-          "url": "https://s.shopee.com.br/2BFYOs5rtz",
-          "seller_shop_id": "401562820",
-          "seller_product_id": "18298189969",
-          "price_snapshot": {
-            "amount_brl": 56.99,
-            "currency": "BRL",
-            "observed_on": "2026-12-21",
-            "live_price": false,
-            "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
-            "source_url": "https://s.shopee.com.br/2BFYOs5rtz"
-          },
-          "availability": "available",
-          "availability_checked_on": "2026-12-11"
-        },
-        {
-          "url": "https://s.shopee.com.br/8Ks24v3AtM",
-          "seller_shop_id": "353790842",
-          "seller_product_id": "20133208735",
-          "price_snapshot": {
-            "amount_brl": 44.9,
-            "currency": "BRL",
-            "observed_on": "2026-12-21",
-            "live_price": false,
-            "source": "Preço padrão exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, cupom ou frete.",
-            "source_url": "https://s.shopee.com.br/8Ks24v3AtM"
-          },
-          "availability": "out_of_stock",
-          "availability_checked_on": "2026-12-22"
-        }
-      ],
-      "image_alt": "Taça Windsor Corinthians Série Ouro de vidro com escudo e borda dourados, ao lado da caixa preta"
     },
     {
       "id": "SHP-013",
@@ -1844,7 +1770,7 @@
       }
     }
   ],
-  "identified_count": 35,
+  "identified_count": 34,
   "total_received_links": 25,
   "correction_note": "O responsável confirmou em 15/10/2026 a correspondência entre todos os 25 produtos e os 25 links encurtados de afiliado da listagem mais recente. Os botões de compra leem diretamente a URL curta original em links[].url. A atribuição de comissão depende da Shopee e não foi verificada no painel de afiliados.",
   "owner_confirmed_product_links_count": 25,

@@ -4,31 +4,31 @@
   "marketplace": "mercado_livre",
   "affiliate_status": "not_approved",
   "note": "Links compartilhados pelo responsável, não comprovadamente comissionados. Nome/foto/preço/produto não identificados. Não apresentar como links de afiliados elegíveis até aprovação e validação.",
-  "total": 33,
+  "total": 34,
   "links": [
     {
       "id": "ML-001",
       "marketplace": "mercado_livre",
-      "url": "https://meli.la/1eqKJsN",
+      "url": "https://meli.la/1qAUYRS",
       "affiliate_link_verified": false,
       "status": "identified",
-      "product_name": "Miniatura Neo Química Arena 23 cm sem LED",
-      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_762861-MLB113884264505_062026-V.webp",
+      "product_name": "Miniatura Neo Química Arena Corinthians com LED",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_979788-MLB112951743823_062026-V-miniatura-estadio-neo-quimica-arena-corinthians-com-led.webp",
       "price_brl": null,
       "verified_at": null,
       "category_id": "souvenirs",
       "availability": "not_verified",
-      "description": "Miniatura de 23 cm da Neo Química Arena, sem iluminação. Uma lembrança do estádio do Corinthians para decorar a estante, a mesa ou um espaço da torcida.",
+      "description": "Miniatura decorativa da Neo Química Arena com LED branco na fachada, conforme a foto do anúncio. Para usar na estante ou no cantinho do Timão, confira as dimensões e a alimentação da luz antes de escolher.",
       "highlights": [
-        "Modelo decorativo de 23 cm; esta versão não inclui iluminação.",
-        "Consulte no anúncio as demais medidas, o material e o conteúdo da embalagem."
+        "Fachada em preto e branco com pontos de luz LED branca mostrados na imagem.",
+        "Confira dimensões, material e forma de alimentação no anúncio."
       ],
-      "description_source": "Texto original baseado no cartão público do anúncio e nas características confirmadas, sem garantia de estoque, preço ou procedência.",
-      "photo_added_on": "2026-12-21",
+      "description_source": "Texto original Shop Fiel com base no cartão exato do anúncio.",
+      "photo_added_on": "2026-12-23",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_762861-MLB113884264505_062026-V.webp"
+        "https://http2.mlstatic.com/D_Q_NP_2X_979788-MLB112951743823_062026-V-miniatura-estadio-neo-quimica-arena-corinthians-com-led.webp"
       ],
-      "image_source_note": "Foto do cartão do anúncio MLB7057733734 no Mercado Livre (vendedor).",
+      "image_source_note": "Imagem exibida no cartão exato MLBU3944345245 via CDN Mercado Livre.",
       "affiliate_link_history": [
         {
           "url": "https://meli.la/1kzhf3G",
@@ -41,21 +41,43 @@
             "live_price": false,
             "source": "Preço informado pelo responsável em 16/10/2026; condições de pagamento não especificadas."
           }
+        },
+        {
+          "url": "https://meli.la/1eqKJsN",
+          "marketplace": "mercado_livre",
+          "listing_id": "MLB7057733734",
+          "price_snapshot": {
+            "amount_brl": 141.55,
+            "currency": "BRL",
+            "observed_on": "2026-12-22",
+            "live_price": false,
+            "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
+            "source_url": "https://meli.la/1eqKJsN",
+            "listing_id": "MLB7057733734"
+          },
+          "product_name": "Miniatura Neo Química Arena 23 cm sem LED",
+          "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_762861-MLB113884264505_062026-V.webp",
+          "availability": "not_verified",
+          "link_replaced_on": "2026-12-23",
+          "link_status": "no_active_card_observed"
         }
       ],
-      "image_alt": "Miniatura do estádio Neo Química Arena, com 23 cm e sem iluminação",
+      "image_alt": "Miniatura da Neo Química Arena em preto e branco com a fachada iluminada por LED branco",
       "affiliate_link_status": "public_featured_card_matched",
-      "offer_checked_on": "2026-12-21",
-      "listing_id": "MLB7057733734",
+      "offer_checked_on": "2026-12-23",
+      "listing_id": "MLB4663896467",
       "price_snapshot": {
-        "amount_brl": 141.55,
+        "amount_brl": 279.9,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
-        "source_url": "https://meli.la/1eqKJsN",
-        "listing_id": "MLB7057733734"
-      }
+        "source": "Preço exibido no cartão em destaque no Mercado Livre em 23/12/2026, sem Pix ou cupom. Estoque e valor final não confirmados.",
+        "source_url": "https://meli.la/1qAUYRS"
+      },
+      "listing_catalog_id": "MLBU3944345245",
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-23",
+      "listing_title_verified_at": "2026-12-23"
     },
     {
       "id": "ML-002",
@@ -1204,24 +1226,24 @@
       "marketplace": "mercado_livre",
       "status": "identified",
       "category_id": "casuais",
-      "url": "https://meli.la/1mFXb6Y",
-      "listing_id": "MLB6511198454",
-      "listing_catalog_id": "MLBU3857394241",
+      "url": "https://meli.la/2c4atok",
+      "listing_id": "MLB4558026723",
+      "listing_catalog_id": "MLBU3867948378",
       "product_name": "Agasalho masculino Corinthians preto e laranja com blusa e calça",
-      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_632541-MLB113914664125_062026-V.webp",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_632541-MLB113914664125_062026-V-conjunto-agasalho-esportivo-masculino-blusa-e-calca-corinthi-preto-laranja-2-m.webp",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_632541-MLB113914664125_062026-V.webp"
+        "https://http2.mlstatic.com/D_Q_NP_2X_632541-MLB113914664125_062026-V-conjunto-agasalho-esportivo-masculino-blusa-e-calca-corinthi-preto-laranja-2-m.webp"
       ],
       "image_alt": "Conjunto masculino Corinthians com blusa e calça pretas com detalhes laranja",
-      "image_source_note": "Imagem exibida no cartão oficial do anúncio MLB6511198454, referenciada pelo endereço original do Mercado Livre.",
-      "photo_added_on": "2026-12-21",
+      "image_source_note": "Imagem exibida no cartão exato MLBU3867948378 via CDN Mercado Livre.",
+      "photo_added_on": "2026-12-23",
       "availability": "not_verified",
       "price_brl": null,
       "verified_at": null,
       "affiliate_link_mapping_status": "confirmed_by_owner",
-      "affiliate_link_mapping_confirmed_at": "2026-12-21",
+      "affiliate_link_mapping_confirmed_at": "2026-12-23",
       "affiliate_link_status": "public_featured_card_matched",
-      "listing_title_verified_at": "2026-12-21",
+      "listing_title_verified_at": "2026-12-23",
       "description": "O agasalho masculino combina blusa e calça em preto com detalhes laranja. É uma opção para montar um visual completo de torcida. Antes de comprar, compare a largura da blusa e o comprimento da calça com peças que já usa.",
       "description_source": "Texto original da Shop Fiel baseado no anúncio confirmado.",
       "highlights": [
@@ -1232,11 +1254,32 @@
       "price_snapshot": {
         "amount_brl": 169.9,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-23",
         "live_price": false,
-        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
-        "source_url": "https://meli.la/1mFXb6Y"
-      }
+        "source": "Preço exibido no cartão em destaque no Mercado Livre em 23/12/2026, sem Pix ou cupom. Estoque e valor final não confirmados.",
+        "source_url": "https://meli.la/2c4atok"
+      },
+      "affiliate_link_history": [
+        {
+          "url": "https://meli.la/1mFXb6Y",
+          "marketplace": "mercado_livre",
+          "listing_id": "MLB6511198454",
+          "listing_catalog_id": "MLBU3857394241",
+          "price_snapshot": {
+            "amount_brl": 169.9,
+            "currency": "BRL",
+            "observed_on": "2026-12-22",
+            "live_price": false,
+            "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
+            "source_url": "https://meli.la/1mFXb6Y"
+          },
+          "product_name": "Agasalho masculino Corinthians preto e laranja com blusa e calça",
+          "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_632541-MLB113914664125_062026-V.webp",
+          "availability": "not_verified",
+          "link_replaced_on": "2026-12-23"
+        }
+      ],
+      "offer_checked_on": "2026-12-23"
     },
     {
       "id": "ML-028",
@@ -1468,7 +1511,98 @@
         "source": "Preço exibido no cartão em destaque do Mercado Livre em 23/12/2026. Preço final e disponibilidade não confirmados.",
         "source_url": "https://meli.la/2G7pU8J"
       }
+    },
+    {
+      "id": "SHP-012",
+      "marketplace": "mercado_livre",
+      "url": "https://meli.la/1ErM6vx",
+      "source": "links compartilhados pelo responsável da Shop Fiel",
+      "status": "identified",
+      "product_name": "Taça Dublin Corinthians Brasfoot Série Ouro 400 ml",
+      "product_image": "https://http2.mlstatic.com/D_Q_NP_2X_655807-MLA100085175531_122025-V.webp",
+      "price_brl": null,
+      "verified_at": null,
+      "category_id": "souvenirs",
+      "listing_title_verified_at": "2026-12-23",
+      "price_snapshot": {
+        "amount_brl": 46.9,
+        "currency": "BRL",
+        "observed_on": "2026-12-23",
+        "live_price": false,
+        "source": "Preço exibido no cartão em destaque no Mercado Livre em 23/12/2026, sem Pix ou cupom. Estoque e valor final não confirmados.",
+        "source_url": "https://meli.la/1ErM6vx"
+      },
+      "availability": "not_verified",
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-23",
+      "affiliate_link_mapping_confirmation_source": "Novo link enviado e autorizado pelo responsável; modelo conferido no anúncio exato.",
+      "description": "A taça Dublin da Brasfoot traz o escudo dourado do Corinthians, pé curto e corpo arredondado. O anúncio identifica a versão de vidro de 400 ml. Pode compor a mesa em dia de jogo ou ser um presente para a torcida.",
+      "highlights": [
+        "Linha Série Ouro, modelo Dublin, da Brasfoot, conforme o anúncio.",
+        "Vidro e capacidade anunciada de 400 ml.",
+        "Veja o conteúdo da embalagem e os cuidados de lavagem no anúncio."
+      ],
+      "description_source": "Texto original Shop Fiel com base no cartão exato do anúncio.",
+      "images": [
+        "https://http2.mlstatic.com/D_Q_NP_2X_655807-MLA100085175531_122025-V.webp"
+      ],
+      "photo_added_on": "2026-12-23",
+      "image_source_note": "Imagem exibida no cartão exato MLB22934622 via CDN Mercado Livre.",
+      "affiliate_link_history": [
+        {
+          "url": "https://s.shopee.com.br/2BFYOs5rtz",
+          "seller_shop_id": "401562820",
+          "seller_product_id": "18298189969",
+          "price_snapshot": {
+            "amount_brl": 56.99,
+            "currency": "BRL",
+            "observed_on": "2026-12-21",
+            "live_price": false,
+            "source": "Preço de referência exibido no anúncio exato em sessão oficial da Shopee em 21/12/2026, sem escolher Pix nem aplicar cupom. Frete e estoque não conferidos.",
+            "source_url": "https://s.shopee.com.br/2BFYOs5rtz"
+          },
+          "availability": "available",
+          "availability_checked_on": "2026-12-11"
+        },
+        {
+          "url": "https://s.shopee.com.br/8Ks24v3AtM",
+          "seller_shop_id": "353790842",
+          "seller_product_id": "20133208735",
+          "price_snapshot": {
+            "amount_brl": 44.9,
+            "currency": "BRL",
+            "observed_on": "2026-12-21",
+            "live_price": false,
+            "source": "Preço padrão exibido no anúncio exato da Shopee em 21/12/2026, sem incluir Pix, cupom ou frete.",
+            "source_url": "https://s.shopee.com.br/8Ks24v3AtM"
+          },
+          "availability": "out_of_stock",
+          "availability_checked_on": "2026-12-22"
+        },
+        {
+          "url": "https://s.shopee.com.br/5VXsDJWMcc",
+          "marketplace": "shopee",
+          "seller_shop_id": "1795472576",
+          "seller_product_id": "58259955990",
+          "price_snapshot": {
+            "amount_brl": 56.99,
+            "currency": "BRL",
+            "observed_on": "2026-12-22",
+            "live_price": false,
+            "source": "Preço padrão exibido no anúncio exato da Shopee em 22/12/2026, sem incluir Pix, cupom ou frete.",
+            "source_url": "https://s.shopee.com.br/5VXsDJWMcc"
+          },
+          "product_name": "Taça Corinthians Brasfoot Série Ouro de Vidro 330 ml",
+          "product_image": "https://down-br.img.susercontent.com/file/sg-11134201-8257s-mt7bz0ecxc7d29@resize_w450_nl.webp",
+          "availability": "out_of_stock",
+          "link_replaced_on": "2026-12-23"
+        }
+      ],
+      "image_alt": "Taça de vidro Dublin, com escudo dourado, pé curto e corpo arredondado, ao lado de caixa preta",
+      "listing_catalog_id": "MLB22934622",
+      "offer_checked_on": "2026-12-23",
+      "affiliate_link_status": "public_featured_card_matched"
     }
   ],
-  "identified_count": 31
+  "identified_count": 32
 }

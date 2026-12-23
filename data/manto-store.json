@@ -81,7 +81,7 @@
       "url": "https://mantostore.net/produtos/camisa-corinthians-retro-neo-quimica-branca/",
       "status": "identified",
       "affiliate": false,
-      "availability": "not_verified",
+      "availability": "out_of_stock",
       "product_name": "Camisa Corinthians Retrô Neo Química Branca (réplica)",
       "description": "A estampa Neo Química Genéricos em contraste com o branco remete ao começo dos anos 2010. A foto frontal ajuda a conferir o escudo, o patrocínio e o pequeno detalhe amarelo antes de escolher. A Manto Store anuncia esta peça como réplica.",
       "meta": "Veja os detalhes de Camisa Corinthians Retrô Neo Química Branca na versão réplica anunciada pela Manto Store. Confira o modelo e as medidas antes de escolher.",
@@ -106,7 +106,9 @@
         "live_price": false,
         "type": "sem personalização"
       },
-      "authorization_note": "O responsável declarou em 22/12/2026 ter comprovação de autorização do fornecedor para comercialização. A documentação não foi verificada independentemente; a peça não é apresentada como original ou oficial."
+      "authorization_note": "O responsável declarou em 22/12/2026 ter comprovação de autorização do fornecedor para comercialização. A documentação não foi verificada independentemente; a peça não é apresentada como original ou oficial.",
+      "availability_checked_on": "2026-12-23",
+      "availability_note": "Todos os tamanhos exibidos estavam indisponíveis na Manto Store em 23/12/2026; ficha e preço histórico mantidos."
     },
     {
       "id": "MST-004",
