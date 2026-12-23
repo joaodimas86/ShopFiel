@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import vm from 'node:vm';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
@@ -71,3 +72,53 @@ for(const p of aliases){
 }
 assert.ok(read('robots.txt').includes(origin+'/sitemap.xml'));
 console.log('OK: '+urls.length+' URLs, '+observed.size+' produtos, '+aliases.length+' ofertas sem ficha própria, '+links+' referências locais e '+images+' elementos de imagem nas fichas.');
+
+
+// Check the same image resolver and active predicate the storefront runs, not a second allowlist.
+const storefront=read('app.js');
+const initAt=storefront.indexOf('\ndocument.addEventListener("click"');
+assert.ok(initAt>0,'Início do app não encontrado');
+const mockDocument={createElement(tag){return {tag,children:[],append(x){this.children.push(x);},replaceChildren(x){this.children=[x];},addEventListener(k,fn){this[k]=fn;}};}};
+const {catalogPhotoSource,productPhotos,productVisual,isActiveProduct,productHref}=vm.runInNewContext(
+ storefront.slice(0,initAt)+'\n;({catalogPhotoSource,productPhotos,productVisual,isActiveProduct,productHref})',
+ {document:mockDocument});
+const activePhotos=new Map();
+function validateLocalWebp(src,label){
+ if(!src.startsWith('/'))return;
+ const bytes=fs.readFileSync(path.join(root,src.slice(1)));
+ assert.ok(bytes.length>24&&bytes.toString('ascii',0,4)==='RIFF'&&bytes.toString('ascii',8,12)==='WEBP'&&bytes.readUInt32LE(4)+8===bytes.length,label+' WebP local inválido');
+ assert.ok(['VP8 ','VP8L','VP8X'].includes(bytes.toString('ascii',12,16)),label+' segmento WebP inválido');
+}
+for(const item of catalogProducts.filter(isActiveProduct)){
+ const path=productHref(item).slice(2), photos=Array.from(productPhotos(item));
+ assert.ok(photos.length,item.id+' sem foto real aceita pelo app');
+ assert.equal(photos[0],catalogPhotoSource(item.product_image??item.images?.[0]),item.id+' miniatura principal sem fonte válida');
+ photos.forEach(src=>validateLocalWebp(src,item.id));
+ const card=productVisual(item);
+ assert.equal(card.children[0].tag,'img',item.id+' vitrine gerou placeholder');
+ assert.equal(card.children[0].src,photos[0],item.id+' vitrine não usa a foto principal');
+ activePhotos.set(path,photos[0]);
+}
+const covered=new Set();
+for(const p of ['index.html','camisas-corinthians/index.html','camisas-retro-corinthians/index.html','roupas-corinthians/index.html','presentes-corinthianos/index.html']){
+ for(const m of read(p).matchAll(/<a class="shop-card shop-card-link" href="\.\/([^"]+)"[^>]*>[\s\S]*?<\/a>/g)){
+  if(!activePhotos.has(m[1]))continue;
+  const s=m[0].match(/<img[^>]+\bsrc="([^"]+)"/)?.[1];
+  assert.equal(catalogPhotoSource(s),activePhotos.get(m[1]),p+' card estático sem a mesma foto: '+m[1]);
+  if(p!=='index.html')covered.add(m[1]);
+ }
+}
+assert.equal(covered.size,activePhotos.size,'Categoria estática sem representação de produto ativo');
+for(const [p,src] of activePhotos){
+ const main=read(p).match(/<img[^>]*class="shop-product-image"[^>]*\bsrc="([^"]+)"/)?.[1];
+ assert.equal(catalogPhotoSource(main),src,p+' foto da ficha não coincide com a vitrine');
+}
+for(const bad of ['http://http2.mlstatic.com/D_test.webp','https://http2.mlstatic.com.evil.invalid/D_test.webp','https://malicioso@http2.mlstatic.com/D_test.webp','//http2.mlstatic.com/D_test.webp','./assets/produtos/ML-001/../foo.webp','data:image/webp;base64,abc'])assert.equal(catalogPhotoSource(bad),null);
+const testUrls=['https://http2.mlstatic.com/D_first.webp','https://http2.mlstatic.com/D_second.webp'];
+const testArt=productVisual({product_name:'Teste',product_image:testUrls[0],images:[...testUrls]});
+const testImage=testArt.children[0];
+testImage.error();
+assert.equal(testImage.src,testUrls[1],'Erro na primeira foto deve tentar a segunda');
+testImage.error();
+assert.equal(testArt.children[0].tag,'span','Sem foto, só aviso explícito; não usar ilustração de produto');
+console.log('OK: '+activePhotos.size+' fotos reais no app, fichas e cards de categoria; fallback da home, origens permitidas e tentativa da foto seguinte verificados.');
