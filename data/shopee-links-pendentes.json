@@ -19,11 +19,11 @@
       "seller_product_id": "22793859764",
       "seller_shop_id": "698219490",
       "price_snapshot": {
-        "amount_brl": 183.91,
+        "amount_brl": 179.91,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-24",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source": "Preço observado no anúncio indicado da Shopee em 24/12/2026, sem cupom ou Pix obrigatório e sem frete; consulte condições e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/9V297awrtB"
       },
       "sizes_observed": [
@@ -71,11 +71,11 @@
       "seller_product_id": "17393815418",
       "seller_shop_id": "698219490",
       "price_snapshot": {
-        "amount_brl": 234.51,
+        "amount_brl": 229.41,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-24",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source": "Preço observado no anúncio indicado da Shopee em 24/12/2026, sem cupom ou Pix obrigatório e sem frete; consulte condições e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/4B0clsNwzB"
       },
       "rating_snapshot": {
@@ -128,12 +128,12 @@
       "seller_product_id": "17393815408",
       "seller_shop_id": "698219490",
       "price_snapshot": {
-        "amount_brl": 220.71,
+        "amount_brl": 215.91,
         "currency": "BRL",
         "type": "outros meios de pagamento",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-24",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source": "Preço observado no anúncio indicado da Shopee em 24/12/2026, sem cupom ou Pix obrigatório e sem frete; consulte condições e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/5Av0D33mYP"
       },
       "availability": "not_verified",
@@ -657,11 +657,11 @@
       "seller_shop_id": "1848758302",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 18.04,
+        "amount_brl": 19.04,
         "currency": "BRL",
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "live_price": false,
-        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source": "Preço observado no anúncio indicado da Shopee em 24/12/2026, sem cupom ou Pix obrigatório e sem frete; consulte condições e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/6AlhAGpUtX"
       },
       "rating_snapshot": {
@@ -844,11 +844,11 @@
       "seller_shop_id": "698219490",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 234.51,
+        "amount_brl": 229.41,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-24",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source": "Preço observado no anúncio indicado da Shopee em 24/12/2026, sem cupom ou Pix obrigatório e sem frete; consulte condições e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/2LZ2hAJX5z"
       },
       "rating_snapshot": {
@@ -1484,11 +1484,11 @@
         "Confira a tabela de medidas e as combinações antes de comprar."
       ],
       "price_snapshot": {
-        "amount_brl": 53.66,
+        "amount_brl": 55.9,
         "currency": "BRL",
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "live_price": false,
-        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source": "Preço observado no anúncio indicado da Shopee em 24/12/2026, sem cupom ou Pix obrigatório e sem frete; consulte condições e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/AAJgGrCr1b"
       }
     },
@@ -1522,11 +1522,11 @@
         "Personalização: até 12 letras para o nome. Após o pedido, envie a grafia pelo chat do vendedor."
       ],
       "price_snapshot": {
-        "amount_brl": 95,
+        "amount_brl": 99.99,
         "currency": "BRL",
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "live_price": false,
-        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source": "Preço observado no anúncio indicado da Shopee em 24/12/2026, sem cupom ou Pix obrigatório e sem frete; consulte condições e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/6AnXVaymKk"
       }
     },
@@ -1561,11 +1561,11 @@
         "Confirme medidas, material e enchimento com o vendedor."
       ],
       "price_snapshot": {
-        "amount_brl": 46.41,
+        "amount_brl": 47.41,
         "currency": "BRL",
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-24",
         "live_price": false,
-        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source": "Preço observado no anúncio indicado da Shopee em 24/12/2026, sem cupom ou Pix obrigatório e sem frete; consulte condições e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/9AR95Bq9Nc"
       }
     },
