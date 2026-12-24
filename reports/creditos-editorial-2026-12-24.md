@@ -1,0 +1,5 @@
+# Capas de 24/12/2026
+
+- Arena Corinthians 1, Jorge Morales Piderit / Wikimedia Commons, CC0 1.0. [Arquivo e licença](https://commons.wikimedia.org/wiki/File:Arena_Corinthians_1.jpg). Original 5344 × 3008 SHA256 32dba1a1c01bc734f76d188f62bb87a02992a957edb3effe932d3365c1fd4292. Derivada 1440 × 811, EXIF respeitado, redimensionada sem recorte, SHA256 b61f7d93f095d03fc73cb8f24762ba1b312ba23d5739e39e821edbc764b02285.
+- Neo Química Arena a partir da Estação da Linha 11, LuanCampSouza93 / Wikimedia Commons, CC0 1.0. [Arquivo e licença](https://commons.wikimedia.org/wiki/File:Neo_Qu%C3%ADmica_Arena_a_partir_da_Esta%C3%A7%C3%A3o_da_Linha_11.jpg). Original 3264 × 2448 SHA256 1361dd2e4b66c4c8e09c08eeee4faf6bf1261b4aa315ac32a4269dd4fc281e0b. Derivada 1440 × 1080, EXIF respeitado, redimensionada sem recorte, SHA256 c7af124eed69de369e01ed691b14f550fa9f18636f91eeb10d2835eb98cf9c51.
+- Capa Volta às aulas: ilustração editorial original gerada, aprovada para publicação, não representa produto anunciado. WebP 1200 × 675. Cópia idêntica ao arquivo aprovado, SHA256 f241bd83ae8c816c47e4d00015657dd655799a8f257774c5da2fbdb3d6d2487e.
