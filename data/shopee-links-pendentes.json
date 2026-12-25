@@ -2,7 +2,7 @@
   "project": "Shop Fiel",
   "type": "affiliate_links_inbox",
   "description": "Links encaminhados pelo responsável. Cada link precisa de identificação do produto, conferência de validade e confirmação das regras de comissão antes de ativar no catálogo.",
-  "total": 40,
+  "total": 41,
   "links": [
     {
       "id": "SHP-001",
@@ -1988,9 +1988,59 @@
         "source_url": "https://s.shopee.com.br/30qYrscEH4",
         "type": "preta M"
       }
+    },
+    {
+      "id": "SHP-042",
+      "marketplace": "shopee",
+      "source": "Link indicado pelo responsável da Shop Fiel; cadastramento aprovado em 25/12/2026",
+      "status": "identified",
+      "category_id": "souvenirs",
+      "url": "https://s.shopee.com.br/8poLoHEtCe",
+      "seller_shop_id": "424099619",
+      "seller_product_id": "20998261387",
+      "seller": "ZAYO STORE",
+      "product_name": "Urso de pelúcia Corinthians 35 cm",
+      "product_image": "./assets/produtos/SHP-042/01-urso.webp",
+      "images": [
+        "./assets/produtos/SHP-042/01-urso.webp",
+        "https://down-br.img.susercontent.com/file/br-11134207-81z1k-melzv76ztgjmf1"
+      ],
+      "image_alt": "Urso de pelúcia branco e preto com chapéu e coração alvinegro com escudo do Corinthians",
+      "image_source_note": "Foto principal do produto exibida no anúncio 424099619/20998261387, CDN Shopee; cópia local WebP sem alteração visual do produto.",
+      "photo_added_on": "2026-12-25",
+      "availability": "available",
+      "availability_checked_on": "2026-12-25",
+      "price_brl": null,
+      "verified_at": null,
+      "affiliate_link_mapping_status": "confirmed_by_owner",
+      "affiliate_link_mapping_confirmed_at": "2026-12-25",
+      "listing_title_verified_at": "2026-12-25",
+      "description": "O urso de pelúcia de 35 cm tem visual preto e branco, chapéu preto e coração com o escudo do Corinthians. É uma lembrança decorativa para o cantinho de um torcedor adulto ou para compor uma cesta de presente. Segundo o anúncio, a composição é de 70% algodão e 30% poliéster. A faixa etária e a certificação de segurança não foram confirmadas; não indicamos o item para uso infantil sem verificar essas informações com o vendedor e na embalagem.",
+      "description_source": "Texto original Shop Fiel baseado na foto e nas informações públicas do vendedor, verificadas em 25/12/2026.",
+      "highlights": [
+        "Altura anunciada: 35 cm; confirme as medidas no anúncio.",
+        "Composição informada pelo vendedor: 70% algodão e 30% poliéster.",
+        "Faixa etária, certificação do Inmetro e licenciamento oficial não confirmados; não ofereça a crianças sem verificar a embalagem e essas informações.",
+        "A oferta de R$ 58,50 foi observada em 25/12/2026 sem exigência de Pix ou cupom; preço e disponibilidade podem mudar."
+      ],
+      "price_snapshot": {
+        "amount_brl": 58.5,
+        "currency": "BRL",
+        "observed_on": "2026-12-25",
+        "live_price": false,
+        "source": "Preço promocional apresentado no anúncio da Shopee em 25/12/2026, sem Pix ou cupom obrigatório, estoque indicado disponível. Consulte o valor final e disponibilidade.",
+        "source_url": "https://s.shopee.com.br/8poLoHEtCe"
+      },
+      "rating_snapshot": {
+        "rating": 4.9,
+        "rating_count": 738,
+        "observed_on": "2026-12-25",
+        "source_url": "https://s.shopee.com.br/8poLoHEtCe",
+        "source": "Avaliações exibidas pelo anúncio da Shopee; não são avaliações da Shop Fiel."
+      }
     }
   ],
-  "identified_count": 34,
+  "identified_count": 41,
   "total_received_links": 25,
   "correction_note": "O responsável confirmou em 15/10/2026 a correspondência entre todos os 25 produtos e os 25 links encurtados de afiliado da listagem mais recente. Os botões de compra leem diretamente a URL curta original em links[].url. A atribuição de comissão depende da Shopee e não foi verificada no painel de afiliados.",
   "owner_confirmed_product_links_count": 25,
