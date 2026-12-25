@@ -121,11 +121,11 @@
       "offer_checked_on": "2026-12-21",
       "listing_id": "MLB5348620269",
       "price_snapshot": {
-        "amount_brl": 188.98,
+        "amount_brl": 269.98,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-25",
         "live_price": false,
-        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 25/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1Nj1eSo",
         "listing_id": "MLB5348620269"
       }

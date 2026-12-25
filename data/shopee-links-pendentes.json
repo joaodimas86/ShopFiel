@@ -362,11 +362,11 @@
       "category_id": "historicas",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 170.11,
+        "amount_brl": 166.41,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-25",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source": "Preço observado no tamanho M selecionado no anúncio correspondente da Shopee em 25/12/2026, outros meios de pagamento, sem Pix ou cupom obrigatório; consulte o valor final e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/7ptv923tBM"
       },
       "rating_snapshot": {
@@ -712,11 +712,11 @@
       "seller_shop_id": "563968623",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 80.75,
+        "amount_brl": 85,
         "currency": "BRL",
-        "observed_on": "2026-12-23",
+        "observed_on": "2026-12-25",
         "live_price": false,
-        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source": "Preço observado na opção grande do anúncio correspondente da Shopee em 25/12/2026, outros meios de pagamento, sem Pix ou cupom obrigatório; consulte o valor final e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/4VdTBGGYnQ"
       },
       "rating_snapshot": {
@@ -736,7 +736,7 @@
         "Apresentação dedicada ao tamanho grande. O anúncio também foi identificado com opção pequena; selecione a variação correta na Shopee.",
         "Uma opção de decoração para o espaço de torcer e de presente para corinthianos.",
         "Medidas exatas, tecido e forma de fixação devem ser confirmados no anúncio do vendedor.",
-        "O preço varia conforme o tamanho selecionado; a referência histórica exibida não representa necessariamente o valor da bandeira grande.",
+        "O preço varia conforme o tamanho selecionado; a referência exibida corresponde à opção grande observada em 25/12/2026.",
         "A foto mostra a bandeira em uma estrutura de suporte; confirme os itens inclusos, sem presumir que suporte ou haste acompanhem o produto."
       ],
       "description_source": "Texto editorial original baseado na foto e na indicação de tamanho grande fornecidas pelo responsável em 16/10/2026, preservando a informação prévia de variações grande e pequena. Material, dimensões, resistência ao tempo, licenciamento e acessórios inclusos não foram confirmados.",
