@@ -1343,11 +1343,11 @@
       "seller_shop_id": "1021676691",
       "seller_product_id": "58259857899",
       "price_snapshot": {
-        "amount_brl": 128.25,
+        "amount_brl": 134.99,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-26",
         "live_price": false,
-        "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
+        "source": "Preço normal (outros meios de pagamento) observado na opção preta, tamanho G, do mesmo anúncio Shopee em 26/12/2026, sem cupom, Pix obrigatório ou frete. O anúncio indicava 8 unidades disponíveis; preço e disponibilidade finais podem variar.",
         "source_url": "https://s.shopee.com.br/qkGdbShJi",
         "type": "preta, outros meios de pagamento"
       },
