@@ -1451,11 +1451,11 @@
         "Confira o material e a largura na tabela do vendedor."
       ],
       "price_snapshot": {
-        "amount_brl": 109.9,
+        "amount_brl": 106.6,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2026-12-29",
         "live_price": false,
-        "source": "Preço exibido no cartão em destaque do link do Mercado Livre em 22/12/2026. Preço final e disponibilidade não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 29/12/2026, sem cupom ou Pix obrigatório e sem frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/2JDUpJf",
         "type": "preta"
       }
