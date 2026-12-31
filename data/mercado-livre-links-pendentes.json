@@ -1019,11 +1019,11 @@
       "highlights_verified_source": "Anúncio correspondente no Mercado Livre",
       "seller_catalog_id": "MLB54795023",
       "price_snapshot": {
-        "amount_brl": 132.9,
+        "amount_brl": 132,
         "currency": "BRL",
-        "observed_on": "2026-12-24",
+        "observed_on": "2026-12-31",
         "live_price": false,
-        "source": "Preço exibido no cartão em destaque do anúncio do Mercado Livre em 24/12/2026, sem cupom ou Pix obrigatório e sem frete; preço final e disponibilidade não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 31/12/2026, sem cupom ou Pix obrigatório e sem frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/28MrFXk"
       }
     },
