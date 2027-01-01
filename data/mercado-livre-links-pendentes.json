@@ -17,7 +17,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "souvenirs",
-      "availability": "not_verified",
+      "availability": "pending_new_link",
       "description": "Miniatura decorativa da Neo Química Arena com LED branco na fachada, conforme a foto do anúncio. Para usar na estante ou no cantinho do Timão, confira as dimensões e a alimentação da luz antes de escolher.",
       "highlights": [
         "Fachada em preto e branco com pontos de luz LED branca mostrados na imagem.",
@@ -77,7 +77,10 @@
       "listing_catalog_id": "MLBU3944345245",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-12-23",
-      "listing_title_verified_at": "2026-12-23"
+      "listing_title_verified_at": "2026-12-23",
+      "hide_from_storefront": true,
+      "availability_checked_on": "2027-01-01",
+      "availability_note": "Mercado Livre: anúncio indicado aparece pausado em 01/01/2027; não confirma estoque zero."
     },
     {
       "id": "ML-002",
@@ -90,7 +93,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "camisas-atuais",
-      "availability": "not_verified",
+      "availability": "pending_new_link",
       "description": "A camisa azul com gola polo traz o escudo do Corinthians e grafismos tonais. Veja os detalhes do terceiro uniforme 2026/27 e compare as medidas com uma camisa que já veste bem antes de escolher.",
       "highlights": [
         "Cor azul, gola polo e grafismos tonais na foto do anúncio.",
@@ -128,7 +131,10 @@
         "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 25/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1Nj1eSo",
         "listing_id": "MLB5348620269"
-      }
+      },
+      "hide_from_storefront": true,
+      "availability_checked_on": "2027-01-01",
+      "availability_note": "Mercado Livre: o link abre perfil vazio em 01/01/2027; não confirma estoque zero."
     },
     {
       "id": "ML-003",
@@ -444,7 +450,7 @@
       "price_brl": null,
       "verified_at": null,
       "category_id": "historicas",
-      "availability": "not_verified",
+      "availability": "pending_new_link",
       "description": "Esta camisa retrô do Corinthians combina o corpo preto, os recortes claros e as marcas Topper e Pepsi que aparecem na estampa. É uma opção para quem procura esse visual para a coleção ou para usar nos dias de jogo.",
       "highlights": [
         "Cor preta, recortes claros e marcas Topper e Pepsi na foto.",
@@ -482,7 +488,10 @@
         "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
         "source_url": "https://meli.la/1siBzZT",
         "listing_id": "MLB4959582943"
-      }
+      },
+      "hide_from_storefront": true,
+      "availability_checked_on": "2027-01-01",
+      "availability_note": "Mercado Livre: o link abre perfil vazio em 01/01/2027; não confirma estoque zero."
     },
     {
       "id": "ML-011",
@@ -504,8 +513,9 @@
         "live_price": false,
         "source": "Conferência manual do responsável em 11/12/2026"
       },
-      "availability": "available",
-      "availability_checked_on": "2026-12-11"
+      "availability": "pending_new_link",
+      "availability_checked_on": "2027-01-01",
+      "availability_note": "Anúncio Mercado Livre pausado em 01/01/2027. Oferta principal Shopee permanece ativa na ficha SHP-006."
     },
     {
       "id": "ML-012",
@@ -902,12 +912,20 @@
           "marketplace": "shopee",
           "url": "https://s.shopee.com.br/1Cu3yQ9Dl",
           "affiliate_link_verified": false,
-          "availability": "pending_new_link",
-          "offer_checked_on": "2026-12-21",
+          "availability": "available",
+          "offer_checked_on": "2027-01-01",
           "listing_id": "337992886.58214309855",
           "reviewed_listing_variation": "239446508918",
-          "availability_checked_on": "2026-12-23",
-          "availability_note": "Oferta Shopee temporariamente indisponível em 23/12/2026; o anúncio principal do Mercado Livre permanece ativo."
+          "availability_checked_on": "2027-01-01",
+          "availability_note": "Oferta alternativa Shopee disponível na conferência de 01/01/2027; confira preço e estoque no marketplace.",
+          "price_snapshot": {
+            "amount_brl": 141.9,
+            "currency": "BRL",
+            "observed_on": "2027-01-01",
+            "live_price": false,
+            "source": "Preço observado na opção correspondente da Shopee em 01/01/2027, sem Pix ou cupom obrigatório e sem frete; consulte condições e disponibilidade no anúncio.",
+            "source_url": "https://s.shopee.com.br/1Cu3yQ9Dl"
+          }
         }
       ],
       "reviewed_listing_catalog_id": "MLBU3492334213",
@@ -1145,7 +1163,7 @@
       "image_alt": "Toalha preta Döhler com escudo grande do Corinthians e listras claras",
       "image_source_note": "Imagem exibida no cartão oficial do anúncio MLB6934799124, referenciada pelo endereço original do Mercado Livre.",
       "photo_added_on": "2026-12-21",
-      "availability": "not_verified",
+      "availability": "pending_new_link",
       "price_brl": null,
       "verified_at": null,
       "affiliate_link_mapping_status": "confirmed_by_owner",
@@ -1166,7 +1184,10 @@
         "live_price": false,
         "source": "Preço exibido no cartão em destaque do anúncio do Mercado Livre em 24/12/2026, sem cupom ou Pix obrigatório e sem frete; preço final e disponibilidade não confirmados.",
         "source_url": "https://meli.la/2Uj2Xf7"
-      }
+      },
+      "hide_from_storefront": true,
+      "availability_checked_on": "2027-01-01",
+      "availability_note": "Mercado Livre: anúncio indicado aparece pausado em 01/01/2027; não confirma estoque zero."
     },
     {
       "id": "ML-025",
@@ -1399,7 +1420,7 @@
       "image_alt": "Boné preto do Corinthians com monograma CP branco e friso claro na aba",
       "image_source_note": "Foto do anúncio exato MLB4114349771/MLBU3269975603 via CDN do Mercado Livre.",
       "photo_added_on": "2026-12-22",
-      "availability": "not_verified",
+      "availability": "pending_new_link",
       "price_brl": null,
       "verified_at": null,
       "affiliate_link_mapping_status": "confirmed_by_owner",
@@ -1419,7 +1440,10 @@
         "source": "Preço exibido no cartão em destaque do link do Mercado Livre em 22/12/2026. Preço final e disponibilidade não confirmados.",
         "source_url": "https://meli.la/28uEysb",
         "type": "preto"
-      }
+      },
+      "hide_from_storefront": true,
+      "availability_checked_on": "2027-01-01",
+      "availability_note": "Mercado Livre: o link abre perfil vazio em 01/01/2027; não confirma estoque zero."
     },
     {
       "id": "ML-031",

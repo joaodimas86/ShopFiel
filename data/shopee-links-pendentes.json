@@ -338,8 +338,10 @@
           "marketplace": "mercado_livre",
           "url": "https://meli.la/2N5Lq2e",
           "source_product_id": "ML-011",
-          "availability": "not_verified",
-          "mapping_confirmed_by_owner_on": "2026-10-16"
+          "availability": "pending_new_link",
+          "mapping_confirmed_by_owner_on": "2026-10-16",
+          "availability_checked_on": "2027-01-01",
+          "availability_note": "Anúncio do Mercado Livre aparece pausado em 01/01/2027; oferta principal Shopee permanece ativa."
         }
       ],
       "availability_checked_on": "2026-12-11"
@@ -1077,7 +1079,7 @@
         "sales_count_at_least": 68,
         "observed_on": "2026-10-15"
       },
-      "availability": "available",
+      "availability": "pending_new_link",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
       "affiliate_link_mapping_confirmation_source": "Responsável confirmou em conversa que os 25 produtos e links da última lista estão corretos",
@@ -1104,7 +1106,9 @@
       ],
       "photo_added_on": "2026-10-16",
       "image_source_note": "Sete imagens fornecidas pelo responsável em 16/10/2026 e otimizadas em WebP na resolução original de 1024 × 1024 pixels. Capa com copo branco personalizado; galeria com cores, medidas, uso e informações do vendedor. Nomes e objetos de cenário são ilustrativos.",
-      "availability_checked_on": "2026-12-11"
+      "availability_checked_on": "2027-01-01",
+      "hide_from_storefront": true,
+      "availability_note": "Shopee: vendedor em férias e botão de compra desabilitado em 01/01/2027."
     },
     {
       "id": "SHP-021",
@@ -1293,7 +1297,7 @@
       "category_id": "casuais",
       "seller_shop_id": "1316691667",
       "seller_product_id": "23993549670",
-      "availability": "available",
+      "availability": "pending_new_link",
       "listing_title_verified_at": "2026-10-15",
       "affiliate_link_mapping_status": "confirmed_by_owner",
       "affiliate_link_mapping_confirmed_at": "2026-10-15",
@@ -1325,7 +1329,9 @@
         "source": "Preço ou faixa observados no anúncio indicado da Shopee em 22/12/2026, sem aplicar cupom ou incluir frete. Consulte o valor final e a disponibilidade.",
         "source_url": "https://s.shopee.com.br/6L5DBNcF11"
       },
-      "availability_checked_on": "2026-12-11"
+      "availability_checked_on": "2027-01-01",
+      "hide_from_storefront": true,
+      "availability_note": "Shopee: aviso Não Listado, apesar de botões aparentes e estoque informado em 01/01/2027; não confirma estoque zero."
     },
     {
       "id": "SHP-025",
@@ -1623,7 +1629,7 @@
       "image_alt": "Porta-copos preto do Corinthians, com escudo em relevo",
       "image_source_note": "Foto do anúncio exato 1569145166/47516554353 via CDN da Shopee.",
       "photo_added_on": "2026-12-22",
-      "availability": "not_verified",
+      "availability": "out_of_stock",
       "price_brl": null,
       "verified_at": null,
       "affiliate_link_mapping_status": "confirmed_by_owner",
@@ -1643,7 +1649,10 @@
         "live_price": false,
         "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
         "source_url": "https://s.shopee.com.br/AAJhg2TExz"
-      }
+      },
+      "hide_from_storefront": true,
+      "availability_checked_on": "2027-01-01",
+      "availability_note": "Shopee: anúncio e opções esgotados, botões de compra desabilitados em 01/01/2027."
     },
     {
       "id": "SHP-033",
@@ -1661,7 +1670,7 @@
       "image_alt": "Manta personalizada do Corinthians para bebê, com detalhes em preto e branco e acabamento de pompom",
       "image_source_note": "Foto do anúncio exato 538048676/22293578181 via CDN da Shopee.",
       "photo_added_on": "2026-12-22",
-      "availability": "pending_new_link",
+      "availability": "available",
       "price_brl": null,
       "verified_at": null,
       "affiliate_link_mapping_status": "confirmed_by_owner",
@@ -1677,15 +1686,14 @@
       "price_snapshot": {
         "amount_brl": 89.9,
         "currency": "BRL",
-        "observed_on": "2026-12-22",
+        "observed_on": "2027-01-01",
         "live_price": false,
-        "source": "Preço exibido no anúncio indicado na Shopee na data da conferência, sem frete nem cupom. Consulte o valor final.",
+        "source": "Preço observado na oferta indicada da Shopee em 01/01/2027, sem frete e sem cupom obrigatório. Venda sob encomenda; confirme o valor e prazo no anúncio.",
         "source_url": "https://s.shopee.com.br/80FD66IkJn",
         "type": "outros meios de pagamento"
       },
-      "availability_checked_on": "2026-12-23",
-      "hide_from_storefront": true,
-      "availability_note": "Oferta temporariamente indisponível em 23/12/2026; validar o link antes de reativar. Preço de referência anterior preservado."
+      "availability_checked_on": "2027-01-01",
+      "availability_note": "Anúncio disponível, sob encomenda, com envio informado em até 3 dias; conferir prazo no destino. Conferido em 01/01/2027."
     },
     {
       "id": "SHP-034",
