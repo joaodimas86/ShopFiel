@@ -737,10 +737,10 @@
         "Confira dimensões, conteúdo da embalagem, cuidados de conservação, preço, frete e disponibilidade no anúncio."
       ],
       "price_snapshot": {
-        "amount_brl": 35.51,
-        "observed_on": "2026-12-22",
+        "amount_brl": 39.9,
+        "observed_on": "2027-01-02",
         "live_price": false,
-        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 22/12/2026, sem cupom ou frete; estoque e preço final não confirmados.",
+        "source": "Preço observado no cartão em destaque do anúncio indicado do Mercado Livre em 02/01/2027, sem cupom ou Pix obrigatório e sem frete; estoque e preço final não confirmados.",
         "currency": "BRL",
         "source_url": "https://meli.la/2qbKhpB"
       },

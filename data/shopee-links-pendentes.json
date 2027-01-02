@@ -545,11 +545,11 @@
       "seller_shop_id": "1633737924",
       "listing_title_verified_at": "2026-10-15",
       "price_snapshot": {
-        "amount_brl": 79.95,
+        "amount_brl": 159.9,
         "currency": "BRL",
-        "observed_on": "2026-12-23",
+        "observed_on": "2027-01-02",
         "live_price": false,
-        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
+        "source": "Preço observado na opção correspondente da Shopee em 02/01/2027, sem Pix ou cupom obrigatório; consulte condições e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/9pezWpxeL1"
       },
       "rating_snapshot": {
@@ -1452,11 +1452,11 @@
         "A foto mostra dois ângulos da mesma garrafa, não um kit. A referência é da opção preta sem protetor."
       ],
       "price_snapshot": {
-        "amount_brl": 74.98,
+        "amount_brl": 64.98,
         "currency": "BRL",
-        "observed_on": "2027-01-01",
+        "observed_on": "2027-01-02",
         "live_price": false,
-        "source": "Preço observado na opção correspondente da Shopee em 01/01/2027, outros meios de pagamento, sem Pix ou cupom obrigatório; consulte o valor final e disponibilidade no anúncio.",
+        "source": "Preço observado na opção correspondente da Shopee em 02/01/2027, sem Pix ou cupom obrigatório; consulte condições e disponibilidade no anúncio.",
         "source_url": "https://s.shopee.com.br/5VXqiDEdXL"
       }
     },
@@ -1725,12 +1725,14 @@
         "Consulte medidas e disponibilidade da variante no anúncio."
       ],
       "price_snapshot": {
-        "amount_brl": 33.43,
+        "amount_brl": 49.9,
         "currency": "BRL",
-        "observed_on": "2026-12-23",
+        "observed_on": "2027-01-02",
         "live_price": false,
-        "source": "Valor informado na conferência manual do responsável em 23/12/2026; condição de pagamento não confirmada. Consulte o anúncio.",
-        "source_url": "https://s.shopee.com.br/3LTNXZZEPK"
+        "source": "Faixa normal exibida pela Shopee em 02/01/2027, inclusive após selecionar a opção correspondente. O valor exato da variante não foi discriminado; confira no anúncio. Sem Pix ou cupom obrigatório.",
+        "source_url": "https://s.shopee.com.br/3LTNXZZEPK",
+        "range_max_brl": 65,
+        "type": "faixa conforme a variação"
       }
     },
     {
@@ -1839,11 +1841,12 @@
       "price_snapshot": {
         "amount_brl": 28.9,
         "currency": "BRL",
-        "observed_on": "2026-12-23",
+        "observed_on": "2027-01-02",
         "live_price": false,
-        "source": "Preço observado no anúncio da Shopee em 23/12/2026. Valor final e disponibilidade podem variar.",
+        "source": "Faixa normal exibida pela Shopee em 02/01/2027, inclusive após selecionar a opção correspondente. O valor exato da variante não foi discriminado; confira no anúncio. Sem Pix ou cupom obrigatório.",
         "source_url": "https://s.shopee.com.br/6fjrE1d9E4",
-        "type": "infantil branca, tamanho 8"
+        "type": "faixa conforme a variação",
+        "range_max_brl": 38.49
       }
     },
     {
